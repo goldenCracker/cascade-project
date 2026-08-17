@@ -1,0 +1,73 @@
+cascade base generator (genesis "base" king)
+================================================
+
+This generator vendors and adapts a subset of the synthetic time-series
+generators from the TempoPFN project. The vendored code lives under
+``tempo_gen/`` and is import-rewritten (``src.*`` -> ``tempo_gen.*``) but is
+otherwise derived from the upstream sources.
+
+Upstream project
+----------------
+TempoPFN — Synthetic Pre-Training of Linear RNNs for Zero-Shot Time Series
+Forecasting.
+  Authors: Vladyslav Moroshan, Julien Siems, Arber Zela, Timur Carstensen,
+           Frank Hutter.
+  Paper:   arXiv:2510.25502  (https://arxiv.org/abs/2510.25502)
+  Code:    https://github.com/automl/TempoPFN
+  License: Apache License 2.0 (see the bundled LICENSE file).
+
+  @misc{moroshan2025tempopfn,
+    author = {Vladyslav Moroshan and Julien Siems and Arber Zela and
+              Timur Carstensen and Frank Hutter},
+    title  = {TempoPFN: Synthetic Pre-Training of Linear RNNs for Zero-Shot
+              Time Series Forecasting},
+    year   = {2025},
+    eprint = {2510.25502},
+    archivePrefix = {arXiv}
+  }
+
+What was vendored
+-----------------
+Ten procedural generator families. The original seven (v1) whose transitive
+imports are clean against the base numpy/scipy/pandas/torch allowlist:
+
+  ForecastPFN, SineWave, SawTooth, Step, Anomaly, Spikes, OrnsteinUhlenbeck
+
+plus the GP/kernel family (v2), gated on the allowlist additions scikit-learn,
+gpytorch and networkx (see ``chain.toml [dependencies]``):
+
+  GP-prior (gpytorch), KernelSynth (scikit-learn), CauKer (networkx + scikit-learn)
+
+plus the minimal support modules they need: the ``TimeSeriesContainer`` (trimmed
+to drop the unused torch-based batch container), the frequency helpers
+(``Frequency``, ``select_safe_random_frequency``, ``select_safe_start_date``),
+the ``GeneratorParams`` dataclasses, and ``generate_spikes``.
+
+Modifications made to the vendored code
+---------------------------------------
+* Import paths rewritten from ``src.*`` to ``tempo_gen.*``.
+* DETERMINISM FIX: ``GeneratorWrapper._set_random_seeds`` previously derived a
+  per-generator seed offset from the builtin ``hash(class_name)``, which is
+  salted per process by PYTHONHASHSEED and is therefore NOT reproducible across
+  processes. It now uses ``zlib.crc32`` (a stable, process-independent
+  checksum). cascade audits determinism by re-running the generator in a
+  separate process, so this fix is load-bearing.
+* ``data/containers.py`` trimmed to the numpy ``TimeSeriesContainer`` only
+  (dropped the torch-dependent ``BatchTimeSeriesContainer``).
+* Removed a stray ``print()`` from the OU generator's hot path, and the
+  ``print()`` diagnostics from the GP generator's sampling-fallback path.
+* CauKer DETERMINISM / CPU FIX: the upstream SCM root nodes were drawn from the
+  GP prior on the GPU via ``cupy`` (``sample_from_gp_prior_efficient_gpu``).
+  The cascade generate path is CPU-only and must be reproducible, so the
+  ``cupy`` dependency is dropped and the draw uses NumPy's seeded
+  ``Generator.multivariate_normal`` (same ``method="eigh"`` factorisation).
+
+What is intentionally EXCLUDED
+------------------------------
+The pyo-backed audio generators (FinancialVolatility, MultiScaleFractal,
+StochasticRhythm, NetworkTopology). They render through a real-time ``pyo``
+audio server and derive per-series seeds with the builtin ``hash()`` — both
+incompatible with cascade's cross-process determinism contract (and ``pyo``
+is not on the allowlist, nor reliably installable headless).
+
+No model weights are shipped (these generators are purely procedural).

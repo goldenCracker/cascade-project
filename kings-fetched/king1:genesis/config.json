@@ -1,0 +1,6 @@
+{
+  "name": "genesis-baseline-trend-seasonal-noise",
+  "description": "Genesis king floor: linear trend + 1-2 seasonal sinusoids + light AR(1) noise + occasional level shift. Fully seed-deterministic. Trains a valid model; easily beaten.",
+  "min_length": 128,
+  "max_length": 2048
+}

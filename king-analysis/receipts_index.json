@@ -1,0 +1,4810 @@
+{
+  "chain": {
+    "as_of": "2026-08-05T05:27:10+00:00",
+    "block_time_s": 12.0,
+    "current_block": 8775915,
+    "epoch_blocks": 3600,
+    "epoch_start_block": 8773200
+  },
+  "rounds": [
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "j-test/2_1_v5@sha256:38dda53cff4a65f883b2686a4a27fd4597c69f580f20c1d4254e323cfbff11e4",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8632800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 28,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "cascade/genesis-baseline@sha256:56c68bdac31718db7c59708c9678b19347fe7ef2f8a696bdd5f3ad4548e17a65",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 28,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-22T12:41:03+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-14567400215825813659.json",
+      "reject_reason": "pool_pin_unverifiable: manifest pins the eval pool but this validator resolved no snapshot for the round",
+      "reward_uids": [],
+      "round_id": "14567400215825813659",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "j-test/2_1_v5@sha256:38dda53cff4a65f883b2686a4a27fd4597c69f580f20c1d4254e323cfbff11e4",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8632800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 28,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "cascade/genesis-baseline@sha256:56c68bdac31718db7c59708c9678b19347fe7ef2f8a696bdd5f3ad4548e17a65",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 20,
+      "n_rewarded": 1,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-22T05:04:41+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-14567400215825813659.json",
+      "reject_reason": "king_resyncing: champion 5Ecqsh3DMrYf4QuuFVF4cPfucpzY2qvk9iPsf1dL9FicGR7T != trained king __genesis_baseline__",
+      "reward_uids": [
+        64
+      ],
+      "round_id": "14567400215825813659",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.7897541921225215,
+      "boot_p95": 0.8131231963867963,
+      "chal_gen_ref": "j-test/2_1_v5@sha256:38dda53cff4a65f883b2686a4a27fd4597c69f580f20c1d4254e323cfbff11e4",
+      "chal_geomean": 0.06948627538124491,
+      "chal_hotkey": "5Ecqsh3DMrYf4QuuFVF4cPfucpzY2qvk9iPsf1dL9FicGR7T",
+      "chal_uid": 64,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8632800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 28,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "cascade/genesis-baseline@sha256:56c68bdac31718db7c59708c9678b19347fe7ef2f8a696bdd5f3ad4548e17a65",
+      "king_geomean": 0.32056475794251205,
+      "king_hotkey": "__genesis_baseline__",
+      "king_uid": -1,
+      "lcb": 0.10847379208766943,
+      "margin": 0.02,
+      "n_clusters": 48,
+      "n_participants": 28,
+      "n_rewarded": 1,
+      "n_windows": 222,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.8125,
+          32
+        ],
+        "energy": [
+          0.875,
+          8
+        ],
+        "healthcare": [
+          0.6153846153846154,
+          13
+        ],
+        "nature": [
+          0.5888888888888889,
+          90
+        ],
+        "sales": [
+          0.6984126984126984,
+          63
+        ],
+        "transport": [
+          1.0,
+          1
+        ],
+        "web_cloudops": [
+          0.7333333333333333,
+          15
+        ]
+      },
+      "post_round_king_hotkey": "5Ecqsh3DMrYf4QuuFVF4cPfucpzY2qvk9iPsf1dL9FicGR7T",
+      "post_round_king_uid": 64,
+      "published_at": "2026-07-20T09:49:59+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-14567400215825813659.json",
+      "reject_reason": null,
+      "reward_uids": [
+        64
+      ],
+      "round_id": "14567400215825813659",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 4.365801137286551e-07,
+      "win_rate": 0.6756756756756757
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8676000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 36,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "j-test/2_1_v5@sha256:38dda53cff4a65f883b2686a4a27fd4597c69f580f20c1d4254e323cfbff11e4",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 64,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-23T12:53:09+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-16369783168410731489.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1801s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "16369783168410731489",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.26871744357302096,
+      "boot_p95": 0.3111799035075145,
+      "chal_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "chal_geomean": 0.05873330944275888,
+      "chal_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "chal_uid": 131,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8676000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 36,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "j-test/2_1_v5@sha256:38dda53cff4a65f883b2686a4a27fd4597c69f580f20c1d4254e323cfbff11e4",
+      "king_geomean": 0.082022815445634,
+      "king_hotkey": "5Ecqsh3DMrYf4QuuFVF4cPfucpzY2qvk9iPsf1dL9FicGR7T",
+      "king_uid": 64,
+      "lcb": 0.0483590615209268,
+      "margin": 0.02,
+      "n_clusters": 58,
+      "n_participants": 65,
+      "n_rewarded": 2,
+      "n_windows": 239,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.6363636363636364,
+          33
+        ],
+        "energy": [
+          0.42105263157894735,
+          19
+        ],
+        "healthcare": [
+          0.6153846153846154,
+          13
+        ],
+        "nature": [
+          0.7526881720430108,
+          93
+        ],
+        "sales": [
+          0.8095238095238095,
+          63
+        ],
+        "transport": [
+          0.5,
+          2
+        ],
+        "web_cloudops": [
+          0.5,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-22T15:55:18+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-16369783168410731489.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "16369783168410731489",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 1.5861167023224593e-13,
+      "win_rate": 0.698744769874477
+    },
+    {
+      "boot_p50": 0.2621006651524021,
+      "boot_p95": 0.3052165371870302,
+      "chal_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "chal_geomean": 0.05874279823136463,
+      "chal_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "chal_uid": 131,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8676000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 36,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "j-test/2_1_v5@sha256:38dda53cff4a65f883b2686a4a27fd4597c69f580f20c1d4254e323cfbff11e4",
+      "king_geomean": 0.0814126028429934,
+      "king_hotkey": "5Ecqsh3DMrYf4QuuFVF4cPfucpzY2qvk9iPsf1dL9FicGR7T",
+      "king_uid": 64,
+      "lcb": 0.056776154906591304,
+      "margin": 0.02,
+      "n_clusters": 58,
+      "n_participants": 64,
+      "n_rewarded": 2,
+      "n_windows": 239,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.6363636363636364,
+          33
+        ],
+        "energy": [
+          0.3684210526315789,
+          19
+        ],
+        "healthcare": [
+          0.6923076923076923,
+          13
+        ],
+        "nature": [
+          0.7634408602150538,
+          93
+        ],
+        "sales": [
+          0.7936507936507936,
+          63
+        ],
+        "transport": [
+          0.5,
+          2
+        ],
+        "web_cloudops": [
+          0.5,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-22T15:56:32+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-16369783168410731489.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "16369783168410731489",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 6.367446304061243e-14,
+      "win_rate": 0.698744769874477
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "cascade-gen/cascade-v21@sha256:6f8f63938c5aade425723b5db7dde1afe8229f421e9bb945347f7f1e8e8134d6",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8683200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 48,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 112,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-24T00:37:49+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-9797713724704223682.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1879s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "9797713724704223682",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": -0.08538893641710546,
+      "boot_p95": 0.13018663867641542,
+      "chal_gen_ref": "cascade-gen/cascade-v21@sha256:6f8f63938c5aade425723b5db7dde1afe8229f421e9bb945347f7f1e8e8134d6",
+      "chal_geomean": 0.05538731553306473,
+      "chal_hotkey": "5HMeiRLLCgH3ST6uHon8TwwmCdUVJ4JrdboAg7bggqXgHDbN",
+      "chal_uid": 164,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8683200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 48,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.05308023287199647,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -0.12181582067607895,
+      "margin": 0.02,
+      "n_clusters": 58,
+      "n_participants": 111,
+      "n_rewarded": 2,
+      "n_windows": 259,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.45454545454545453,
+          33
+        ],
+        "energy": [
+          0.5789473684210527,
+          19
+        ],
+        "healthcare": [
+          0.6153846153846154,
+          13
+        ],
+        "nature": [
+          0.5929203539823009,
+          113
+        ],
+        "sales": [
+          0.7301587301587301,
+          63
+        ],
+        "transport": [
+          0.0,
+          2
+        ],
+        "web_cloudops": [
+          0.625,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-23T19:17:20+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-9797713724704223682.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "9797713724704223682",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 3.0222574641996227e-07,
+      "win_rate": 0.6061776061776062
+    },
+    {
+      "boot_p50": -0.08906420692840777,
+      "boot_p95": 0.13248333712866983,
+      "chal_gen_ref": "cascade-gen/cascade-v21@sha256:6f8f63938c5aade425723b5db7dde1afe8229f421e9bb945347f7f1e8e8134d6",
+      "chal_geomean": 0.05472838099660358,
+      "chal_hotkey": "5HMeiRLLCgH3ST6uHon8TwwmCdUVJ4JrdboAg7bggqXgHDbN",
+      "chal_uid": 164,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8683200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 48,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.052349037215373255,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -0.12539134590745726,
+      "margin": 0.02,
+      "n_clusters": 58,
+      "n_participants": 112,
+      "n_rewarded": 2,
+      "n_windows": 259,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.45454545454545453,
+          33
+        ],
+        "energy": [
+          0.5789473684210527,
+          19
+        ],
+        "healthcare": [
+          0.6153846153846154,
+          13
+        ],
+        "nature": [
+          0.5929203539823009,
+          113
+        ],
+        "sales": [
+          0.746031746031746,
+          63
+        ],
+        "transport": [
+          0.5,
+          2
+        ],
+        "web_cloudops": [
+          0.625,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-23T22:25:06+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-9797713724704223682.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "9797713724704223682",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 2.423906647984979e-07,
+      "win_rate": 0.6138996138996139
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "Radiant28/REAL-v7@hf:a5f733721544952549eb84a317da8e2da8d784b1",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8690400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 38,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 150,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-25T01:30:35+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-15787128089753493320.json",
+      "reject_reason": "contract_digest_mismatch: a6cbd5ec06ea46d27021c7edf1b178ff9f8ad1ca231f93ad95a9a7ffdfdf6a55 != 1fab797eb3d2cf17057f8ac73229462371cfa3af728fd96580eb05200231ad02",
+      "reward_uids": [],
+      "round_id": "15787128089753493320",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": -1.6701597219024769,
+      "boot_p95": 0.16198762135230882,
+      "chal_gen_ref": "Radiant28/REAL-v7@hf:a5f733721544952549eb84a317da8e2da8d784b1",
+      "chal_geomean": 0.14496392409040307,
+      "chal_hotkey": "5FWMcyENgyqvvqL6549uWeFy9F39EUKT6imB52pgCgFP796n",
+      "chal_uid": 188,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8690400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 38,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.05481498769432192,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -1.8653669558619563,
+      "margin": 0.02,
+      "n_clusters": 58,
+      "n_participants": 150,
+      "n_rewarded": 2,
+      "n_windows": 278,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.24242424242424243,
+          33
+        ],
+        "energy": [
+          0.8421052631578947,
+          19
+        ],
+        "healthcare": [
+          0.38461538461538464,
+          13
+        ],
+        "nature": [
+          0.6212121212121212,
+          132
+        ],
+        "sales": [
+          0.7142857142857143,
+          63
+        ],
+        "transport": [
+          0.5,
+          2
+        ],
+        "web_cloudops": [
+          0.25,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-24T23:20:43+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-15787128089753493320.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "15787128089753493320",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 2.1707205349106345e-05,
+      "win_rate": 0.579136690647482
+    },
+    {
+      "boot_p50": -1.641462114510861,
+      "boot_p95": 0.161688401240124,
+      "chal_gen_ref": "Radiant28/REAL-v7@hf:a5f733721544952549eb84a317da8e2da8d784b1",
+      "chal_geomean": 0.14385892764722488,
+      "chal_hotkey": "5FWMcyENgyqvvqL6549uWeFy9F39EUKT6imB52pgCgFP796n",
+      "chal_uid": 188,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8690400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 38,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.05505836538380255,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -1.8367304843374894,
+      "margin": 0.02,
+      "n_clusters": 58,
+      "n_participants": 150,
+      "n_rewarded": 2,
+      "n_windows": 278,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.24242424242424243,
+          33
+        ],
+        "energy": [
+          0.8421052631578947,
+          19
+        ],
+        "healthcare": [
+          0.46153846153846156,
+          13
+        ],
+        "nature": [
+          0.6212121212121212,
+          132
+        ],
+        "sales": [
+          0.7142857142857143,
+          63
+        ],
+        "transport": [
+          0.5,
+          2
+        ],
+        "web_cloudops": [
+          0.25,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-25T02:29:38+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-15787128089753493320.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "15787128089753493320",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 1.5789724002469035e-05,
+      "win_rate": 0.5827338129496403
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "jtest/julian3@sha256:c985565dd8ef125c697596a9ddf9563cee5709412bd79f04f9e3f189c47654ee",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8697600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": null,
+        "leader_p_best": null,
+        "n_advanced": 1,
+        "n_entrants": 30,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 175,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-26T07:01:40+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-7738837034499501847.json",
+      "reject_reason": "contract_digest_mismatch: a6cbd5ec06ea46d27021c7edf1b178ff9f8ad1ca231f93ad95a9a7ffdfdf6a55 != 1fab797eb3d2cf17057f8ac73229462371cfa3af728fd96580eb05200231ad02",
+      "reward_uids": [],
+      "round_id": "7738837034499501847",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.06223602182558752,
+      "boot_p95": 0.3381883504103354,
+      "chal_gen_ref": "jtest/julian3@sha256:c985565dd8ef125c697596a9ddf9563cee5709412bd79f04f9e3f189c47654ee",
+      "chal_geomean": 0.05033771818650306,
+      "chal_hotkey": "5CXBxmjin6s7BArUDmLbh3FWmF7YuoppizBYUp4dku7s8UgT",
+      "chal_uid": 223,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8697600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 30,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.05236471213125517,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -0.030948811059516138,
+      "margin": 0.02,
+      "n_clusters": 72,
+      "n_participants": 175,
+      "n_rewarded": 2,
+      "n_windows": 423,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5882352941176471,
+          34
+        ],
+        "energy": [
+          0.782608695652174,
+          23
+        ],
+        "healthcare": [
+          0.9090909090909091,
+          132
+        ],
+        "nature": [
+          0.7194244604316546,
+          139
+        ],
+        "sales": [
+          0.875,
+          64
+        ],
+        "transport": [
+          0.8666666666666667,
+          15
+        ],
+        "web_cloudops": [
+          0.6875,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-25T15:27:46+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-7738837034499501847.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "7738837034499501847",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 2.6684419253211877e-44,
+      "win_rate": 0.7990543735224587
+    },
+    {
+      "boot_p50": 0.0614265280164704,
+      "boot_p95": 0.3358655664803877,
+      "chal_gen_ref": "jtest/julian3@sha256:c985565dd8ef125c697596a9ddf9563cee5709412bd79f04f9e3f189c47654ee",
+      "chal_geomean": 0.034166117199422266,
+      "chal_hotkey": "5CXBxmjin6s7BArUDmLbh3FWmF7YuoppizBYUp4dku7s8UgT",
+      "chal_uid": 223,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8697600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": null,
+        "leader_p_best": null,
+        "n_advanced": 1,
+        "n_entrants": 30,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.03560567148533034,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -0.03150354754577349,
+      "margin": 0.02,
+      "n_clusters": 72,
+      "n_participants": 175,
+      "n_rewarded": 2,
+      "n_windows": 423,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5882352941176471,
+          34
+        ],
+        "energy": [
+          0.782608695652174,
+          23
+        ],
+        "healthcare": [
+          0.9166666666666666,
+          132
+        ],
+        "nature": [
+          0.7122302158273381,
+          139
+        ],
+        "sales": [
+          0.859375,
+          64
+        ],
+        "transport": [
+          0.8666666666666667,
+          15
+        ],
+        "web_cloudops": [
+          0.625,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-26T05:14:53+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-7738837034499501847.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "7738837034499501847",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 2.9999346446461557e-44,
+      "win_rate": 0.7943262411347518
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "cascade-gen/cascade-heat3@sha256:d328f6f8c7b8f1c21bd7e54ca9f84356d337ded2bf741a194839312927e44266",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8704800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.12053972348868915,
+        "leader_p_best": 0.6187,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 193,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-27T15:45:52+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-14597972378946389402.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1910s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "14597972378946389402",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.04711760095744277,
+      "boot_p95": 0.22017196078401255,
+      "chal_gen_ref": "cascade-gen/cascade-heat3@sha256:d328f6f8c7b8f1c21bd7e54ca9f84356d337ded2bf741a194839312927e44266",
+      "chal_geomean": 0.31337225256714396,
+      "chal_hotkey": "5GHU9ZWZSgf3a3v3jD6Af4UxAUd3eTmwHuzFZ6SACZ3woP5f",
+      "chal_uid": 235,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8704800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.31973056098508584,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -0.17519551346898993,
+      "margin": 0.02,
+      "n_clusters": 205,
+      "n_participants": 197,
+      "n_rewarded": 2,
+      "n_windows": 571,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4307692307692308,
+          65
+        ],
+        "energy": [
+          0.7411764705882353,
+          85
+        ],
+        "healthcare": [
+          0.9072847682119205,
+          151
+        ],
+        "nature": [
+          0.6012658227848101,
+          158
+        ],
+        "sales": [
+          0.7164179104477612,
+          67
+        ],
+        "transport": [
+          0.6111111111111112,
+          18
+        ],
+        "web_cloudops": [
+          0.6666666666666666,
+          27
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-26T17:02:02+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-14597972378946389402.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "14597972378946389402",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 2.8012574091869194e-36,
+      "win_rate": 0.7005253940455342
+    },
+    {
+      "boot_p50": 0.04989179537140424,
+      "boot_p95": 0.2217492762884652,
+      "chal_gen_ref": "cascade-gen/cascade-heat3@sha256:d328f6f8c7b8f1c21bd7e54ca9f84356d337ded2bf741a194839312927e44266",
+      "chal_geomean": 0.19307325537971518,
+      "chal_hotkey": "5GHU9ZWZSgf3a3v3jD6Af4UxAUd3eTmwHuzFZ6SACZ3woP5f",
+      "chal_uid": 235,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8704800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.12053972348868915,
+        "leader_p_best": 0.6187,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.22175192708040128,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": -0.19303930705183345,
+      "margin": 0.02,
+      "n_clusters": 205,
+      "n_participants": 197,
+      "n_rewarded": 2,
+      "n_windows": 571,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4153846153846154,
+          65
+        ],
+        "energy": [
+          0.7411764705882353,
+          85
+        ],
+        "healthcare": [
+          0.9072847682119205,
+          151
+        ],
+        "nature": [
+          0.6012658227848101,
+          158
+        ],
+        "sales": [
+          0.7164179104477612,
+          67
+        ],
+        "transport": [
+          0.6111111111111112,
+          18
+        ],
+        "web_cloudops": [
+          0.6296296296296297,
+          27
+        ]
+      },
+      "post_round_king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "post_round_king_uid": 131,
+      "published_at": "2026-07-26T17:02:44+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-14597972378946389402.json",
+      "reject_reason": null,
+      "reward_uids": [
+        131,
+        64
+      ],
+      "round_id": "14597972378946389402",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 8.204534380721221e-36,
+      "win_rate": 0.6970227670753065
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8712000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.08988887880147028,
+        "leader_p_best": 0.1713,
+        "n_advanced": 1,
+        "n_entrants": 31,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 216,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-28T04:07:46+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-10447302782510174565.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1915s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "10447302782510174565",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.12549161933205139,
+      "boot_p95": 0.22580636922000946,
+      "chal_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "chal_geomean": 0.22722123129527713,
+      "chal_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "chal_uid": 22,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8712000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.08988887880147028,
+        "leader_p_best": 0.1713,
+        "n_advanced": 1,
+        "n_entrants": 31,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.26178474054608786,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": 0.06632502979748171,
+      "margin": 0.02,
+      "n_clusters": 185,
+      "n_participants": 215,
+      "n_rewarded": 3,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.40425531914893614,
+          47
+        ],
+        "energy": [
+          0.4470588235294118,
+          255
+        ],
+        "healthcare": [
+          0.75,
+          156
+        ],
+        "nature": [
+          0.5565217391304348,
+          115
+        ],
+        "sales": [
+          0.6923076923076923,
+          52
+        ],
+        "transport": [
+          0.568685376661743,
+          1354
+        ],
+        "web_cloudops": [
+          0.7142857142857143,
+          21
+        ]
+      },
+      "post_round_king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "post_round_king_uid": 22,
+      "published_at": "2026-07-28T04:34:05+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-10447302782510174565.json",
+      "reject_reason": null,
+      "reward_uids": [
+        22,
+        131,
+        64
+      ],
+      "round_id": "10447302782510174565",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 1.814755342321703e-19,
+      "win_rate": 0.5675
+    },
+    {
+      "boot_p50": 0.12511199710491902,
+      "boot_p95": 0.22542499925952222,
+      "chal_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "chal_geomean": 0.22725951002872408,
+      "chal_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "chal_uid": 22,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8712000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.08988887880147028,
+        "leader_p_best": 0.1713,
+        "n_advanced": 1,
+        "n_entrants": 31,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "jan/cascade9@sha256:c2d0d6b1b0eccafbc47930c1e86f973daeea2aeeda62529329c05608a1bdef1d",
+      "king_geomean": 0.2617329408689545,
+      "king_hotkey": "5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ",
+      "king_uid": 131,
+      "lcb": 0.06588541145447388,
+      "margin": 0.02,
+      "n_clusters": 185,
+      "n_participants": 210,
+      "n_rewarded": 3,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.40425531914893614,
+          47
+        ],
+        "energy": [
+          0.43529411764705883,
+          255
+        ],
+        "healthcare": [
+          0.75,
+          156
+        ],
+        "nature": [
+          0.5565217391304348,
+          115
+        ],
+        "sales": [
+          0.6730769230769231,
+          52
+        ],
+        "transport": [
+          0.5753323485967504,
+          1354
+        ],
+        "web_cloudops": [
+          0.7142857142857143,
+          21
+        ]
+      },
+      "post_round_king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "post_round_king_uid": 22,
+      "published_at": "2026-07-28T05:57:20+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-10447302782510174565.json",
+      "reject_reason": null,
+      "reward_uids": [
+        22,
+        131,
+        64
+      ],
+      "round_id": "10447302782510174565",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 3.160121794328865e-19,
+      "win_rate": 0.57
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "hippiusss/gen-9267478a80dd@sha256:a8a576f9b02b747d145e269d622331ab9e5b55286426f78b0c1e6b626dacb4fe",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8719200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": 0.012610084519717745,
+        "leader_p_best": 0.9215,
+        "n_advanced": 1,
+        "n_entrants": 36,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 222,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-28T20:52:49+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-1343011502599743683.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1915s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "1343011502599743683",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.03978490039163442,
+      "boot_p95": 0.08014298748612073,
+      "chal_gen_ref": "hippiusss/gen-9267478a80dd@sha256:a8a576f9b02b747d145e269d622331ab9e5b55286426f78b0c1e6b626dacb4fe",
+      "chal_geomean": 0.2673352964836389,
+      "chal_hotkey": "5CCuDJvesQ2ePpEUznmqMwgXLwBXtwmkMFw3DViBdNNcdSBo",
+      "chal_uid": 57,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8719200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": 0.012610084519717745,
+        "leader_p_best": 0.9215,
+        "n_advanced": 1,
+        "n_entrants": 36,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "king_geomean": 0.27896944867946816,
+      "king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "king_uid": 22,
+      "lcb": 0.007843779251116912,
+      "margin": 0.02,
+      "n_clusters": 211,
+      "n_participants": 222,
+      "n_rewarded": 3,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.6938775510204082,
+          49
+        ],
+        "energy": [
+          0.8270042194092827,
+          237
+        ],
+        "healthcare": [
+          0.6708074534161491,
+          161
+        ],
+        "nature": [
+          0.5258620689655172,
+          116
+        ],
+        "sales": [
+          0.4888888888888889,
+          45
+        ],
+        "transport": [
+          0.49708029197080295,
+          1370
+        ],
+        "web_cloudops": [
+          0.5909090909090909,
+          22
+        ]
+      },
+      "post_round_king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "post_round_king_uid": 22,
+      "published_at": "2026-07-28T20:22:53+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-1343011502599743683.json",
+      "reject_reason": null,
+      "reward_uids": [
+        22,
+        131,
+        64
+      ],
+      "round_id": "1343011502599743683",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 9.567010638975076e-15,
+      "win_rate": 0.5575
+    },
+    {
+      "boot_p50": 0.03952389072946448,
+      "boot_p95": 0.0802825434468629,
+      "chal_gen_ref": "hippiusss/gen-9267478a80dd@sha256:a8a576f9b02b747d145e269d622331ab9e5b55286426f78b0c1e6b626dacb4fe",
+      "chal_geomean": 0.26764531656035284,
+      "chal_hotkey": "5CCuDJvesQ2ePpEUznmqMwgXLwBXtwmkMFw3DViBdNNcdSBo",
+      "chal_uid": 57,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8719200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": 0.012610084519717745,
+        "leader_p_best": 0.9215,
+        "n_advanced": 1,
+        "n_entrants": 36,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "king_geomean": 0.27921249155535427,
+      "king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "king_uid": 22,
+      "lcb": 0.007122989754563911,
+      "margin": 0.02,
+      "n_clusters": 211,
+      "n_participants": 222,
+      "n_rewarded": 3,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.6938775510204082,
+          49
+        ],
+        "energy": [
+          0.8227848101265823,
+          237
+        ],
+        "healthcare": [
+          0.6521739130434783,
+          161
+        ],
+        "nature": [
+          0.5258620689655172,
+          116
+        ],
+        "sales": [
+          0.5333333333333333,
+          45
+        ],
+        "transport": [
+          0.5065693430656935,
+          1370
+        ],
+        "web_cloudops": [
+          0.5909090909090909,
+          22
+        ]
+      },
+      "post_round_king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "post_round_king_uid": 22,
+      "published_at": "2026-07-28T20:24:11+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-1343011502599743683.json",
+      "reject_reason": null,
+      "reward_uids": [
+        22,
+        131,
+        64
+      ],
+      "round_id": "1343011502599743683",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 1.8776441058229714e-14,
+      "win_rate": 0.563
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8726400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.02841011551109661,
+        "leader_p_best": 0.5034,
+        "n_advanced": 1,
+        "n_entrants": 34,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 208,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-30T01:19:58+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-16968040428939357615.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1916s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "16968040428939357615",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.11858574541213465,
+      "boot_p95": 0.15779435257806212,
+      "chal_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "chal_geomean": 0.2453475371776482,
+      "chal_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "chal_uid": 86,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8726400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.02841011551109661,
+        "leader_p_best": 0.5034,
+        "n_advanced": 1,
+        "n_entrants": 34,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "king_geomean": 0.2784748591795676,
+      "king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "king_uid": 22,
+      "lcb": 0.08294764916661333,
+      "margin": 0.02,
+      "n_clusters": 184,
+      "n_participants": 208,
+      "n_rewarded": 4,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.42105263157894735,
+          38
+        ],
+        "energy": [
+          0.8186046511627907,
+          215
+        ],
+        "healthcare": [
+          0.7801418439716312,
+          141
+        ],
+        "nature": [
+          0.5625,
+          112
+        ],
+        "sales": [
+          0.575,
+          40
+        ],
+        "transport": [
+          0.559748427672956,
+          1431
+        ],
+        "web_cloudops": [
+          0.5652173913043478,
+          23
+        ]
+      },
+      "post_round_king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "post_round_king_uid": 86,
+      "published_at": "2026-07-30T00:55:03+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-16968040428939357615.json",
+      "reject_reason": null,
+      "reward_uids": [
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "16968040428939357615",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 3.5870101320164e-23,
+      "win_rate": 0.601
+    },
+    {
+      "boot_p50": 0.11905939520663239,
+      "boot_p95": 0.15836656615185266,
+      "chal_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "chal_geomean": 0.24518202307433526,
+      "chal_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "chal_uid": 86,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8726400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.02841011551109661,
+        "leader_p_best": 0.5034,
+        "n_advanced": 1,
+        "n_entrants": 34,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "cascade-plan/cascade-heat15@sha256:7b29d635b96818fcfecc37eff50024bd2c3ad783a93566e59230e310069d0e62",
+      "king_geomean": 0.27842230684995545,
+      "king_hotkey": "5HfxSE4PGxD9vASEaSHkZKJmaUnupdj8rkGvt5a5Um4u6fC7",
+      "king_uid": 22,
+      "lcb": 0.08307650734860013,
+      "margin": 0.02,
+      "n_clusters": 184,
+      "n_participants": 208,
+      "n_rewarded": 4,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.42105263157894735,
+          38
+        ],
+        "energy": [
+          0.8186046511627907,
+          215
+        ],
+        "healthcare": [
+          0.7801418439716312,
+          141
+        ],
+        "nature": [
+          0.5714285714285714,
+          112
+        ],
+        "sales": [
+          0.625,
+          40
+        ],
+        "transport": [
+          0.5555555555555556,
+          1431
+        ],
+        "web_cloudops": [
+          0.6086956521739131,
+          23
+        ]
+      },
+      "post_round_king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "post_round_king_uid": 86,
+      "published_at": "2026-07-30T00:49:04+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-16968040428939357615.json",
+      "reject_reason": null,
+      "reward_uids": [
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "16968040428939357615",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 5.184762476381388e-23,
+      "win_rate": 0.6
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "5hgaju63n9qnva6btdpmds58muwvamxlkuhxokwwhs1yiyg9/gen-3a389397057e@sha256:ea736fadf3849cd5b8e74d164366124efecb4312d90cbb70f968b3e82f7dc810",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8726400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.04505280580090979,
+        "leader_p_best": 0.4503,
+        "n_advanced": 1,
+        "n_entrants": 5,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 197,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-30T07:00:47+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-7698442793204422840.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1803s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "7698442793204422840",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": -0.0902921415329439,
+      "boot_p95": -0.06279613275223647,
+      "chal_gen_ref": "5hgaju63n9qnva6btdpmds58muwvamxlkuhxokwwhs1yiyg9/gen-3a389397057e@sha256:ea736fadf3849cd5b8e74d164366124efecb4312d90cbb70f968b3e82f7dc810",
+      "chal_geomean": 0.2617774045985427,
+      "chal_hotkey": "5G3gwHNMuMXnuQrdtMKBe7Ph8D5Ky4oKMNGWcBAYWBBo213D",
+      "chal_uid": 125,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8730000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.04505280580090979,
+        "leader_p_best": 0.4503,
+        "n_advanced": 1,
+        "n_entrants": 5,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "king_geomean": 0.23995387353047357,
+      "king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "king_uid": 86,
+      "lcb": -0.12413290506602627,
+      "margin": 0.02,
+      "n_clusters": 183,
+      "n_participants": 204,
+      "n_rewarded": 4,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4878048780487805,
+          41
+        ],
+        "energy": [
+          0.23222748815165878,
+          211
+        ],
+        "healthcare": [
+          0.3951612903225806,
+          124
+        ],
+        "nature": [
+          0.34210526315789475,
+          114
+        ],
+        "sales": [
+          0.375,
+          40
+        ],
+        "transport": [
+          0.44291609353507566,
+          1454
+        ],
+        "web_cloudops": [
+          0.5,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "post_round_king_uid": 86,
+      "published_at": "2026-07-30T06:36:54+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-7698442793204422840.json",
+      "reject_reason": null,
+      "reward_uids": [
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "7698442793204422840",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 5.5681732228672967e-14,
+      "win_rate": 0.412
+    },
+    {
+      "boot_p50": -0.09068444911730653,
+      "boot_p95": -0.062918541125639,
+      "chal_gen_ref": "5hgaju63n9qnva6btdpmds58muwvamxlkuhxokwwhs1yiyg9/gen-3a389397057e@sha256:ea736fadf3849cd5b8e74d164366124efecb4312d90cbb70f968b3e82f7dc810",
+      "chal_geomean": 0.2617920375489567,
+      "chal_hotkey": "5G3gwHNMuMXnuQrdtMKBe7Ph8D5Ky4oKMNGWcBAYWBBo213D",
+      "chal_uid": 125,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8730000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.04505280580090979,
+        "leader_p_best": 0.4503,
+        "n_advanced": 1,
+        "n_entrants": 5,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "king_geomean": 0.23987455754632694,
+      "king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "king_uid": 86,
+      "lcb": -0.12499985697827624,
+      "margin": 0.02,
+      "n_clusters": 183,
+      "n_participants": 204,
+      "n_rewarded": 4,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4878048780487805,
+          41
+        ],
+        "energy": [
+          0.23222748815165878,
+          211
+        ],
+        "healthcare": [
+          0.4112903225806452,
+          124
+        ],
+        "nature": [
+          0.32456140350877194,
+          114
+        ],
+        "sales": [
+          0.4,
+          40
+        ],
+        "transport": [
+          0.44291609353507566,
+          1454
+        ],
+        "web_cloudops": [
+          0.5,
+          16
+        ]
+      },
+      "post_round_king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "post_round_king_uid": 86,
+      "published_at": "2026-07-30T06:33:22+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-7698442793204422840.json",
+      "reject_reason": null,
+      "reward_uids": [
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "7698442793204422840",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 2.573794533621694e-14,
+      "win_rate": 0.4125
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8733600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.0003866353062961325,
+        "leader_p_best": 0.9234,
+        "n_advanced": 1,
+        "n_entrants": 19,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 213,
+      "n_rewarded": 0,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-30T14:31:21+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-5446921119323382097.json",
+      "reject_reason": "pool_pin_unverifiable: provenance lookup failed persistently (1920s > 1800s grace): s3_get_failed: pool/index.json: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied",
+      "reward_uids": [],
+      "round_id": "5446921119323382097",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": 0.06830424226449905,
+      "boot_p95": 0.12627744610949992,
+      "chal_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "chal_geomean": 0.23326655166773524,
+      "chal_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "chal_uid": 158,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8733600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.0003866353062961325,
+        "leader_p_best": 0.9234,
+        "n_advanced": 1,
+        "n_entrants": 19,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "king_geomean": 0.2510365306265736,
+      "king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "king_uid": 86,
+      "lcb": 0.023357592507951903,
+      "margin": 0.02,
+      "n_clusters": 192,
+      "n_participants": 214,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.6046511627906976,
+          43
+        ],
+        "energy": [
+          0.775609756097561,
+          205
+        ],
+        "healthcare": [
+          0.5625,
+          128
+        ],
+        "nature": [
+          0.47863247863247865,
+          117
+        ],
+        "sales": [
+          0.47619047619047616,
+          42
+        ],
+        "transport": [
+          0.5180305131761442,
+          1442
+        ],
+        "web_cloudops": [
+          0.6086956521739131,
+          23
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-07-30T14:00:44+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-5446921119323382097.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "5446921119323382097",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 3.867692746231461e-05,
+      "win_rate": 0.547
+    },
+    {
+      "boot_p50": 0.06845616594531542,
+      "boot_p95": 0.12634774607063848,
+      "chal_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "chal_geomean": 0.23335690048160362,
+      "chal_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "chal_uid": 158,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8733600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.0003866353062961325,
+        "leader_p_best": 0.9234,
+        "n_advanced": 1,
+        "n_entrants": 19,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "buddy777/gen-76e283f5465a@sha256:a4e1ca5889c0cb8fe49d92cce341983fca3d9b3f6e12a011e7290eebb8d97177",
+      "king_geomean": 0.2511668511342568,
+      "king_hotkey": "5ChSeTyWeKrj8QeA6CRy8P8VkBX28TUs1qeWbBrfmLCHRhEi",
+      "king_uid": 86,
+      "lcb": 0.02358405116711013,
+      "margin": 0.02,
+      "n_clusters": 192,
+      "n_participants": 214,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.6046511627906976,
+          43
+        ],
+        "energy": [
+          0.775609756097561,
+          205
+        ],
+        "healthcare": [
+          0.5546875,
+          128
+        ],
+        "nature": [
+          0.5042735042735043,
+          117
+        ],
+        "sales": [
+          0.47619047619047616,
+          42
+        ],
+        "transport": [
+          0.5159500693481276,
+          1442
+        ],
+        "web_cloudops": [
+          0.6086956521739131,
+          23
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-07-30T14:01:53+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-5446921119323382097.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "5446921119323382097",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 3.637498242131126e-05,
+      "win_rate": 0.5465
+    },
+    {
+      "boot_p50": null,
+      "boot_p95": null,
+      "chal_gen_ref": "too-tired/gen2@sha256:a283c8c0ad75f7ec3118d50fc59f5a5a5e7020aa460a2c7ac6026c61b820fa2a",
+      "chal_geomean": null,
+      "chal_hotkey": null,
+      "chal_uid": null,
+      "challenger_wins_round": null,
+      "dethroned": null,
+      "epoch_start_block": 8737200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03366359784843736,
+        "leader_p_best": 0.3454,
+        "n_advanced": 1,
+        "n_entrants": 24,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": null,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": null,
+      "king_hotkey": null,
+      "king_uid": null,
+      "lcb": null,
+      "margin": null,
+      "n_clusters": null,
+      "n_participants": 222,
+      "n_rewarded": 1,
+      "n_windows": null,
+      "per_domain_win_rate": null,
+      "post_round_king_hotkey": null,
+      "post_round_king_uid": null,
+      "published_at": "2026-07-31T02:06:18+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-16142272493634565511.json",
+      "reject_reason": "king_resyncing: champion 5EHdCn2GQcsMDe8c74c8C5zfUaQxKqda9z6wHkZAD9mRssTJ != trained king 5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "reward_uids": [
+        131
+      ],
+      "round_id": "16142272493634565511",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "rejected",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": null,
+      "win_rate": null
+    },
+    {
+      "boot_p50": -0.008558782220751623,
+      "boot_p95": 0.012622068439792404,
+      "chal_gen_ref": "too-tired/gen2@sha256:a283c8c0ad75f7ec3118d50fc59f5a5a5e7020aa460a2c7ac6026c61b820fa2a",
+      "chal_geomean": 0.22485272298485784,
+      "chal_hotkey": "5HGHvFpZXCNj1fa3BEUeQxY2na9WJC4LAx9Qzck893fcByAp",
+      "chal_uid": 118,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8737200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03366359784843736,
+        "leader_p_best": 0.3454,
+        "n_advanced": 1,
+        "n_entrants": 24,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.22266834559268686,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.036915937585741763,
+      "margin": 0.02,
+      "n_clusters": 188,
+      "n_participants": 222,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5151515151515151,
+          33
+        ],
+        "energy": [
+          0.43902439024390244,
+          205
+        ],
+        "healthcare": [
+          0.3695652173913043,
+          138
+        ],
+        "nature": [
+          0.6129032258064516,
+          124
+        ],
+        "sales": [
+          0.4838709677419355,
+          31
+        ],
+        "transport": [
+          0.5279503105590062,
+          1449
+        ],
+        "web_cloudops": [
+          0.55,
+          20
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-07-31T02:06:40+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-16142272493634565511.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "16142272493634565511",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.853972183026202,
+      "win_rate": 0.5125
+    },
+    {
+      "boot_p50": -0.008817770435168097,
+      "boot_p95": 0.012332318076999412,
+      "chal_gen_ref": "too-tired/gen2@sha256:a283c8c0ad75f7ec3118d50fc59f5a5a5e7020aa460a2c7ac6026c61b820fa2a",
+      "chal_geomean": 0.22483149774999053,
+      "chal_hotkey": "5HGHvFpZXCNj1fa3BEUeQxY2na9WJC4LAx9Qzck893fcByAp",
+      "chal_uid": 118,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8737200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03366359784843736,
+        "leader_p_best": 0.3454,
+        "n_advanced": 1,
+        "n_entrants": 24,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.22257812618006817,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.037409050908482136,
+      "margin": 0.02,
+      "n_clusters": 188,
+      "n_participants": 222,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5151515151515151,
+          33
+        ],
+        "energy": [
+          0.43902439024390244,
+          205
+        ],
+        "healthcare": [
+          0.35507246376811596,
+          138
+        ],
+        "nature": [
+          0.6048387096774194,
+          124
+        ],
+        "sales": [
+          0.4838709677419355,
+          31
+        ],
+        "transport": [
+          0.5244996549344375,
+          1449
+        ],
+        "web_cloudops": [
+          0.55,
+          20
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-07-31T02:06:27+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-16142272493634565511.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "16142272493634565511",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.7203429224386679,
+      "win_rate": 0.5085
+    },
+    {
+      "boot_p50": 0.010092444967067397,
+      "boot_p95": 0.019671524429629102,
+      "chal_gen_ref": "buddy777/gen-d4871f4eba85@sha256:97b67a676934c9e8377cb95fe4b2380d77062ee473e8d9c006cd20c47b3866f1",
+      "chal_geomean": 0.20029841987701744,
+      "chal_hotkey": "5Fs8qZVuDyfAGFXvLnBEZSP1j2WDhHN3wtJbMJshxJAwxmC5",
+      "chal_uid": 159,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8740800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03682226421359271,
+        "leader_p_best": 0.4534,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.20235004380944402,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.001671183744902742,
+      "margin": 0.02,
+      "n_clusters": 194,
+      "n_participants": 221,
+      "n_rewarded": 1,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.2978723404255319,
+          47
+        ],
+        "energy": [
+          0.5565610859728507,
+          221
+        ],
+        "healthcare": [
+          0.392,
+          125
+        ],
+        "nature": [
+          0.42105263157894735,
+          114
+        ],
+        "sales": [
+          0.47619047619047616,
+          42
+        ],
+        "transport": [
+          0.5525400139178844,
+          1437
+        ],
+        "web_cloudops": [
+          0.6428571428571429,
+          14
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-07-31T17:56:27+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-5223457254632082509.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158
+      ],
+      "round_id": "5223457254632082509",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 0.0013920338762919327,
+      "win_rate": 0.5285
+    },
+    {
+      "boot_p50": 0.010938746899254944,
+      "boot_p95": 0.02053340234819849,
+      "chal_gen_ref": "buddy777/gen-d4871f4eba85@sha256:97b67a676934c9e8377cb95fe4b2380d77062ee473e8d9c006cd20c47b3866f1",
+      "chal_geomean": 0.20014967765149239,
+      "chal_hotkey": "5Fs8qZVuDyfAGFXvLnBEZSP1j2WDhHN3wtJbMJshxJAwxmC5",
+      "chal_uid": 159,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8740800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03682226421359271,
+        "leader_p_best": 0.4534,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.202368325703618,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.0009571966976472545,
+      "margin": 0.02,
+      "n_clusters": 194,
+      "n_participants": 221,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.2978723404255319,
+          47
+        ],
+        "energy": [
+          0.5565610859728507,
+          221
+        ],
+        "healthcare": [
+          0.384,
+          125
+        ],
+        "nature": [
+          0.4298245614035088,
+          114
+        ],
+        "sales": [
+          0.47619047619047616,
+          42
+        ],
+        "transport": [
+          0.5608907446068198,
+          1437
+        ],
+        "web_cloudops": [
+          0.6428571428571429,
+          14
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-07-31T18:01:21+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-5223457254632082509.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "5223457254632082509",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.0003177179935031128,
+      "win_rate": 0.5345
+    },
+    {
+      "boot_p50": 0.010092295714930814,
+      "boot_p95": 0.019671698681922634,
+      "chal_gen_ref": "buddy777/gen-d4871f4eba85@sha256:97b67a676934c9e8377cb95fe4b2380d77062ee473e8d9c006cd20c47b3866f1",
+      "chal_geomean": 0.20029842048291946,
+      "chal_hotkey": "5Fs8qZVuDyfAGFXvLnBEZSP1j2WDhHN3wtJbMJshxJAwxmC5",
+      "chal_uid": 159,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8740800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03682226421359271,
+        "leader_p_best": 0.4534,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.20235005646405857,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.001670339564871471,
+      "margin": 0.02,
+      "n_clusters": 194,
+      "n_participants": 221,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.2978723404255319,
+          47
+        ],
+        "energy": [
+          0.5565610859728507,
+          221
+        ],
+        "healthcare": [
+          0.392,
+          125
+        ],
+        "nature": [
+          0.42105263157894735,
+          114
+        ],
+        "sales": [
+          0.47619047619047616,
+          42
+        ],
+        "transport": [
+          0.5525400139178844,
+          1437
+        ],
+        "web_cloudops": [
+          0.6428571428571429,
+          14
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-07-31T17:57:47+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-5223457254632082509.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "5223457254632082509",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.0013920338762919327,
+      "win_rate": 0.5285
+    },
+    {
+      "boot_p50": 0.024585216618569015,
+      "boot_p95": 0.037763003838671864,
+      "chal_gen_ref": "makesomething/cascade-r1@sha256:caf2af06adf38f6cf8778b2f008435ec579cf61dc9b498f2ab366646912f1ec1",
+      "chal_geomean": 0.19168831128599248,
+      "chal_hotkey": "5GQkwWQLRtBgYS58LPAU84XosRr5yu7WXJ81E8szpGSi2pi3",
+      "chal_uid": 205,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8744400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.021864770107133828,
+        "leader_p_best": 0.4728,
+        "n_advanced": 1,
+        "n_entrants": 16,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.19659147417268938,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": 0.012160016016083812,
+      "margin": 0.02,
+      "n_clusters": 179,
+      "n_participants": 210,
+      "n_rewarded": 1,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4897959183673469,
+          49
+        ],
+        "energy": [
+          0.7272727272727273,
+          209
+        ],
+        "healthcare": [
+          0.4330708661417323,
+          127
+        ],
+        "nature": [
+          0.453781512605042,
+          119
+        ],
+        "sales": [
+          0.375,
+          40
+        ],
+        "transport": [
+          0.5364330326162388,
+          1441
+        ],
+        "web_cloudops": [
+          0.6666666666666666,
+          15
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-08-01T08:19:59+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-17284706517346827917.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158
+      ],
+      "round_id": "17284706517346827917",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 0.000262000688417818,
+      "win_rate": 0.5415
+    },
+    {
+      "boot_p50": 0.02564984474303624,
+      "boot_p95": 0.03851546137777263,
+      "chal_gen_ref": "makesomething/cascade-r1@sha256:caf2af06adf38f6cf8778b2f008435ec579cf61dc9b498f2ab366646912f1ec1",
+      "chal_geomean": 0.19155521489443836,
+      "chal_hotkey": "5GQkwWQLRtBgYS58LPAU84XosRr5yu7WXJ81E8szpGSi2pi3",
+      "chal_uid": 205,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8744400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.021864770107133828,
+        "leader_p_best": 0.4728,
+        "n_advanced": 1,
+        "n_entrants": 16,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.1966743188709727,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": 0.0134432984738731,
+      "margin": 0.02,
+      "n_clusters": 179,
+      "n_participants": 209,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.46938775510204084,
+          49
+        ],
+        "energy": [
+          0.7320574162679426,
+          209
+        ],
+        "healthcare": [
+          0.4251968503937008,
+          127
+        ],
+        "nature": [
+          0.44537815126050423,
+          119
+        ],
+        "sales": [
+          0.35,
+          40
+        ],
+        "transport": [
+          0.5357390700902152,
+          1441
+        ],
+        "web_cloudops": [
+          0.6666666666666666,
+          15
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-08-01T08:30:33+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-17284706517346827917.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "17284706517346827917",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.00020548232452262028,
+      "win_rate": 0.5395
+    },
+    {
+      "boot_p50": 0.02458498095814198,
+      "boot_p95": 0.0377619156060201,
+      "chal_gen_ref": "makesomething/cascade-r1@sha256:caf2af06adf38f6cf8778b2f008435ec579cf61dc9b498f2ab366646912f1ec1",
+      "chal_geomean": 0.19168837038245345,
+      "chal_hotkey": "5GQkwWQLRtBgYS58LPAU84XosRr5yu7WXJ81E8szpGSi2pi3",
+      "chal_uid": 205,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8744400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.021864770107133828,
+        "leader_p_best": 0.4728,
+        "n_advanced": 1,
+        "n_entrants": 16,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.19659142141451805,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": 0.012160445604496336,
+      "margin": 0.02,
+      "n_clusters": 179,
+      "n_participants": 210,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4897959183673469,
+          49
+        ],
+        "energy": [
+          0.7272727272727273,
+          209
+        ],
+        "healthcare": [
+          0.4330708661417323,
+          127
+        ],
+        "nature": [
+          0.453781512605042,
+          119
+        ],
+        "sales": [
+          0.375,
+          40
+        ],
+        "transport": [
+          0.5364330326162388,
+          1441
+        ],
+        "web_cloudops": [
+          0.6666666666666666,
+          15
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-08-01T08:20:12+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-17284706517346827917.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "17284706517346827917",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.00026204018297144865,
+      "win_rate": 0.5415
+    },
+    {
+      "boot_p50": 0.010348081379415924,
+      "boot_p95": 0.03520029066436432,
+      "chal_gen_ref": "jan/gen3@sha256:8a9f742019244c6cf1e44cdad5e38b7d36e6ded3ade8edd8fcd37cb43235c637",
+      "chal_geomean": 0.1965935991820294,
+      "chal_hotkey": "5HdLxPUFa5ThMpZuhFrN2mwhmZvet1SZLadtvruDvJ4GQ5MM",
+      "chal_uid": 228,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8748000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.024403790427585132,
+        "leader_p_best": 0.3256,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.19861747154678233,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.01934035998594282,
+      "margin": 0.02,
+      "n_clusters": 176,
+      "n_participants": 219,
+      "n_rewarded": 1,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.325,
+          40
+        ],
+        "energy": [
+          0.18309859154929578,
+          213
+        ],
+        "healthcare": [
+          0.3939393939393939,
+          132
+        ],
+        "nature": [
+          0.36893203883495146,
+          103
+        ],
+        "sales": [
+          0.27906976744186046,
+          43
+        ],
+        "transport": [
+          0.5462068965517242,
+          1450
+        ],
+        "web_cloudops": [
+          0.42105263157894735,
+          19
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-08-01T14:04:12+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-7999553504459805249.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158
+      ],
+      "round_id": "7999553504459805249",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 0.0005950626214357635,
+      "win_rate": 0.477
+    },
+    {
+      "boot_p50": 0.009647756975380851,
+      "boot_p95": 0.03451974636279663,
+      "chal_gen_ref": "jan/gen3@sha256:8a9f742019244c6cf1e44cdad5e38b7d36e6ded3ade8edd8fcd37cb43235c637",
+      "chal_geomean": 0.1966005263706049,
+      "chal_hotkey": "5HdLxPUFa5ThMpZuhFrN2mwhmZvet1SZLadtvruDvJ4GQ5MM",
+      "chal_uid": 228,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8748000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.024403790427585132,
+        "leader_p_best": 0.3256,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.1984865641622223,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.020032733113987563,
+      "margin": 0.02,
+      "n_clusters": 176,
+      "n_participants": 219,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.275,
+          40
+        ],
+        "energy": [
+          0.18309859154929578,
+          213
+        ],
+        "healthcare": [
+          0.3939393939393939,
+          132
+        ],
+        "nature": [
+          0.36893203883495146,
+          103
+        ],
+        "sales": [
+          0.27906976744186046,
+          43
+        ],
+        "transport": [
+          0.5372413793103449,
+          1450
+        ],
+        "web_cloudops": [
+          0.47368421052631576,
+          19
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-08-01T14:03:15+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-7999553504459805249.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "7999553504459805249",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.0001860314664314278,
+      "win_rate": 0.47
+    },
+    {
+      "boot_p50": 0.010348084609753084,
+      "boot_p95": 0.03519972289115121,
+      "chal_gen_ref": "jan/gen3@sha256:8a9f742019244c6cf1e44cdad5e38b7d36e6ded3ade8edd8fcd37cb43235c637",
+      "chal_geomean": 0.19659371960078828,
+      "chal_hotkey": "5HdLxPUFa5ThMpZuhFrN2mwhmZvet1SZLadtvruDvJ4GQ5MM",
+      "chal_uid": 228,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8748000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.024403790427585132,
+        "leader_p_best": 0.3256,
+        "n_advanced": 1,
+        "n_entrants": 20,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.1986175494470198,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": -0.019339976426898893,
+      "margin": 0.02,
+      "n_clusters": 176,
+      "n_participants": 219,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.325,
+          40
+        ],
+        "energy": [
+          0.18309859154929578,
+          213
+        ],
+        "healthcare": [
+          0.3939393939393939,
+          132
+        ],
+        "nature": [
+          0.36893203883495146,
+          103
+        ],
+        "sales": [
+          0.27906976744186046,
+          43
+        ],
+        "transport": [
+          0.5462068965517242,
+          1450
+        ],
+        "web_cloudops": [
+          0.42105263157894735,
+          19
+        ]
+      },
+      "post_round_king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "post_round_king_uid": 158,
+      "published_at": "2026-08-01T14:05:07+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-7999553504459805249.json",
+      "reject_reason": null,
+      "reward_uids": [
+        158,
+        86,
+        22,
+        131,
+        64
+      ],
+      "round_id": "7999553504459805249",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.0005960833008761273,
+      "win_rate": 0.477
+    },
+    {
+      "boot_p50": 0.07225624454544537,
+      "boot_p95": 0.09684812573355014,
+      "chal_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "chal_geomean": 0.18421221174572996,
+      "chal_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "chal_uid": 246,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8751600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.0035037577833456623,
+        "leader_p_best": 0.6891,
+        "n_advanced": 1,
+        "n_entrants": 24,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.19860422695014576,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": 0.04766068968959894,
+      "margin": 0.02,
+      "n_clusters": 187,
+      "n_participants": 216,
+      "n_rewarded": 2,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.42857142857142855,
+          42
+        ],
+        "energy": [
+          0.6509433962264151,
+          212
+        ],
+        "healthcare": [
+          0.5039370078740157,
+          127
+        ],
+        "nature": [
+          0.6052631578947368,
+          114
+        ],
+        "sales": [
+          0.6388888888888888,
+          36
+        ],
+        "transport": [
+          0.5413223140495868,
+          1452
+        ],
+        "web_cloudops": [
+          0.35294117647058826,
+          17
+        ]
+      },
+      "post_round_king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "post_round_king_uid": 246,
+      "published_at": "2026-08-02T06:04:57+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-17133205525839502258.json",
+      "reject_reason": null,
+      "reward_uids": [
+        246,
+        158
+      ],
+      "round_id": "17133205525839502258",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 1.2504934355701503e-07,
+      "win_rate": 0.552
+    },
+    {
+      "boot_p50": 0.07263603765692232,
+      "boot_p95": 0.09748553197851863,
+      "chal_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "chal_geomean": 0.18419328206977859,
+      "chal_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "chal_uid": 246,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8751600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.0035037577833456623,
+        "leader_p_best": 0.6891,
+        "n_advanced": 1,
+        "n_entrants": 24,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.19865972850273236,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": 0.047824661901614295,
+      "margin": 0.02,
+      "n_clusters": 187,
+      "n_participants": 216,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4523809523809524,
+          42
+        ],
+        "energy": [
+          0.6509433962264151,
+          212
+        ],
+        "healthcare": [
+          0.5118110236220472,
+          127
+        ],
+        "nature": [
+          0.6052631578947368,
+          114
+        ],
+        "sales": [
+          0.6388888888888888,
+          36
+        ],
+        "transport": [
+          0.5426997245179064,
+          1452
+        ],
+        "web_cloudops": [
+          0.35294117647058826,
+          17
+        ]
+      },
+      "post_round_king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "post_round_king_uid": 246,
+      "published_at": "2026-08-02T06:08:35+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-17133205525839502258.json",
+      "reject_reason": null,
+      "reward_uids": [
+        246,
+        158,
+        86,
+        22,
+        131
+      ],
+      "round_id": "17133205525839502258",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 1.0780093866878953e-07,
+      "win_rate": 0.554
+    },
+    {
+      "boot_p50": 0.07225665533882264,
+      "boot_p95": 0.09684882097432423,
+      "chal_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "chal_geomean": 0.18421207017430313,
+      "chal_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "chal_uid": 246,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8751600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.0035037577833456623,
+        "leader_p_best": 0.6891,
+        "n_advanced": 1,
+        "n_entrants": 24,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "foreverking/gen-174dcba780e5@hf:ad5b79f60fa56ea43cdb2a9969978d1307a6323a",
+      "king_geomean": 0.1986042150462221,
+      "king_hotkey": "5EHRZQYxSe7vpn2QTMgLTqWd3PLSccZWkVuzz4YZXKk8FyHy",
+      "king_uid": 158,
+      "lcb": 0.04766098580236763,
+      "margin": 0.02,
+      "n_clusters": 187,
+      "n_participants": 216,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.42857142857142855,
+          42
+        ],
+        "energy": [
+          0.6509433962264151,
+          212
+        ],
+        "healthcare": [
+          0.5039370078740157,
+          127
+        ],
+        "nature": [
+          0.6052631578947368,
+          114
+        ],
+        "sales": [
+          0.6388888888888888,
+          36
+        ],
+        "transport": [
+          0.5413223140495868,
+          1452
+        ],
+        "web_cloudops": [
+          0.35294117647058826,
+          17
+        ]
+      },
+      "post_round_king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "post_round_king_uid": 246,
+      "published_at": "2026-08-02T06:05:32+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-17133205525839502258.json",
+      "reject_reason": null,
+      "reward_uids": [
+        246,
+        158,
+        86,
+        22,
+        131
+      ],
+      "round_id": "17133205525839502258",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 1.2491715746867156e-07,
+      "win_rate": 0.552
+    },
+    {
+      "boot_p50": 0.0018444993783880556,
+      "boot_p95": 0.028793748553579655,
+      "chal_gen_ref": "angry-bird/gen-dfb6a4526f79@hf:f041b15186042b96fcc316eba620dd7c2f2e6bc2",
+      "chal_geomean": 0.17587794913929636,
+      "chal_hotkey": "5D4jTie3XSLHaBccz3Xs7PPzPsQ3HZvFtTNMx4yBGadLXiAq",
+      "chal_uid": 12,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8755200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03641355390050083,
+        "leader_p_best": 0.6432,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "king_geomean": 0.17597484425959073,
+      "king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "king_uid": 246,
+      "lcb": -0.031779949554574125,
+      "margin": 0.02,
+      "n_clusters": 178,
+      "n_participants": 216,
+      "n_rewarded": 2,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.425531914893617,
+          47
+        ],
+        "energy": [
+          0.3497536945812808,
+          203
+        ],
+        "healthcare": [
+          0.47692307692307695,
+          130
+        ],
+        "nature": [
+          0.42990654205607476,
+          107
+        ],
+        "sales": [
+          0.39473684210526316,
+          38
+        ],
+        "transport": [
+          0.44794520547945205,
+          1460
+        ],
+        "web_cloudops": [
+          0.5333333333333333,
+          15
+        ]
+      },
+      "post_round_king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "post_round_king_uid": 246,
+      "published_at": "2026-08-02T13:52:04+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-14373571710785222348.json",
+      "reject_reason": null,
+      "reward_uids": [
+        246,
+        158
+      ],
+      "round_id": "14373571710785222348",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 1.5307043336104597e-17,
+      "win_rate": 0.438
+    },
+    {
+      "boot_p50": 0.0020498085253527346,
+      "boot_p95": 0.02911985665639101,
+      "chal_gen_ref": "angry-bird/gen-dfb6a4526f79@hf:f041b15186042b96fcc316eba620dd7c2f2e6bc2",
+      "chal_geomean": 0.17580677397616506,
+      "chal_hotkey": "5D4jTie3XSLHaBccz3Xs7PPzPsQ3HZvFtTNMx4yBGadLXiAq",
+      "chal_uid": 12,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8755200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03641355390050083,
+        "leader_p_best": 0.6432,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "king_geomean": 0.17592499252083785,
+      "king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "king_uid": 246,
+      "lcb": -0.03200567486256998,
+      "margin": 0.02,
+      "n_clusters": 178,
+      "n_participants": 210,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.40425531914893614,
+          47
+        ],
+        "energy": [
+          0.33497536945812806,
+          203
+        ],
+        "healthcare": [
+          0.5,
+          130
+        ],
+        "nature": [
+          0.3925233644859813,
+          107
+        ],
+        "sales": [
+          0.3684210526315789,
+          38
+        ],
+        "transport": [
+          0.4534246575342466,
+          1460
+        ],
+        "web_cloudops": [
+          0.6,
+          15
+        ]
+      },
+      "post_round_king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "post_round_king_uid": 246,
+      "published_at": "2026-08-02T17:42:03+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-14373571710785222348.json",
+      "reject_reason": null,
+      "reward_uids": [
+        246,
+        158,
+        86,
+        22,
+        131
+      ],
+      "round_id": "14373571710785222348",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 1.856701316081525e-17,
+      "win_rate": 0.4395
+    },
+    {
+      "boot_p50": 0.0018458608521543791,
+      "boot_p95": 0.028793631213666494,
+      "chal_gen_ref": "angry-bird/gen-dfb6a4526f79@hf:f041b15186042b96fcc316eba620dd7c2f2e6bc2",
+      "chal_geomean": 0.1758779473077617,
+      "chal_hotkey": "5D4jTie3XSLHaBccz3Xs7PPzPsQ3HZvFtTNMx4yBGadLXiAq",
+      "chal_uid": 12,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8755200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.03641355390050083,
+        "leader_p_best": 0.6432,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "king_geomean": 0.175974966251924,
+      "king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "king_uid": 246,
+      "lcb": -0.03177794115268937,
+      "margin": 0.02,
+      "n_clusters": 178,
+      "n_participants": 216,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.425531914893617,
+          47
+        ],
+        "energy": [
+          0.3497536945812808,
+          203
+        ],
+        "healthcare": [
+          0.47692307692307695,
+          130
+        ],
+        "nature": [
+          0.42990654205607476,
+          107
+        ],
+        "sales": [
+          0.39473684210526316,
+          38
+        ],
+        "transport": [
+          0.44794520547945205,
+          1460
+        ],
+        "web_cloudops": [
+          0.5333333333333333,
+          15
+        ]
+      },
+      "post_round_king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "post_round_king_uid": 246,
+      "published_at": "2026-08-02T13:52:32+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-14373571710785222348.json",
+      "reject_reason": null,
+      "reward_uids": [
+        246,
+        158,
+        86,
+        22,
+        131
+      ],
+      "round_id": "14373571710785222348",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 1.5296807381703998e-17,
+      "win_rate": 0.438
+    },
+    {
+      "boot_p50": 0.050516332388783114,
+      "boot_p95": 0.0764181823585019,
+      "chal_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "chal_geomean": 0.16914240966611213,
+      "chal_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "chal_uid": 49,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8758800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.016691366901307184,
+        "leader_p_best": 0.646,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "king_geomean": 0.17822205703450267,
+      "king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "king_uid": 246,
+      "lcb": 0.026466747406724823,
+      "margin": 0.02,
+      "n_clusters": 203,
+      "n_participants": 209,
+      "n_rewarded": 3,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.46511627906976744,
+          43
+        ],
+        "energy": [
+          0.48623853211009177,
+          218
+        ],
+        "healthcare": [
+          0.6015625,
+          128
+        ],
+        "nature": [
+          0.44954128440366975,
+          109
+        ],
+        "sales": [
+          0.4857142857142857,
+          35
+        ],
+        "transport": [
+          0.5,
+          1448
+        ],
+        "web_cloudops": [
+          0.5789473684210527,
+          19
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-03T02:05:03+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-14318811816279377825.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158
+      ],
+      "round_id": "14318811816279377825",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 0.7354038898941759,
+      "win_rate": 0.502
+    },
+    {
+      "boot_p50": 0.05047523908037427,
+      "boot_p95": 0.07602315814613265,
+      "chal_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "chal_geomean": 0.16906656422145078,
+      "chal_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "chal_uid": 49,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8758800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.016691366901307184,
+        "leader_p_best": 0.646,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "king_geomean": 0.17813098295508586,
+      "king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "king_uid": 246,
+      "lcb": 0.026812849636575927,
+      "margin": 0.02,
+      "n_clusters": 203,
+      "n_participants": 209,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4418604651162791,
+          43
+        ],
+        "energy": [
+          0.481651376146789,
+          218
+        ],
+        "healthcare": [
+          0.625,
+          128
+        ],
+        "nature": [
+          0.44954128440366975,
+          109
+        ],
+        "sales": [
+          0.4857142857142857,
+          35
+        ],
+        "transport": [
+          0.494475138121547,
+          1448
+        ],
+        "web_cloudops": [
+          0.5263157894736842,
+          19
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-03T02:01:53+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-14318811816279377825.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "14318811816279377825",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.6576117258290517,
+      "win_rate": 0.498
+    },
+    {
+      "boot_p50": 0.05051760628570588,
+      "boot_p95": 0.07641894757690079,
+      "chal_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "chal_geomean": 0.16914233342327725,
+      "chal_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "chal_uid": 49,
+      "challenger_wins_round": true,
+      "dethroned": true,
+      "epoch_start_block": 8758800,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.016691366901307184,
+        "leader_p_best": 0.646,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "rltrainer/gen33@sha256:6996d9f0f7e3e402001fe96d7f10f5326249aeff9a8672ade127dbc0d8aaa28d",
+      "king_geomean": 0.1782221576782182,
+      "king_hotkey": "5HKdGFgsyBC45MGfFyJq8K6j2cZimRmH3saRd3GT3VJ1NULD",
+      "king_uid": 246,
+      "lcb": 0.02646764230227939,
+      "margin": 0.02,
+      "n_clusters": 203,
+      "n_participants": 209,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.46511627906976744,
+          43
+        ],
+        "energy": [
+          0.48623853211009177,
+          218
+        ],
+        "healthcare": [
+          0.6015625,
+          128
+        ],
+        "nature": [
+          0.44954128440366975,
+          109
+        ],
+        "sales": [
+          0.4857142857142857,
+          35
+        ],
+        "transport": [
+          0.5,
+          1448
+        ],
+        "web_cloudops": [
+          0.5789473684210527,
+          19
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-03T02:03:04+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-14318811816279377825.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "14318811816279377825",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.7354038898941759,
+      "win_rate": 0.502
+    },
+    {
+      "boot_p50": -0.011896640612347544,
+      "boot_p95": 0.00969921945942716,
+      "chal_gen_ref": "cascade-legend/legend-3@hf:4bd2a653c116e0ca2d766813d0e22597d73ed275",
+      "chal_geomean": 0.15034173513489185,
+      "chal_hotkey": "5GGovgE2PhFKq2kjDwTHws5Q6vsjzDjXjrLux5DHBeHstXxz",
+      "chal_uid": 192,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8762400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.04562740555660161,
+        "leader_p_best": 0.5394,
+        "n_advanced": 1,
+        "n_entrants": 18,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.14864030397179034,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.03153371672366845,
+      "margin": 0.02,
+      "n_clusters": 186,
+      "n_participants": 209,
+      "n_rewarded": 3,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.37209302325581395,
+          43
+        ],
+        "energy": [
+          0.8275862068965517,
+          203
+        ],
+        "healthcare": [
+          0.37398373983739835,
+          123
+        ],
+        "nature": [
+          0.5454545454545454,
+          110
+        ],
+        "sales": [
+          0.65,
+          40
+        ],
+        "transport": [
+          0.4934976043805613,
+          1461
+        ],
+        "web_cloudops": [
+          0.55,
+          20
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-03T14:04:22+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-6348529366906230387.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158
+      ],
+      "round_id": "6348529366906230387",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 4.876319951943627e-08,
+      "win_rate": 0.524
+    },
+    {
+      "boot_p50": -0.011592802976886241,
+      "boot_p95": 0.009856766893126437,
+      "chal_gen_ref": "cascade-legend/legend-3@hf:4bd2a653c116e0ca2d766813d0e22597d73ed275",
+      "chal_geomean": 0.1504721644327598,
+      "chal_hotkey": "5GGovgE2PhFKq2kjDwTHws5Q6vsjzDjXjrLux5DHBeHstXxz",
+      "chal_uid": 192,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8762400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.04562740555660161,
+        "leader_p_best": 0.5394,
+        "n_advanced": 1,
+        "n_entrants": 18,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.14879931029686083,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.03128381088460407,
+      "margin": 0.02,
+      "n_clusters": 186,
+      "n_participants": 208,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.37209302325581395,
+          43
+        ],
+        "energy": [
+          0.812807881773399,
+          203
+        ],
+        "healthcare": [
+          0.34959349593495936,
+          123
+        ],
+        "nature": [
+          0.5181818181818182,
+          110
+        ],
+        "sales": [
+          0.65,
+          40
+        ],
+        "transport": [
+          0.49828884325804246,
+          1461
+        ],
+        "web_cloudops": [
+          0.6,
+          20
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-03T14:08:14+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-6348529366906230387.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "6348529366906230387",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 1.1081967675893265e-07,
+      "win_rate": 0.5235
+    },
+    {
+      "boot_p50": -0.011896091992996093,
+      "boot_p95": 0.00969984230233451,
+      "chal_gen_ref": "cascade-legend/legend-3@hf:4bd2a653c116e0ca2d766813d0e22597d73ed275",
+      "chal_geomean": 0.15034173755963937,
+      "chal_hotkey": "5GGovgE2PhFKq2kjDwTHws5Q6vsjzDjXjrLux5DHBeHstXxz",
+      "chal_uid": 192,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8762400,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.04562740555660161,
+        "leader_p_best": 0.5394,
+        "n_advanced": 1,
+        "n_entrants": 18,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.14864034333795234,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.03153335402534989,
+      "margin": 0.02,
+      "n_clusters": 186,
+      "n_participants": 209,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.37209302325581395,
+          43
+        ],
+        "energy": [
+          0.8275862068965517,
+          203
+        ],
+        "healthcare": [
+          0.37398373983739835,
+          123
+        ],
+        "nature": [
+          0.5454545454545454,
+          110
+        ],
+        "sales": [
+          0.65,
+          40
+        ],
+        "transport": [
+          0.4934976043805613,
+          1461
+        ],
+        "web_cloudops": [
+          0.55,
+          20
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-03T14:02:34+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-6348529366906230387.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "6348529366906230387",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 4.8752574857130404e-08,
+      "win_rate": 0.524
+    },
+    {
+      "boot_p50": 0.01741667328179404,
+      "boot_p95": 0.04378236236017235,
+      "chal_gen_ref": "5eyjcw3i6lmuudprga4og49quz4qax5ueax7eab98atxkfn9/gen-17f4acb52252@sha256:802c63eef70e836f16f9df7aac4b6f4ff8bc4c46f68ec13a39b0c6c40b124c18",
+      "chal_geomean": 0.14588715399049504,
+      "chal_hotkey": "5CaLLj3JyxBaBLEC2nfYZoNgVgE6XFvW7p1SrCTFuVHBrVXE",
+      "chal_uid": 224,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8766000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.011922574895278436,
+        "leader_p_best": 0.7183,
+        "n_advanced": 1,
+        "n_entrants": 25,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.1486319689498226,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.002923188397851094,
+      "margin": 0.02,
+      "n_clusters": 190,
+      "n_participants": 210,
+      "n_rewarded": 3,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5555555555555556,
+          45
+        ],
+        "energy": [
+          0.46511627906976744,
+          215
+        ],
+        "healthcare": [
+          0.578125,
+          128
+        ],
+        "nature": [
+          0.5428571428571428,
+          105
+        ],
+        "sales": [
+          0.26666666666666666,
+          45
+        ],
+        "transport": [
+          0.4892733564013841,
+          1445
+        ],
+        "web_cloudops": [
+          0.47058823529411764,
+          17
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-04T03:35:43+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-4692852189283822211.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158
+      ],
+      "round_id": "4692852189283822211",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 0.020432381100672928,
+      "win_rate": 0.4915
+    },
+    {
+      "boot_p50": 0.018336203548669494,
+      "boot_p95": 0.04495214035154169,
+      "chal_gen_ref": "5eyjcw3i6lmuudprga4og49quz4qax5ueax7eab98atxkfn9/gen-17f4acb52252@sha256:802c63eef70e836f16f9df7aac4b6f4ff8bc4c46f68ec13a39b0c6c40b124c18",
+      "chal_geomean": 0.14586144326121758,
+      "chal_hotkey": "5CaLLj3JyxBaBLEC2nfYZoNgVgE6XFvW7p1SrCTFuVHBrVXE",
+      "chal_uid": 224,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8766000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.011922574895278436,
+        "leader_p_best": 0.7183,
+        "n_advanced": 1,
+        "n_entrants": 25,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.14875702845380795,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.0019293373782169787,
+      "margin": 0.02,
+      "n_clusters": 190,
+      "n_participants": 210,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5777777777777777,
+          45
+        ],
+        "energy": [
+          0.4790697674418605,
+          215
+        ],
+        "healthcare": [
+          0.5703125,
+          128
+        ],
+        "nature": [
+          0.5428571428571428,
+          105
+        ],
+        "sales": [
+          0.26666666666666666,
+          45
+        ],
+        "transport": [
+          0.4913494809688581,
+          1445
+        ],
+        "web_cloudops": [
+          0.47058823529411764,
+          17
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-04T03:36:06+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-4692852189283822211.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "4692852189283822211",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.023290223466025224,
+      "win_rate": 0.4945
+    },
+    {
+      "boot_p50": 0.01741636765312887,
+      "boot_p95": 0.043780856018740384,
+      "chal_gen_ref": "5eyjcw3i6lmuudprga4og49quz4qax5ueax7eab98atxkfn9/gen-17f4acb52252@sha256:802c63eef70e836f16f9df7aac4b6f4ff8bc4c46f68ec13a39b0c6c40b124c18",
+      "chal_geomean": 0.1458872117565958,
+      "chal_hotkey": "5CaLLj3JyxBaBLEC2nfYZoNgVgE6XFvW7p1SrCTFuVHBrVXE",
+      "chal_uid": 224,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8766000,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.011922574895278436,
+        "leader_p_best": 0.7183,
+        "n_advanced": 1,
+        "n_entrants": 25,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.1486319427664358,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.0029235587752578,
+      "margin": 0.02,
+      "n_clusters": 190,
+      "n_participants": 210,
+      "n_rewarded": 5,
+      "n_windows": 2000,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5555555555555556,
+          45
+        ],
+        "energy": [
+          0.46511627906976744,
+          215
+        ],
+        "healthcare": [
+          0.578125,
+          128
+        ],
+        "nature": [
+          0.5428571428571428,
+          105
+        ],
+        "sales": [
+          0.26666666666666666,
+          45
+        ],
+        "transport": [
+          0.4892733564013841,
+          1445
+        ],
+        "web_cloudops": [
+          0.47058823529411764,
+          17
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-04T03:35:52+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-4692852189283822211.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "4692852189283822211",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.020428176343584188,
+      "win_rate": 0.4915
+    },
+    {
+      "boot_p50": 0.006736175581145289,
+      "boot_p95": 0.022791210122699607,
+      "chal_gen_ref": "beyondyourself113/cascade-t6@hf:7455ecd56b84f7e8edce08aefd6f80fb7eb34c23",
+      "chal_geomean": 0.20874130335769553,
+      "chal_hotkey": "5EPWhPxVV86aVyDNqMTBkqRAEkea91roHFPbbqLrA4oC8Stc",
+      "chal_uid": 109,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8769600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.02262870219781319,
+        "leader_p_best": 0.4982,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.210162740362029,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.009572838887802011,
+      "margin": 0.02,
+      "n_clusters": 379,
+      "n_participants": 210,
+      "n_rewarded": 3,
+      "n_windows": 1097,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5443037974683544,
+          79
+        ],
+        "energy": [
+          0.47950819672131145,
+          244
+        ],
+        "healthcare": [
+          0.559322033898305,
+          118
+        ],
+        "nature": [
+          0.4840182648401826,
+          219
+        ],
+        "sales": [
+          0.5,
+          64
+        ],
+        "transport": [
+          0.5214723926380368,
+          326
+        ],
+        "web_cloudops": [
+          0.5319148936170213,
+          47
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-04T13:03:22+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-1585926271384720972.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158
+      ],
+      "round_id": "1585926271384720972",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 0.939736088563092,
+      "win_rate": 0.5095715587967183
+    },
+    {
+      "boot_p50": 0.00703052151653346,
+      "boot_p95": 0.02326034703054215,
+      "chal_gen_ref": "beyondyourself113/cascade-t6@hf:7455ecd56b84f7e8edce08aefd6f80fb7eb34c23",
+      "chal_geomean": 0.2088354703602434,
+      "chal_hotkey": "5EPWhPxVV86aVyDNqMTBkqRAEkea91roHFPbbqLrA4oC8Stc",
+      "chal_uid": 109,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8769600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.02262870219781319,
+        "leader_p_best": 0.4982,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.2103248624303378,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.009367906247353189,
+      "margin": 0.02,
+      "n_clusters": 379,
+      "n_participants": 210,
+      "n_rewarded": 5,
+      "n_windows": 1097,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5443037974683544,
+          79
+        ],
+        "energy": [
+          0.47540983606557374,
+          244
+        ],
+        "healthcare": [
+          0.5677966101694916,
+          118
+        ],
+        "nature": [
+          0.4703196347031963,
+          219
+        ],
+        "sales": [
+          0.5,
+          64
+        ],
+        "transport": [
+          0.5245398773006135,
+          326
+        ],
+        "web_cloudops": [
+          0.5531914893617021,
+          47
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-04T13:04:04+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-1585926271384720972.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "1585926271384720972",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.939205485357866,
+      "win_rate": 0.5086599817684594
+    },
+    {
+      "boot_p50": 0.006736212414679867,
+      "boot_p95": 0.02279124587569165,
+      "chal_gen_ref": "beyondyourself113/cascade-t6@hf:7455ecd56b84f7e8edce08aefd6f80fb7eb34c23",
+      "chal_geomean": 0.2087412887065662,
+      "chal_hotkey": "5EPWhPxVV86aVyDNqMTBkqRAEkea91roHFPbbqLrA4oC8Stc",
+      "chal_uid": 109,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8769600,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.02262870219781319,
+        "leader_p_best": 0.4982,
+        "n_advanced": 1,
+        "n_entrants": 12,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.21016285423520606,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": -0.009572387421461508,
+      "margin": 0.02,
+      "n_clusters": 379,
+      "n_participants": 210,
+      "n_rewarded": 5,
+      "n_windows": 1097,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5443037974683544,
+          79
+        ],
+        "energy": [
+          0.47950819672131145,
+          244
+        ],
+        "healthcare": [
+          0.559322033898305,
+          118
+        ],
+        "nature": [
+          0.4840182648401826,
+          219
+        ],
+        "sales": [
+          0.5,
+          64
+        ],
+        "transport": [
+          0.5214723926380368,
+          326
+        ],
+        "web_cloudops": [
+          0.5319148936170213,
+          47
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-04T13:02:44+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-1585926271384720972.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "1585926271384720972",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.9398118912104789,
+      "win_rate": 0.5095715587967183
+    },
+    {
+      "boot_p50": 0.021312330614485925,
+      "boot_p95": 0.04163919233690961,
+      "chal_gen_ref": "cascade-legend/legend-3@hf:e3053f39237dee8533e2182f9d1916d6908cf02c",
+      "chal_geomean": 0.20929867315970638,
+      "chal_hotkey": "5EHPjvbSNmRcNGzS81fpYpUBDfzhUSkC6fiLZcDtkkkVZCsi",
+      "chal_uid": 82,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8773200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.028378499616381853,
+        "leader_p_best": 0.2437,
+        "n_advanced": 1,
+        "n_entrants": 42,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.2139086380785354,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": 0.0024143528350881074,
+      "margin": 0.02,
+      "n_clusters": 379,
+      "n_participants": 222,
+      "n_rewarded": 3,
+      "n_windows": 1097,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4936708860759494,
+          79
+        ],
+        "energy": [
+          0.5,
+          244
+        ],
+        "healthcare": [
+          0.6271186440677966,
+          118
+        ],
+        "nature": [
+          0.4748858447488584,
+          219
+        ],
+        "sales": [
+          0.640625,
+          64
+        ],
+        "transport": [
+          0.5122699386503068,
+          326
+        ],
+        "web_cloudops": [
+          0.40425531914893614,
+          47
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-05T05:27:10+00:00",
+      "receipt_key": "receipts/5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD/round-4942634235986635649.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158
+      ],
+      "round_id": "4942634235986635649",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5C8W9Pjk7ZwDvPVMUm9iprd1Y3kCoSS6ZNfg2dzUGPp9LJDD",
+      "wilcoxon_p": 0.07904204452620854,
+      "win_rate": 0.5159525979945305
+    },
+    {
+      "boot_p50": 0.022606392248060832,
+      "boot_p95": 0.043538290593912156,
+      "chal_gen_ref": "cascade-legend/legend-3@hf:e3053f39237dee8533e2182f9d1916d6908cf02c",
+      "chal_geomean": 0.20934330260227582,
+      "chal_hotkey": "5EHPjvbSNmRcNGzS81fpYpUBDfzhUSkC6fiLZcDtkkkVZCsi",
+      "chal_uid": 82,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8773200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.028378499616381853,
+        "leader_p_best": 0.2437,
+        "n_advanced": 1,
+        "n_entrants": 42,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.21423471659448548,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": 0.003441554928922376,
+      "margin": 0.02,
+      "n_clusters": 379,
+      "n_participants": 222,
+      "n_rewarded": 5,
+      "n_windows": 1097,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.5189873417721519,
+          79
+        ],
+        "energy": [
+          0.4959016393442623,
+          244
+        ],
+        "healthcare": [
+          0.652542372881356,
+          118
+        ],
+        "nature": [
+          0.4748858447488584,
+          219
+        ],
+        "sales": [
+          0.59375,
+          64
+        ],
+        "transport": [
+          0.5184049079754601,
+          326
+        ],
+        "web_cloudops": [
+          0.44680851063829785,
+          47
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-05T05:26:32+00:00",
+      "receipt_key": "receipts/5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u/round-4942634235986635649.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "4942634235986635649",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+      "wilcoxon_p": 0.03626621452433734,
+      "win_rate": 0.5205104831358249
+    },
+    {
+      "boot_p50": 0.021311994270852203,
+      "boot_p95": 0.041638877055701844,
+      "chal_gen_ref": "cascade-legend/legend-3@hf:e3053f39237dee8533e2182f9d1916d6908cf02c",
+      "chal_geomean": 0.2092985474487518,
+      "chal_hotkey": "5EHPjvbSNmRcNGzS81fpYpUBDfzhUSkC6fiLZcDtkkkVZCsi",
+      "chal_uid": 82,
+      "challenger_wins_round": false,
+      "dethroned": false,
+      "epoch_start_block": 8773200,
+      "gift_gate_passed": null,
+      "heat": {
+        "finalists": 1,
+        "leader_lcb": -0.028378499616381853,
+        "leader_p_best": 0.2437,
+        "n_advanced": 1,
+        "n_entrants": 42,
+        "screen_size": "toto2-4m"
+      },
+      "inconclusive": false,
+      "king_gen_ref": "angry-bird/gen-d79b2f553e11@hf:71076df6e00a9c7b40cea5c67d67e1f9847ece7b",
+      "king_geomean": 0.21390846569416633,
+      "king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "king_uid": 49,
+      "lcb": 0.00241421140139278,
+      "margin": 0.02,
+      "n_clusters": 379,
+      "n_participants": 222,
+      "n_rewarded": 5,
+      "n_windows": 1097,
+      "per_domain_win_rate": {
+        "econ_fin": [
+          0.4936708860759494,
+          79
+        ],
+        "energy": [
+          0.5,
+          244
+        ],
+        "healthcare": [
+          0.6271186440677966,
+          118
+        ],
+        "nature": [
+          0.4748858447488584,
+          219
+        ],
+        "sales": [
+          0.640625,
+          64
+        ],
+        "transport": [
+          0.5122699386503068,
+          326
+        ],
+        "web_cloudops": [
+          0.40425531914893614,
+          47
+        ]
+      },
+      "post_round_king_hotkey": "5G8nFYRp9XCjHWzuLS76oi9stHpzQpJB7P1HSp3WnxdMiBRy",
+      "post_round_king_uid": 49,
+      "published_at": "2026-08-05T05:26:03+00:00",
+      "receipt_key": "receipts/5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw/round-4942634235986635649.json",
+      "reject_reason": null,
+      "reward_uids": [
+        49,
+        246,
+        158,
+        86,
+        22
+      ],
+      "round_id": "4942634235986635649",
+      "sizes": [
+        "toto2-4m"
+      ],
+      "status": "scored",
+      "validator_hotkey": "5FcCsoB2R5M55RdrNrvPQv7xmLJRFzs7R7C73UUSxgUCyfsw",
+      "wilcoxon_p": 0.07900952885049659,
+      "win_rate": 0.5159525979945305
+    }
+  ],
+  "schema": 2,
+  "subnet": {
+    "name": "cascade",
+    "netuid": 91
+  },
+  "updated_at": "2026-08-05T05:27:10+00:00"
+}

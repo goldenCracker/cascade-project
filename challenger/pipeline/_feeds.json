@@ -1,0 +1,4097 @@
+[
+ {
+  "source": "npm_downloads_per_pkg",
+  "loss": 0.9818135650444461,
+  "n": 22,
+  "xover": 8.018084554696227,
+  "leverage": 1.3764837142577486
+ },
+ {
+  "source": "nys_covid_testing_county_daily",
+  "loss": 0.7100729073389442,
+  "n": 22,
+  "xover": 5.798885668059492,
+  "leverage": 1.0200465486930643
+ },
+ {
+  "source": "tfl_crowding_live",
+  "loss": 0.591820680896051,
+  "n": 18,
+  "xover": 4.8331663256532975,
+  "leverage": 0.670635970395857
+ },
+ {
+  "source": "citybikes_bicing_station_status",
+  "loss": 0.5406969612776297,
+  "n": 20,
+  "xover": 4.415659050091743,
+  "leverage": 0.6548063695037443
+ },
+ {
+  "source": "melbourne_pedestrian_hourly",
+  "loss": 0.5793134988571589,
+  "n": 18,
+  "xover": 4.731025097726512,
+  "leverage": 0.6514120556603407
+ },
+ {
+  "source": "nz_emi_dispatch_energy_prices",
+  "loss": 0.4208348892574747,
+  "n": 23,
+  "xover": 3.4367927331294337,
+  "leverage": 0.46481615725464215
+ },
+ {
+  "source": "tfl_victoria_line_arrival_predictions",
+  "loss": 0.5618346350870111,
+  "n": 13,
+  "xover": 4.588282103925325,
+  "leverage": 0.45055072145732666
+ },
+ {
+  "source": "gbfs_velib_paris_station_status",
+  "loss": 0.4050682703825129,
+  "n": 20,
+  "xover": 3.308032968768885,
+  "leverage": 0.36600301485618736
+ },
+ {
+  "source": "wikimedia_per_article_pageviews",
+  "loss": 0.40800288869040774,
+  "n": 19,
+  "xover": 3.3319988402603786,
+  "leverage": 0.3545605652320791
+ },
+ {
+  "source": "gbfs_gob_mibicitubici_rosario",
+  "loss": 0.4090452891261076,
+  "n": 17,
+  "xover": 3.3405117139167078,
+  "leverage": 0.3194072832249399
+ },
+ {
+  "source": "sensor_community_pm25_global_panel",
+  "loss": 0.4051307199924199,
+  "n": 17,
+  "xover": 3.308542970128073,
+  "leverage": 0.31123359751957386
+ },
+ {
+  "source": "ttc_vehicle_speeds_snapshot",
+  "loss": 0.7511232505093353,
+  "n": 6,
+  "xover": 6.134127647044159,
+  "leverage": 0.29505514398029076
+ },
+ {
+  "source": "gbfs_baywheels_sf_station_status",
+  "loss": 0.3660616226413661,
+  "n": 22,
+  "xover": 2.9894810451461886,
+  "leverage": 0.2912239882329145
+ },
+ {
+  "source": "citybikes_velo_antwerpen_station_status",
+  "loss": 0.35778137386126263,
+  "n": 23,
+  "xover": 2.9218595157473923,
+  "leverage": 0.2781499312408321
+ },
+ {
+  "source": "cabi_station_status",
+  "loss": 0.3565563907524767,
+  "n": 20,
+  "xover": 2.911855561336887,
+  "leverage": 0.23843979928429415
+ },
+ {
+  "source": "tfl_arrivals",
+  "loss": 0.5413950143234375,
+  "n": 7,
+  "xover": 4.42135977428646,
+  "leverage": 0.22963379648590987
+ },
+ {
+  "source": "mta_bridges_tunnels_hourly_crossings",
+  "loss": 0.44204120127241947,
+  "n": 9,
+  "xover": 3.6099763281446444,
+  "leverage": 0.20400771887636757
+ },
+ {
+  "source": "openaq_global_air_quality",
+  "loss": 0.764829578879421,
+  "n": 4,
+  "xover": 6.246061830598451,
+  "leverage": 0.20032008588248804
+ },
+ {
+  "source": "misskey_waff_notes",
+  "loss": 11.152324117043559,
+  "n": 1,
+  "xover": 91.07663708820849,
+  "leverage": 0.1840675294633991
+ },
+ {
+  "source": "usgs_63680_07126485",
+  "loss": 6.72383323284549,
+  "n": 1,
+  "xover": 54.910896846481286,
+  "leverage": 0.15876805427765595
+ },
+ {
+  "source": "gbfs_smartbike_velo_antwerpen_antwerp",
+  "loss": 0.5143967578183934,
+  "n": 5,
+  "xover": 4.200875650625955,
+  "leverage": 0.15123556579305852
+ },
+ {
+  "source": "usgs_00060_06714215",
+  "loss": 4.666158119613808,
+  "n": 1,
+  "xover": 38.10667491332957,
+  "leverage": 0.14050193663663735
+ },
+ {
+  "source": "treasury_dts_deposits_withdrawals_daily",
+  "loss": 1.1428796099997653,
+  "n": 2,
+  "xover": 9.33344748440253,
+  "leverage": 0.14032537232732925
+ },
+ {
+  "source": "youbike_taipei_station_status",
+  "loss": 0.5472568331182531,
+  "n": 4,
+  "xover": 4.469230938848146,
+  "leverage": 0.13337312314357427
+ },
+ {
+  "source": "misskey_hiyashi_notes",
+  "loss": 3.2683733640065693,
+  "n": 1,
+  "xover": 26.691517536463543,
+  "leverage": 0.12269975455180626
+ },
+ {
+  "source": "au_daily_public_transport_passenger_journey",
+  "loss": 3.1952835737793404,
+  "n": 1,
+  "xover": 26.094622016792858,
+  "leverage": 0.121568925573483
+ },
+ {
+  "source": "misskey_ranranhome_active_users",
+  "loss": 2.8816594206557338,
+  "n": 1,
+  "xover": 23.533377125023375,
+  "leverage": 0.11640344940176664
+ },
+ {
+  "source": "nyiso_realtime_lbmp_zonal",
+  "loss": 0.33461923694821266,
+  "n": 13,
+  "xover": 2.7327034693773484,
+  "leverage": 0.11371143704946181
+ },
+ {
+  "source": "usgs_00065_06713500",
+  "loss": 2.4917620202177435,
+  "n": 1,
+  "xover": 20.34923867382308,
+  "leverage": 0.10913463854761586
+ },
+ {
+  "source": "usgs_63680_09359020",
+  "loss": 2.1510820418558083,
+  "n": 1,
+  "xover": 17.56703951723023,
+  "leverage": 0.10178368314565094
+ },
+ {
+  "source": "eia_nyis_hourly_demand",
+  "loss": 2.109054219468777,
+  "n": 1,
+  "xover": 17.223814850606566,
+  "leverage": 0.100797114093663
+ },
+ {
+  "source": "misskey_ranranhome_notes",
+  "loss": 1.9868629165830642,
+  "n": 1,
+  "xover": 16.22592662287385,
+  "leverage": 0.09781298215687748
+ },
+ {
+  "source": "digitraffic_finland_tms_traffic_5min",
+  "loss": 0.3095435720659951,
+  "n": 20,
+  "xover": 2.5279203940062667,
+  "leverage": 0.09704625744537876
+ },
+ {
+  "source": "agis_cityofaspen_building_permits_issued",
+  "loss": 1.7119174202782488,
+  "n": 1,
+  "xover": 13.98055508209143,
+  "leverage": 0.09036583564147958
+ },
+ {
+  "source": "svk_mfrr_capacity_se1",
+  "loss": 1.6322267604952796,
+  "n": 1,
+  "xover": 13.329752861477935,
+  "leverage": 0.0879823932681939
+ },
+ {
+  "source": "svk_mfrr_capacity_se2",
+  "loss": 1.5559774652511265,
+  "n": 1,
+  "xover": 12.707054909167672,
+  "leverage": 0.08559033076285555
+ },
+ {
+  "source": "opendatasoft_donnees_du_signal_ecowatt_a_partir_du_01",
+  "loss": 1.5183095701007177,
+  "n": 1,
+  "xover": 12.399436050489815,
+  "leverage": 0.08436501315734177
+ },
+ {
+  "source": "openfda_maude_device_events_daily",
+  "loss": 1.3868790106450928,
+  "n": 1,
+  "xover": 11.326094454584563,
+  "leverage": 0.07983792893252031
+ },
+ {
+  "source": "energy_charts_es_co2_intensity",
+  "loss": 1.3772100584820113,
+  "n": 1,
+  "xover": 11.247131931801135,
+  "leverage": 0.07948812140608463
+ },
+ {
+  "source": "ea_flood_432520_flow_water_i_15_min_m3_s",
+  "loss": 1.3378969912055272,
+  "n": 1,
+  "xover": 10.926077600561538,
+  "leverage": 0.07804008218468594
+ },
+ {
+  "source": "cosmos_uk_soil_moisture",
+  "loss": 1.2957849091076084,
+  "n": 1,
+  "xover": 10.582164818077079,
+  "leverage": 0.07644096455268977
+ },
+ {
+  "source": "ecb_ilm_d_u2_c_a050500_u2_eur",
+  "loss": 1.2956173140227043,
+  "n": 1,
+  "xover": 10.580796135050528,
+  "leverage": 0.07643449720139857
+ },
+ {
+  "source": "ecb_ciss_d_be_z0z_4f_ec_sov_cin_idx",
+  "loss": 1.236676020819841,
+  "n": 1,
+  "xover": 10.09944581612078,
+  "leverage": 0.07410649120100476
+ },
+ {
+  "source": "ecb_ciss_systemic_stress_daily",
+  "loss": 1.1931551347347151,
+  "n": 1,
+  "xover": 9.744027886536514,
+  "leverage": 0.0723151922125754
+ },
+ {
+  "source": "winnipeg_wfps_call_volume",
+  "loss": 1.1324468735205544,
+  "n": 1,
+  "xover": 9.248247436037554,
+  "leverage": 0.06970416692841422
+ },
+ {
+  "source": "ecb_ciss_d_at_z0z_4f_ec_ss_cin_idx",
+  "loss": 1.0745204278302427,
+  "n": 1,
+  "xover": 8.775184976896533,
+  "leverage": 0.06707885602436243
+ },
+ {
+  "source": "vic_solar_radiation_observations",
+  "loss": 1.0702704766916116,
+  "n": 1,
+  "xover": 8.740477300412833,
+  "leverage": 0.06688070352884112
+ },
+ {
+  "source": "misskey_ski_notes_noc_sk",
+  "loss": 1.0485142973836932,
+  "n": 1,
+  "xover": 8.562803155861646,
+  "leverage": 0.06585384396975115
+ },
+ {
+  "source": "energy_charts_dk_solar",
+  "loss": 1.0444869903765572,
+  "n": 1,
+  "xover": 8.529913726278878,
+  "leverage": 0.06566142593345972
+ },
+ {
+  "source": "cincinnati_fire_ems_cad_volume",
+  "loss": 1.042038633787745,
+  "n": 1,
+  "xover": 8.509918962661759,
+  "leverage": 0.06554408456538971
+ },
+ {
+  "source": "misskey_online_notes_submar",
+  "loss": 1.0401567816099972,
+  "n": 1,
+  "xover": 8.494550617369098,
+  "leverage": 0.06545370627158444
+ },
+ {
+  "source": "misskey_damnx_notes",
+  "loss": 1.0287694070646407,
+  "n": 1,
+  "xover": 8.401554416041883,
+  "leverage": 0.06490330048139008
+ },
+ {
+  "source": "seattle_fire911_call_volume",
+  "loss": 1.0137493906429957,
+  "n": 1,
+  "xover": 8.278891859758884,
+  "leverage": 0.06416791987237606
+ },
+ {
+  "source": "usgs_00060_07126200",
+  "loss": 1.0034541886223172,
+  "n": 1,
+  "xover": 8.194815001128658,
+  "leverage": 0.06365754543536514
+ },
+ {
+  "source": "nsw_solar_energy_generation_hawkesbury_city",
+  "loss": 1.0024398394336658,
+  "n": 1,
+  "xover": 8.186531210954884,
+  "leverage": 0.06360697699750523
+ },
+ {
+  "source": "huggingface_dataset_creation_rate",
+  "loss": 0.9781374624705828,
+  "n": 1,
+  "xover": 7.988063273346708,
+  "leverage": 0.06237988039707004
+ },
+ {
+  "source": "misskey_nekomiya_notes",
+  "loss": 0.9761671684774524,
+  "n": 1,
+  "xover": 7.971972658593577,
+  "leverage": 0.06227906220171377
+ },
+ {
+  "source": "misskey_love_active_users",
+  "loss": 0.9654447200503344,
+  "n": 1,
+  "xover": 7.884406646895511,
+  "leverage": 0.06172681190417478
+ },
+ {
+  "source": "misskey_space_notes",
+  "loss": 0.9583669421242257,
+  "n": 1,
+  "xover": 7.826605223192088,
+  "leverage": 0.06135890635505703
+ },
+ {
+  "source": "portland_911_dispatch_volume",
+  "loss": 0.9537633750581815,
+  "n": 1,
+  "xover": 7.789009704752611,
+  "leverage": 0.061118149963124785
+ },
+ {
+  "source": "misskey_rumi_notes",
+  "loss": 0.9495073977598362,
+  "n": 1,
+  "xover": 7.754252814996809,
+  "leverage": 0.06089453572741576
+ },
+ {
+  "source": "misskey_site_notes_stfate",
+  "loss": 0.9466463294109128,
+  "n": 1,
+  "xover": 7.730887597041815,
+  "leverage": 0.06074364761749031
+ },
+ {
+  "source": "misskey_space_notes_mi_aon",
+  "loss": 0.9363443173999915,
+  "n": 1,
+  "xover": 7.646755123904389,
+  "leverage": 0.06019653312068315
+ },
+ {
+  "source": "usgs_00065_07124410",
+  "loss": 0.9284258567995816,
+  "n": 1,
+  "xover": 7.582088176025905,
+  "leverage": 0.059771895902419755
+ },
+ {
+  "source": "openbeautyfacts_product_additions",
+  "loss": 0.9277822564518667,
+  "n": 1,
+  "xover": 7.576832145562346,
+  "leverage": 0.05973722304602442
+ },
+ {
+  "source": "digitraffic_finland_port_calls_hourly",
+  "loss": 0.927644197234304,
+  "n": 1,
+  "xover": 7.575704670327347,
+  "leverage": 0.05972978221119406
+ },
+ {
+  "source": "misskey_to_notes",
+  "loss": 0.9186347357183553,
+  "n": 1,
+  "xover": 7.502127947822104,
+  "leverage": 0.05924179890225595
+ },
+ {
+  "source": "hawaii_campaign_contributions_made_to_candidate",
+  "loss": 0.9144518479756485,
+  "n": 1,
+  "xover": 7.46796795167018,
+  "leverage": 0.05901361028094269
+ },
+ {
+  "source": "kraken_futures_btc_funding",
+  "loss": 0.9053134919975033,
+  "n": 1,
+  "xover": 7.393338598876134,
+  "leverage": 0.058511433841230434
+ },
+ {
+  "source": "lemmy_new_post_stream",
+  "loss": 0.8972899050584051,
+  "n": 1,
+  "xover": 7.327813125608984,
+  "leverage": 0.058066319849898226
+ },
+ {
+  "source": "smhi_3_52350",
+  "loss": 0.8954780014295747,
+  "n": 1,
+  "xover": 7.313016022555853,
+  "leverage": 0.05796525243123217
+ },
+ {
+  "source": "seattle_spd_crime_data_2008_present",
+  "loss": 0.8954772564526321,
+  "n": 1,
+  "xover": 7.313009938622682,
+  "leverage": 0.05796521083460718
+ },
+ {
+  "source": "hawaii_other_receipts_for_hawaii_noncandidate_c",
+  "loss": 0.8820728940348144,
+  "n": 1,
+  "xover": 7.20354179202706,
+  "leverage": 0.05721110459999091
+ },
+ {
+  "source": "misskey_moe_notes_eepy_m",
+  "loss": 0.8725278933150086,
+  "n": 1,
+  "xover": 7.125591531844441,
+  "leverage": 0.056667100804556135
+ },
+ {
+  "source": "misskey_love_notes",
+  "loss": 0.8580518833047174,
+  "n": 1,
+  "xover": 7.007371661586396,
+  "leverage": 0.05583059804109546
+ },
+ {
+  "source": "energy_charts_pl_wind_onshore",
+  "loss": 0.8579259258811615,
+  "n": 1,
+  "xover": 7.006343016934988,
+  "leverage": 0.05582325776996213
+ },
+ {
+  "source": "misskey_baby_notes",
+  "loss": 0.8562214167723196,
+  "n": 1,
+  "xover": 6.992422962613549,
+  "leverage": 0.05572382001287865
+ },
+ {
+  "source": "hn_story_submission_rate",
+  "loss": 0.8553536994395167,
+  "n": 1,
+  "xover": 6.985336657034063,
+  "leverage": 0.05567312300291843
+ },
+ {
+  "source": "misskey_xyz_notes_anyehu",
+  "loss": 0.8543000483902491,
+  "n": 1,
+  "xover": 6.976731904049428,
+  "leverage": 0.05561149349553985
+ },
+ {
+  "source": "hk_carpark_vacancy",
+  "loss": 0.4053994263539721,
+  "n": 3,
+  "xover": 3.310737389113527,
+  "leverage": 0.05502303181718474
+ },
+ {
+  "source": "misskey_ddoskey_notes",
+  "loss": 0.8435911799847547,
+  "n": 1,
+  "xover": 6.889276795037483,
+  "leverage": 0.05498076932249631
+ },
+ {
+  "source": "be_bornes_de_comptage_cyclistes_et_pietons",
+  "loss": 0.8367999007754892,
+  "n": 1,
+  "xover": 6.833815093475051,
+  "leverage": 0.054576618392229194
+ },
+ {
+  "source": "energy_charts_price_bg",
+  "loss": 0.8351525438085428,
+  "n": 1,
+  "xover": 6.820361778178734,
+  "leverage": 0.0544780894235755
+ },
+ {
+  "source": "misskey_photon_notes",
+  "loss": 0.8292132632044433,
+  "n": 1,
+  "xover": 6.771858013540301,
+  "leverage": 0.054121238436260176
+ },
+ {
+  "source": "misskey_itsukey_notes",
+  "loss": 0.8284489388719242,
+  "n": 1,
+  "xover": 6.765616077857661,
+  "leverage": 0.05407512986325134
+ },
+ {
+  "source": "energy_charts_lt_public_power",
+  "loss": 0.8266701117510395,
+  "n": 1,
+  "xover": 6.751089097612899,
+  "leverage": 0.05396765555165384
+ },
+ {
+  "source": "misskey_me_notes_doussk",
+  "loss": 0.8230413021845993,
+  "n": 1,
+  "xover": 6.72145403962173,
+  "leverage": 0.053747688872118816
+ },
+ {
+  "source": "misskey_omhnc_notes",
+  "loss": 0.8207282767223065,
+  "n": 1,
+  "xover": 6.7025644719949184,
+  "leverage": 0.05360697407737989
+ },
+ {
+  "source": "misskey_kg_notes",
+  "loss": 0.8192219457701958,
+  "n": 1,
+  "xover": 6.69026286059802,
+  "leverage": 0.05351512181533723
+ },
+ {
+  "source": "smhi_25_106570",
+  "loss": 0.8174240968904765,
+  "n": 1,
+  "xover": 6.67558053714336,
+  "leverage": 0.05340527218652269
+ },
+ {
+  "source": "baton_rouge_fire_incidents_hourly",
+  "loss": 0.8147454202983824,
+  "n": 1,
+  "xover": 6.653704840804694,
+  "leverage": 0.05324115449109616
+ },
+ {
+  "source": "energy_charts_fi_wind_onshore",
+  "loss": 0.8134951086647595,
+  "n": 1,
+  "xover": 6.643494038311193,
+  "leverage": 0.05316436535232126
+ },
+ {
+  "source": "spp_area_control_error",
+  "loss": 0.8132190230535227,
+  "n": 1,
+  "xover": 6.641239355900963,
+  "leverage": 0.0531473933712888
+ },
+ {
+  "source": "ea_flood_3399th_flow_water_i_15_min_m3_s",
+  "loss": 0.809857050433986,
+  "n": 1,
+  "xover": 6.613783450122355,
+  "leverage": 0.05294025721281312
+ },
+ {
+  "source": "ornl_odin_real_time_outages_county",
+  "loss": 0.809270939773605,
+  "n": 1,
+  "xover": 6.6089969152845205,
+  "leverage": 0.052904058055641676
+ },
+ {
+  "source": "misskey_dgsy_notes",
+  "loss": 0.8086390535514696,
+  "n": 1,
+  "xover": 6.6038365494692455,
+  "leverage": 0.05286500234445437
+ },
+ {
+  "source": "energy_charts_hr_public_power",
+  "loss": 0.8052602403862461,
+  "n": 1,
+  "xover": 6.576243113589128,
+  "leverage": 0.052655644913391614
+ },
+ {
+  "source": "exploitdb_publication_stream",
+  "loss": 0.8046142153283422,
+  "n": 1,
+  "xover": 6.570967281472782,
+  "leverage": 0.05261551600207881
+ },
+ {
+  "source": "misskey_dev_notes_mi_bok",
+  "loss": 0.8030202531977328,
+  "n": 1,
+  "xover": 6.557950020767455,
+  "leverage": 0.0525163664326874
+ },
+ {
+  "source": "misskey_y2e_notes",
+  "loss": 0.7949488771395158,
+  "n": 1,
+  "xover": 6.4920342725932025,
+  "leverage": 0.05201126001059141
+ },
+ {
+  "source": "misskey_succukitty_notes",
+  "loss": 0.7941502696958699,
+  "n": 1,
+  "xover": 6.485512360249414,
+  "leverage": 0.051961004649718034
+ },
+ {
+  "source": "misskey_cannorin_notes",
+  "loss": 0.7898998799409171,
+  "n": 1,
+  "xover": 6.450801101759027,
+  "leverage": 0.05169267981438343
+ },
+ {
+  "source": "energy_charts_price_ro",
+  "loss": 0.7893576532662957,
+  "n": 1,
+  "xover": 6.4463729501427585,
+  "leverage": 0.051658345534854794
+ },
+ {
+  "source": "smhi_7_172940",
+  "loss": 0.788879974099112,
+  "n": 1,
+  "xover": 6.442471932588247,
+  "leverage": 0.051628078915083024
+ },
+ {
+  "source": "misskey_dev_notes",
+  "loss": 0.7861398352480009,
+  "n": 1,
+  "xover": 6.420094298196098,
+  "leverage": 0.051454103857791395
+ },
+ {
+  "source": "ransomware_live_victim_rate",
+  "loss": 0.7848045818196928,
+  "n": 1,
+  "xover": 6.409189809532165,
+  "leverage": 0.05136910697723019
+ },
+ {
+  "source": "misskey_site_notes_mi_tai",
+  "loss": 0.7833978622925187,
+  "n": 1,
+  "xover": 6.397701685396181,
+  "leverage": 0.05127940427910185
+ },
+ {
+  "source": "energinet_ffrdemanddk2",
+  "loss": 0.782372478939255,
+  "n": 1,
+  "xover": 6.389327783547438,
+  "leverage": 0.05121391680160632
+ },
+ {
+  "source": "misskey_ikasoba_notes",
+  "loss": 0.7799868443282698,
+  "n": 1,
+  "xover": 6.369845245610999,
+  "leverage": 0.05106122232028307
+ },
+ {
+  "source": "misskey_ski_notes_yoru_n",
+  "loss": 0.776572821572103,
+  "n": 1,
+  "xover": 6.3419642668741005,
+  "leverage": 0.050841890655362106
+ },
+ {
+  "source": "misskey_me_notes_mi_ikk",
+  "loss": 0.7721093979235166,
+  "n": 1,
+  "xover": 6.305513244508998,
+  "leverage": 0.05055368201250744
+ },
+ {
+  "source": "misskey_fun_notes",
+  "loss": 0.7685557986579433,
+  "n": 1,
+  "xover": 6.276492399412421,
+  "leverage": 0.050323028034256936
+ },
+ {
+  "source": "misskey_xsns_notes_rona_x",
+  "loss": 0.7685335416399017,
+  "n": 1,
+  "xover": 6.27631063511526,
+  "leverage": 0.05032158003657328
+ },
+ {
+  "source": "in_blucher_elec_daily",
+  "loss": 0.767098513540685,
+  "n": 1,
+  "xover": 6.264591326024879,
+  "leverage": 0.05022813131543621
+ },
+ {
+  "source": "winnipeg_dcsp_incident_responses",
+  "loss": 0.7645548013267289,
+  "n": 1,
+  "xover": 6.243817830586985,
+  "leverage": 0.05006205492413409
+ },
+ {
+  "source": "svk_mfrr_capacity_se3",
+  "loss": 0.7627058881896152,
+  "n": 1,
+  "xover": 6.228718485461319,
+  "leverage": 0.04994099412206908
+ },
+ {
+  "source": "misskey_cafe_notes_lake_n",
+  "loss": 0.7625501429536896,
+  "n": 1,
+  "xover": 6.227446575482579,
+  "leverage": 0.04993078303400999
+ },
+ {
+  "source": "seattle_spokane_st_bridge_combined_bicycle_and_s",
+  "loss": 0.7625026416831477,
+  "n": 1,
+  "xover": 6.227058651321394,
+  "leverage": 0.049927668304406154
+ },
+ {
+  "source": "misskey_lol_notes",
+  "loss": 0.7502675029403708,
+  "n": 1,
+  "xover": 6.127139093809898,
+  "leverage": 0.049118860331787625
+ },
+ {
+  "source": "sec_filer_submissions",
+  "loss": 0.7484755583373196,
+  "n": 1,
+  "xover": 6.112504988256523,
+  "leverage": 0.04899929711223171
+ },
+ {
+  "source": "misskey_minazukey_notes",
+  "loss": 0.7477959634495109,
+  "n": 1,
+  "xover": 6.106955004565736,
+  "leverage": 0.04895387788686756
+ },
+ {
+  "source": "ncedc_norcal_earthquakes",
+  "loss": 0.7472648099308388,
+  "n": 1,
+  "xover": 6.1026172830513215,
+  "leverage": 0.048918350666136694
+ },
+ {
+  "source": "misskey_club_notes_honi_c",
+  "loss": 0.741238963367734,
+  "n": 1,
+  "xover": 6.0534065683323695,
+  "leverage": 0.04851352270469681
+ },
+ {
+  "source": "misskey_cc_notes_mk_nek",
+  "loss": 0.7407955000014721,
+  "n": 1,
+  "xover": 6.049784977743084,
+  "leverage": 0.04848360009557684
+ },
+ {
+  "source": "misskey_life_notes",
+  "loss": 0.7378305649472136,
+  "n": 1,
+  "xover": 6.025571521328727,
+  "leverage": 0.04828308022795328
+ },
+ {
+  "source": "in_scooter_activity_daily",
+  "loss": 0.7377472204138016,
+  "n": 1,
+  "xover": 6.024890879361799,
+  "leverage": 0.048277431963637596
+ },
+ {
+  "source": "misskey_stream_notes",
+  "loss": 0.7351360250400667,
+  "n": 1,
+  "xover": 6.003566275546113,
+  "leverage": 0.0481001471640822
+ },
+ {
+  "source": "misskey_social_notes_misske",
+  "loss": 0.730293787616873,
+  "n": 1,
+  "xover": 5.964021630335061,
+  "leverage": 0.047769714754097456
+ },
+ {
+  "source": "misskey_work_notes_mi_shi",
+  "loss": 0.7278734396944332,
+  "n": 1,
+  "xover": 5.944255602460892,
+  "leverage": 0.04760372898100534
+ },
+ {
+  "source": "treasury_operating_cash_balance_daily",
+  "loss": 0.4517536596299547,
+  "n": 2,
+  "xover": 3.689294148876891,
+  "leverage": 0.047508442355668756
+ },
+ {
+  "source": "misskey_world_notes_pale_h",
+  "loss": 0.7221808561867601,
+  "n": 1,
+  "xover": 5.8977665158112025,
+  "leverage": 0.04721114969840704
+ },
+ {
+  "source": "misskey_town_notes",
+  "loss": 0.7215946846724001,
+  "n": 1,
+  "xover": 5.892979484002897,
+  "leverage": 0.04717054979004328
+ },
+ {
+  "source": "energy_charts_es_wind_onshore",
+  "loss": 0.7185550513840093,
+  "n": 1,
+  "xover": 5.868155996541219,
+  "leverage": 0.04695948577871572
+ },
+ {
+  "source": "energy_charts_ch_public_power",
+  "loss": 0.7164142364045172,
+  "n": 1,
+  "xover": 5.850672804077127,
+  "leverage": 0.046810296762197626
+ },
+ {
+  "source": "misskey_club_notes_roke_i",
+  "loss": 0.715163579369075,
+  "n": 1,
+  "xover": 5.840459180823055,
+  "leverage": 0.046722934598587985
+ },
+ {
+  "source": "elering_nps_price_fi",
+  "loss": 0.7146654175862498,
+  "n": 1,
+  "xover": 5.836390889816677,
+  "leverage": 0.046688093942534516
+ },
+ {
+  "source": "misskey_club_notes_shitpo",
+  "loss": 0.7109181306162975,
+  "n": 1,
+  "xover": 5.8057882735506965,
+  "leverage": 0.04642523347354427
+ },
+ {
+  "source": "misskey_haruyjsn_notes",
+  "loss": 0.7102366710268949,
+  "n": 1,
+  "xover": 5.800223061576679,
+  "leverage": 0.046377282353733514
+ },
+ {
+  "source": "ixp_aaix_aaix",
+  "loss": 0.7094649588631647,
+  "n": 1,
+  "xover": 5.793920792387318,
+  "leverage": 0.04632292499980159
+ },
+ {
+  "source": "urlhaus_malicious_url_submissions",
+  "loss": 0.7085479530086255,
+  "n": 1,
+  "xover": 5.786431966870313,
+  "leverage": 0.04625825661951446
+ },
+ {
+  "source": "misskey_work_notes_scienc",
+  "loss": 0.708396880882086,
+  "n": 1,
+  "xover": 5.78519822033474,
+  "leverage": 0.04624759479814367
+ },
+ {
+  "source": "misskey_radiann6631_notes",
+  "loss": 0.7077978104813998,
+  "n": 1,
+  "xover": 5.780305848403924,
+  "leverage": 0.04620529338012027
+ },
+ {
+  "source": "agis_columbus_restaurant_market_health_inspections",
+  "loss": 0.7053866254209751,
+  "n": 1,
+  "xover": 5.760614650013698,
+  "leverage": 0.046034672522789886
+ },
+ {
+  "source": "misskey_life_notes_panewo",
+  "loss": 0.7034734241381824,
+  "n": 1,
+  "xover": 5.744990288931571,
+  "leverage": 0.04589887461586218
+ },
+ {
+  "source": "npm_total_daily_downloads",
+  "loss": 0.7030342589121918,
+  "n": 1,
+  "xover": 5.7414037995604295,
+  "leverage": 0.045867650809156064
+ },
+ {
+  "source": "misskey_blue_notes",
+  "loss": 0.7013389104034696,
+  "n": 1,
+  "xover": 5.727558556250925,
+  "leverage": 0.04574693151820718
+ },
+ {
+  "source": "misskey_meetiko_notes",
+  "loss": 0.6996130297297339,
+  "n": 1,
+  "xover": 5.713463968779317,
+  "leverage": 0.04562373803116483
+ },
+ {
+  "source": "austin_fire_realtime_incidents",
+  "loss": 0.6987228584586315,
+  "n": 1,
+  "xover": 5.70619429073251,
+  "leverage": 0.04556007869159775
+ },
+ {
+  "source": "misskey_moe_notes_serafu",
+  "loss": 0.6984875056135224,
+  "n": 1,
+  "xover": 5.704272256774681,
+  "leverage": 0.04554323420966526
+ },
+ {
+  "source": "misskey_air_notes",
+  "loss": 0.695621932581828,
+  "n": 1,
+  "xover": 5.680870250850326,
+  "leverage": 0.045337685277214206
+ },
+ {
+  "source": "misskey_st_notes_ice_ch",
+  "loss": 0.695358555684027,
+  "n": 1,
+  "xover": 5.678719355495538,
+  "leverage": 0.04531875065496965
+ },
+ {
+  "source": "misskey_wotsulabo_notes",
+  "loss": 0.6917324163970141,
+  "n": 1,
+  "xover": 5.649106104624371,
+  "leverage": 0.04505732962199805
+ },
+ {
+  "source": "smhi_3_124030",
+  "loss": 0.691462326565619,
+  "n": 1,
+  "xover": 5.646900387385792,
+  "leverage": 0.04503780309934447
+ },
+ {
+  "source": "energy_charts_de_cross_border_flows",
+  "loss": 0.6903366626155475,
+  "n": 1,
+  "xover": 5.637707533413115,
+  "leverage": 0.044956339427139315
+ },
+ {
+  "source": "stackoverflow_question_arrival_hourly",
+  "loss": 0.6886880888846644,
+  "n": 1,
+  "xover": 5.624244281285128,
+  "leverage": 0.0448367930220125
+ },
+ {
+  "source": "misskey_world_notes_neondy",
+  "loss": 0.6868662676284791,
+  "n": 1,
+  "xover": 5.609366184876901,
+  "leverage": 0.04470435024991969
+ },
+ {
+  "source": "misskey_homes_notes_maniak",
+  "loss": 0.6867759439922674,
+  "n": 1,
+  "xover": 5.6086285473271476,
+  "leverage": 0.04469777476500974
+ },
+ {
+  "source": "misskey_nexus_notes",
+  "loss": 0.6859913052078653,
+  "n": 1,
+  "xover": 5.602220711519802,
+  "leverage": 0.04464061730657636
+ },
+ {
+  "source": "misskey_mom_notes",
+  "loss": 0.6856879914051812,
+  "n": 1,
+  "xover": 5.5997436671978305,
+  "leverage": 0.044618504717403605
+ },
+ {
+  "source": "misskey_misskeymint_notes",
+  "loss": 0.6855088759130326,
+  "n": 1,
+  "xover": 5.598280901544314,
+  "leverage": 0.044605442005736406
+ },
+ {
+  "source": "nl_luchtmeetnet_air_quality",
+  "loss": 0.6839111861934744,
+  "n": 1,
+  "xover": 5.585233199088699,
+  "leverage": 0.04448877287778389
+ },
+ {
+  "source": "misskey_316room_notes",
+  "loss": 0.6809464861464818,
+  "n": 1,
+  "xover": 5.561021661886091,
+  "leverage": 0.04427155574446055
+ },
+ {
+  "source": "misskey_work_notes_reax_w",
+  "loss": 0.6809277141870351,
+  "n": 1,
+  "xover": 5.560868358689375,
+  "leverage": 0.044270177352870255
+ },
+ {
+  "source": "misskey_love_notes_misske",
+  "loss": 0.6808939252449772,
+  "n": 1,
+  "xover": 5.56059241771231,
+  "leverage": 0.04426769619519978
+ },
+ {
+  "source": "misskey_place_notes",
+  "loss": 0.6804332821123517,
+  "n": 1,
+  "xover": 5.5568305267398985,
+  "leverage": 0.04423385839722461
+ },
+ {
+  "source": "energy_charts_fi_public_power",
+  "loss": 0.6741192299060424,
+  "n": 1,
+  "xover": 5.505266150084885,
+  "leverage": 0.04376771936739936
+ },
+ {
+  "source": "misskey_work_notes",
+  "loss": 0.6709854973454673,
+  "n": 1,
+  "xover": 5.4796741909420525,
+  "leverage": 0.04353474581770441
+ },
+ {
+  "source": "energy_charts_price_no4",
+  "loss": 0.6706453351450529,
+  "n": 1,
+  "xover": 5.476896220273954,
+  "leverage": 0.04350939143559975
+ },
+ {
+  "source": "open_meteo_climate_daily",
+  "loss": 0.6697357141765218,
+  "n": 1,
+  "xover": 5.469467704211358,
+  "leverage": 0.04344152856118583
+ },
+ {
+  "source": "misskey_me_notes_confei",
+  "loss": 0.6688943765644788,
+  "n": 1,
+  "xover": 5.4625968314178035,
+  "leverage": 0.04337867791046132
+ },
+ {
+  "source": "nuget_catalog_publish_rate",
+  "loss": 0.6688153092764486,
+  "n": 1,
+  "xover": 5.461951120028689,
+  "leverage": 0.04337276726415599
+ },
+ {
+  "source": "misskey_uttaeruyo_notes",
+  "loss": 0.6687783723439176,
+  "n": 1,
+  "xover": 5.461649470653727,
+  "leverage": 0.04337000581775803
+ },
+ {
+  "source": "misskey_quest_notes_hollow",
+  "loss": 0.6686065475287328,
+  "n": 1,
+  "xover": 5.4602462450864735,
+  "leverage": 0.04335715799709122
+ },
+ {
+  "source": "ixp_sv_ixsal_punto_de_intercambio_de_trafico_de",
+  "loss": 0.668366776397129,
+  "n": 1,
+  "xover": 5.458288128723631,
+  "leverage": 0.043339224121382296
+ },
+ {
+  "source": "misskey_space_notes_our_su",
+  "loss": 0.6682223478430798,
+  "n": 1,
+  "xover": 5.457108637627043,
+  "leverage": 0.04332841836574715
+ },
+ {
+  "source": "misskey_tk_notes",
+  "loss": 0.6661039988991729,
+  "n": 1,
+  "xover": 5.439808916424039,
+  "leverage": 0.04316966029814376
+ },
+ {
+  "source": "aviationweather_pirep_flightlevel",
+  "loss": 0.6649482176761354,
+  "n": 1,
+  "xover": 5.430370106549146,
+  "leverage": 0.043082828128892664
+ },
+ {
+  "source": "malwarebazaar_sample_submissions",
+  "loss": 0.6638185016430093,
+  "n": 1,
+  "xover": 5.421144160810669,
+  "leverage": 0.042997808216149375
+ },
+ {
+  "source": "misskey_zone_notes_mk_mot",
+  "loss": 0.6635846764732478,
+  "n": 1,
+  "xover": 5.4192346027755045,
+  "leverage": 0.042980192982433295
+ },
+ {
+  "source": "misskey_noellabo_notes",
+  "loss": 0.6629063859580141,
+  "n": 1,
+  "xover": 5.41369527138162,
+  "leverage": 0.04292905878382752
+ },
+ {
+  "source": "misskey_eter9_notes",
+  "loss": 0.6628198284261808,
+  "n": 1,
+  "xover": 5.412988390122495,
+  "leverage": 0.04292252971839779
+ },
+ {
+  "source": "misskey_icu_notes",
+  "loss": 0.6584742425351627,
+  "n": 1,
+  "xover": 5.377499702295799,
+  "leverage": 0.04259363990839788
+ },
+ {
+  "source": "misskey_center_notes",
+  "loss": 0.6568103675715459,
+  "n": 1,
+  "xover": 5.363911491028705,
+  "leverage": 0.04246713680493269
+ },
+ {
+  "source": "misskey_xsns_notes_kanika",
+  "loss": 0.6549707037783149,
+  "n": 1,
+  "xover": 5.3488876816503215,
+  "leverage": 0.04232689503445141
+ },
+ {
+  "source": "misskey_garden_notes",
+  "loss": 0.6525454011756819,
+  "n": 1,
+  "xover": 5.329081190855141,
+  "leverage": 0.0421414055116095
+ },
+ {
+  "source": "misskey_sskey_notes",
+  "loss": 0.6519848709844827,
+  "n": 1,
+  "xover": 5.3245035616305,
+  "leverage": 0.04209843753779874
+ },
+ {
+  "source": "misskey_me_notes_mi_koc",
+  "loss": 0.6515767741853928,
+  "n": 1,
+  "xover": 5.321170795861009,
+  "leverage": 0.04206713124599932
+ },
+ {
+  "source": "openfda_device_recalls",
+  "loss": 0.6509465445335267,
+  "n": 1,
+  "xover": 5.31602395860244,
+  "leverage": 0.04201874595477338
+ },
+ {
+  "source": "misskey_speacqua_notes",
+  "loss": 0.6488426541811458,
+  "n": 1,
+  "xover": 5.298842315019795,
+  "leverage": 0.04185688184697361
+ },
+ {
+  "source": "misskey_quest_notes",
+  "loss": 0.647534756645014,
+  "n": 1,
+  "xover": 5.288161231149142,
+  "leverage": 0.04175599317296877
+ },
+ {
+  "source": "energy_charts_it_north_day_ahead_price",
+  "loss": 0.6468305278162437,
+  "n": 1,
+  "xover": 5.282410071768207,
+  "leverage": 0.04170158589654442
+ },
+ {
+  "source": "agis_govt_rainfall_monitoring_sites",
+  "loss": 0.6448402210282724,
+  "n": 1,
+  "xover": 5.266156020404578,
+  "leverage": 0.041547497994116334
+ },
+ {
+  "source": "misskey_io_notes_soukun",
+  "loss": 0.6448190558865589,
+  "n": 1,
+  "xover": 5.265983173031193,
+  "leverage": 0.04154585685198722
+ },
+ {
+  "source": "dallasopendata_311_service_requests_october_1_2020_to_p",
+  "loss": 0.6446458126953324,
+  "n": 1,
+  "xover": 5.264568364145643,
+  "leverage": 0.04153242157379625
+ },
+ {
+  "source": "misskey_8mitsu_notes",
+  "loss": 0.6437407160580398,
+  "n": 1,
+  "xover": 5.257176796513702,
+  "leverage": 0.041462171166330386
+ },
+ {
+  "source": "misskey_ng1n_notes",
+  "loss": 0.64291483319279,
+  "n": 1,
+  "xover": 5.250432136548092,
+  "leverage": 0.04139798281544222
+ },
+ {
+  "source": "irceline_brussels_pm25_hourly",
+  "loss": 0.6427213082556551,
+  "n": 1,
+  "xover": 5.248851694634642,
+  "leverage": 0.041382929960878057
+ },
+ {
+  "source": "misskey_homes_notes",
+  "loss": 0.6421915984911107,
+  "n": 1,
+  "xover": 5.244525763691355,
+  "leverage": 0.04134170461464863
+ },
+ {
+  "source": "misskey_xyz_notes_dawnse",
+  "loss": 0.641750106449294,
+  "n": 1,
+  "xover": 5.240920272132118,
+  "leverage": 0.041307318936738315
+ },
+ {
+  "source": "in_calls_for_service",
+  "loss": 0.6413204790818517,
+  "n": 1,
+  "xover": 5.237411674693859,
+  "leverage": 0.041273834622754066
+ },
+ {
+  "source": "misskey_xsns_notes_nagimo",
+  "loss": 0.6408531810896103,
+  "n": 1,
+  "xover": 5.233595436104955,
+  "leverage": 0.04123738885667357
+ },
+ {
+  "source": "misskey_st_notes_jakten",
+  "loss": 0.6391642118891684,
+  "n": 1,
+  "xover": 5.21980229009275,
+  "leverage": 0.04110543985426925
+ },
+ {
+  "source": "misskey_works_notes",
+  "loss": 0.6390142265521842,
+  "n": 1,
+  "xover": 5.218577418939285,
+  "leverage": 0.04109370555073528
+ },
+ {
+  "source": "misskey_io_notes_mi_cbr",
+  "loss": 0.6375132731532194,
+  "n": 1,
+  "xover": 5.206319723900193,
+  "leverage": 0.040976124527920224
+ },
+ {
+  "source": "smhi_21_107420",
+  "loss": 0.6368425122849873,
+  "n": 1,
+  "xover": 5.200841884166717,
+  "leverage": 0.04092348923267216
+ },
+ {
+  "source": "misskey_zone_notes",
+  "loss": 0.6361345922837399,
+  "n": 1,
+  "xover": 5.19506058043447,
+  "leverage": 0.04086787785744126
+ },
+ {
+  "source": "misskey_st_notes",
+  "loss": 0.6304648396176202,
+  "n": 1,
+  "xover": 5.148757944272477,
+  "leverage": 0.040420239054396796
+ },
+ {
+  "source": "energy_charts_price_lt",
+  "loss": 0.6298171316190334,
+  "n": 1,
+  "xover": 5.143468368242646,
+  "leverage": 0.04036884515442866
+ },
+ {
+  "source": "misskey_xsns_notes",
+  "loss": 0.6297056236056604,
+  "n": 1,
+  "xover": 5.1425577262311855,
+  "leverage": 0.04035999195878755
+ },
+ {
+  "source": "agis_tucsonaz_sign_permits",
+  "loss": 0.6274024762526126,
+  "n": 1,
+  "xover": 5.123748829230638,
+  "leverage": 0.04017678178535702
+ },
+ {
+  "source": "misskey_xyz_notes_lokyos",
+  "loss": 0.6271196491909465,
+  "n": 1,
+  "xover": 5.121439092050858,
+  "leverage": 0.04015423717966841
+ },
+ {
+  "source": "misskey_club_notes",
+  "loss": 0.6268523614786365,
+  "n": 1,
+  "xover": 5.119256258614822,
+  "leverage": 0.040132921893993465
+ },
+ {
+  "source": "misskey_world_notes_cal_ga",
+  "loss": 0.6224602024590035,
+  "n": 1,
+  "xover": 5.083387226396373,
+  "leverage": 0.03978135438062209
+ },
+ {
+  "source": "bep_qualite_de_l_air_en_province_de_namur_pa",
+  "loss": 0.6218980719632022,
+  "n": 1,
+  "xover": 5.078796528114562,
+  "leverage": 0.03973618004895297
+ },
+ {
+  "source": "energy_charts_ie_public_power",
+  "loss": 0.6218964925251522,
+  "n": 1,
+  "xover": 5.078783629466301,
+  "leverage": 0.03973605306350898
+ },
+ {
+  "source": "misskey_moe_notes_hope_p",
+  "loss": 0.6215225398982255,
+  "n": 1,
+  "xover": 5.075729705698183,
+  "leverage": 0.039705978516759256
+ },
+ {
+  "source": "noaa_upwelling_index_21n_107w_6_hourly",
+  "loss": 0.6206166164336857,
+  "n": 1,
+  "xover": 5.068331385693882,
+  "leverage": 0.03963304597771589
+ },
+ {
+  "source": "misskey_mtomo_notes",
+  "loss": 0.6191992364086571,
+  "n": 1,
+  "xover": 5.056756201472118,
+  "leverage": 0.03951872410973363
+ },
+ {
+  "source": "misskey_catwithaclari_notes_ck_cat",
+  "loss": 0.6191789940152239,
+  "n": 1,
+  "xover": 5.056590889820379,
+  "leverage": 0.039517089520806126
+ },
+ {
+  "source": "misskey_shunrin_notes",
+  "loss": 0.618926946219409,
+  "n": 1,
+  "xover": 5.054532514777886,
+  "leverage": 0.03949673198991108
+ },
+ {
+  "source": "misskey_yumesuki_notes",
+  "loss": 0.617542033422078,
+  "n": 1,
+  "xover": 5.0432224776127565,
+  "leverage": 0.039384726480733837
+ },
+ {
+  "source": "energy_charts_price_at",
+  "loss": 0.6173826686486961,
+  "n": 1,
+  "xover": 5.041921008297695,
+  "leverage": 0.03937182166362237
+ },
+ {
+  "source": "misskey_so_notes",
+  "loss": 0.6164702484596617,
+  "n": 1,
+  "xover": 5.034469632104132,
+  "leverage": 0.03929787278829857
+ },
+ {
+  "source": "nyc_mta_subway_hourly",
+  "loss": 0.6160834061701145,
+  "n": 1,
+  "xover": 5.031310443539874,
+  "leverage": 0.03926648735523478
+ },
+ {
+  "source": "energy_charts_price_hu",
+  "loss": 0.6160485488347041,
+  "n": 1,
+  "xover": 5.031025777415242,
+  "leverage": 0.039263658329067724
+ },
+ {
+  "source": "energy_charts_price_si",
+  "loss": 0.6136402105496749,
+  "n": 1,
+  "xover": 5.011357827518052,
+  "leverage": 0.03906780866012689
+ },
+ {
+  "source": "novascotia_operations_contact_centre_call_summary",
+  "loss": 0.6125142862519077,
+  "n": 1,
+  "xover": 5.002162847388321,
+  "leverage": 0.03897598298749248
+ },
+ {
+  "source": "open_meteo_marine",
+  "loss": 0.6121554279297526,
+  "n": 1,
+  "xover": 4.9992321928601715,
+  "leverage": 0.03894668052918308
+ },
+ {
+  "source": "misskey_club_notes_mfmf_c",
+  "loss": 0.6113384692383046,
+  "n": 1,
+  "xover": 4.992560413105908,
+  "leverage": 0.03887990791881249
+ },
+ {
+  "source": "misskey_noyaskey_notes",
+  "loss": 0.6104532254055409,
+  "n": 1,
+  "xover": 4.985330975506621,
+  "leverage": 0.038807453343163274
+ },
+ {
+  "source": "elering_nps_price_lt",
+  "loss": 0.6087816597302397,
+  "n": 1,
+  "xover": 4.971679957227314,
+  "leverage": 0.03867035369624626
+ },
+ {
+  "source": "misskey_fans_notes",
+  "loss": 0.6086475006489749,
+  "n": 1,
+  "xover": 4.970584332868821,
+  "leverage": 0.038659333828628996
+ },
+ {
+  "source": "misskey_fd_notes",
+  "loss": 0.6076691506832315,
+  "n": 1,
+  "xover": 4.962594534164971,
+  "leverage": 0.038578898345347154
+ },
+ {
+  "source": "misskey_iqhina_notes",
+  "loss": 0.607463037506962,
+  "n": 1,
+  "xover": 4.96091128906223,
+  "leverage": 0.03856193614318928
+ },
+ {
+  "source": "misskey_site_notes_tanosh",
+  "loss": 0.606951177803247,
+  "n": 1,
+  "xover": 4.956731132532877,
+  "leverage": 0.03851978744898159
+ },
+ {
+  "source": "brla_east_baton_rouge_parish_combined_crime_i",
+  "loss": 0.6068475878717041,
+  "n": 1,
+  "xover": 4.955885154376027,
+  "leverage": 0.03851125309100366
+ },
+ {
+  "source": "misskey_men_notes",
+  "loss": 0.6055462331371432,
+  "n": 1,
+  "xover": 4.945257502987964,
+  "leverage": 0.03840391542466205
+ },
+ {
+  "source": "misskey_work_notes_zoner",
+  "loss": 0.6046773125644398,
+  "n": 1,
+  "xover": 4.938161371022283,
+  "leverage": 0.03833211705938489
+ },
+ {
+  "source": "misskey_cloud_notes",
+  "loss": 0.6038206622277861,
+  "n": 1,
+  "xover": 4.931165445239991,
+  "leverage": 0.03826123150574686
+ },
+ {
+  "source": "misskey_network_notes_federa",
+  "loss": 0.6024795793004568,
+  "n": 1,
+  "xover": 4.920213349354354,
+  "leverage": 0.03815005823116193
+ },
+ {
+  "source": "winnebago_911_dispatch_halfhour",
+  "loss": 0.6016973078099515,
+  "n": 1,
+  "xover": 4.913824846303557,
+  "leverage": 0.038085095051007586
+ },
+ {
+  "source": "misskey_social_notes_ebiver",
+  "loss": 0.6013624053801885,
+  "n": 1,
+  "xover": 4.911089830110039,
+  "leverage": 0.03805725749359111
+ },
+ {
+  "source": "misskey_soli0222_notes",
+  "loss": 0.6012002399747822,
+  "n": 1,
+  "xover": 4.9097654891366735,
+  "leverage": 0.03804377250742298
+ },
+ {
+  "source": "misskey_moe_notes_hoto_m",
+  "loss": 0.6004756719845791,
+  "n": 1,
+  "xover": 4.903848227837873,
+  "leverage": 0.037983476043892204
+ },
+ {
+  "source": "misskey_gg_notes",
+  "loss": 0.5994118611730928,
+  "n": 1,
+  "xover": 4.895160504078107,
+  "leverage": 0.037894816810353754
+ },
+ {
+  "source": "sg_taxi_availability",
+  "loss": 0.5972897848470256,
+  "n": 1,
+  "xover": 4.877830342813574,
+  "leverage": 0.037717489524357994
+ },
+ {
+  "source": "hn_algolia_stories",
+  "loss": 0.5966235625645532,
+  "n": 1,
+  "xover": 4.872389567921811,
+  "leverage": 0.0376616879577647
+ },
+ {
+  "source": "misskey_ilnk_notes",
+  "loss": 0.596021986530617,
+  "n": 1,
+  "xover": 4.867476733471453,
+  "leverage": 0.03761124748235178
+ },
+ {
+  "source": "nvd_cve_publication_rate",
+  "loss": 0.5938355025064969,
+  "n": 1,
+  "xover": 4.849620579913324,
+  "leverage": 0.03742748711563878
+ },
+ {
+  "source": "agis_skagitcountywa_crime_related_incidents",
+  "loss": 0.5922930983423231,
+  "n": 1,
+  "xover": 4.837024372806224,
+  "leverage": 0.03729745020122232
+ },
+ {
+  "source": "misskey_moe_notes_feels",
+  "loss": 0.5911069729234001,
+  "n": 1,
+  "xover": 4.827337753839038,
+  "leverage": 0.03719721986957692
+ },
+ {
+  "source": "elia_offshore_wind_15min",
+  "loss": 0.5909742989032271,
+  "n": 1,
+  "xover": 4.8262542573893725,
+  "leverage": 0.03718599610485852
+ },
+ {
+  "source": "misskey_posskey_notes",
+  "loss": 0.589439279192699,
+  "n": 1,
+  "xover": 4.813718356205748,
+  "leverage": 0.03705595519341152
+ },
+ {
+  "source": "misskey_social_notes_derg_s",
+  "loss": 0.5894013737398817,
+  "n": 1,
+  "xover": 4.8134087973072015,
+  "leverage": 0.03705273970769374
+ },
+ {
+  "source": "misskey_social_notes",
+  "loss": 0.5862183745913898,
+  "n": 1,
+  "xover": 4.787414497351712,
+  "leverage": 0.036781988307778526
+ },
+ {
+  "source": "energy_charts_se4_day_ahead_price",
+  "loss": 0.5860620878507269,
+  "n": 1,
+  "xover": 4.7861381651171335,
+  "leverage": 0.036768656451913316
+ },
+ {
+  "source": "misskey_nghus_notes",
+  "loss": 0.5855930391797455,
+  "n": 1,
+  "xover": 4.7823076294247215,
+  "leverage": 0.036728623451995714
+ },
+ {
+  "source": "nola_311_opcd_calls_2012_present",
+  "loss": 0.5840346463538866,
+  "n": 1,
+  "xover": 4.769580849217113,
+  "leverage": 0.03659538500635086
+ },
+ {
+  "source": "smhi_1_122260",
+  "loss": 0.5837664962978033,
+  "n": 1,
+  "xover": 4.767390973359241,
+  "leverage": 0.03657242304382125
+ },
+ {
+  "source": "smhi_4_182910",
+  "loss": 0.582730649219355,
+  "n": 1,
+  "xover": 4.758931618389586,
+  "leverage": 0.0364836232250906
+ },
+ {
+  "source": "misskey_mistyreverie_notes",
+  "loss": 0.5804251169334794,
+  "n": 1,
+  "xover": 4.740103244582288,
+  "leverage": 0.03628540941982527
+ },
+ {
+  "source": "speedrun_com_run_submissions",
+  "loss": 0.5801000315376231,
+  "n": 1,
+  "xover": 4.73744840023681,
+  "leverage": 0.03625739749739624
+ },
+ {
+  "source": "misskey_club_notes_msk_se",
+  "loss": 0.5785218427598362,
+  "n": 1,
+  "xover": 4.724559954289339,
+  "leverage": 0.036121184830533275
+ },
+ {
+  "source": "de_wetterstation_ludwigkai",
+  "loss": 0.5767701098876897,
+  "n": 1,
+  "xover": 4.710254242098985,
+  "leverage": 0.03596955785775065
+ },
+ {
+  "source": "agis_mn_comparable_sales",
+  "loss": 0.5764566656003893,
+  "n": 1,
+  "xover": 4.707694466100527,
+  "leverage": 0.03594237809556674
+ },
+ {
+  "source": "smhi_21_97100",
+  "loss": 0.5759449785113903,
+  "n": 1,
+  "xover": 4.703515719247549,
+  "leverage": 0.035897976291279124
+ },
+ {
+  "source": "misskey_one_notes_premis",
+  "loss": 0.5754825328514904,
+  "n": 1,
+  "xover": 4.699739107745078,
+  "leverage": 0.03585781347771065
+ },
+ {
+  "source": "energy_charts_price_pt",
+  "loss": 0.5726550789355948,
+  "n": 1,
+  "xover": 4.676648405620655,
+  "leverage": 0.03561154860469414
+ },
+ {
+  "source": "gfz_kp_index",
+  "loss": 0.5710167345471006,
+  "n": 1,
+  "xover": 4.663268692501634,
+  "leverage": 0.03546829548873144
+ },
+ {
+  "source": "misskey_one_notes_social",
+  "loss": 0.5700175459136272,
+  "n": 1,
+  "xover": 4.6551087126087936,
+  "leverage": 0.03538072678847541
+ },
+ {
+  "source": "ixp_ilixchange_ilix",
+  "loss": 0.569789154825029,
+  "n": 1,
+  "xover": 4.653243532573481,
+  "leverage": 0.03536068908458168
+ },
+ {
+  "source": "misskey_evilcyberhacker_notes",
+  "loss": 0.5688210311206832,
+  "n": 1,
+  "xover": 4.645337247717355,
+  "leverage": 0.03527566227298284
+ },
+ {
+  "source": "misskey_ng_notes",
+  "loss": 0.5680783213254889,
+  "n": 1,
+  "xover": 4.639271829444997,
+  "leverage": 0.0352103345991433
+ },
+ {
+  "source": "ea_flood_e16543_flow_water_i_15_min_m3_s",
+  "loss": 0.5662043468645713,
+  "n": 1,
+  "xover": 4.623967818361898,
+  "leverage": 0.035045122150916305
+ },
+ {
+  "source": "openfda_device_510k_clearances",
+  "loss": 0.5656165232028983,
+  "n": 1,
+  "xover": 4.619167294117427,
+  "leverage": 0.034993186042467414
+ },
+ {
+  "source": "de_wetterstation_zu_rheinstra_e",
+  "loss": 0.5654587515929529,
+  "n": 1,
+  "xover": 4.617878835540451,
+  "leverage": 0.034979237226284765
+ },
+ {
+  "source": "vic_solar_energy_generation",
+  "loss": 0.5652332195361284,
+  "n": 1,
+  "xover": 4.6160370040911864,
+  "leverage": 0.034959290851359126
+ },
+ {
+  "source": "misskey_tchncs_notes",
+  "loss": 0.5631144175269548,
+  "n": 1,
+  "xover": 4.598733582882655,
+  "leverage": 0.0347715114445564
+ },
+ {
+  "source": "ecb_stp_b_a1_1000_a_xxxx_o_aa_r2_2_a_z01_e",
+  "loss": 0.5629647801519716,
+  "n": 1,
+  "xover": 4.597511553397756,
+  "leverage": 0.03475822309182131
+ },
+ {
+  "source": "misskey_me_notes_sharke",
+  "loss": 0.5587486998687603,
+  "n": 1,
+  "xover": 4.563080486845274,
+  "leverage": 0.034382360608916765
+ },
+ {
+  "source": "misskey_monster_notes",
+  "loss": 0.5585424597558465,
+  "n": 1,
+  "xover": 4.56139620510097,
+  "leverage": 0.03436390166797916
+ },
+ {
+  "source": "blockchain_btc_trade_volume",
+  "loss": 0.5577575910890876,
+  "n": 1,
+  "xover": 4.554986491934989,
+  "leverage": 0.034293591826508006
+ },
+ {
+  "source": "misskey_gay_notes",
+  "loss": 0.5552686141942339,
+  "n": 1,
+  "xover": 4.534659998282685,
+  "leverage": 0.03406996896552518
+ },
+ {
+  "source": "energy_charts_sk_public_power",
+  "loss": 0.5538645427902372,
+  "n": 1,
+  "xover": 4.523193500325339,
+  "leverage": 0.03394337711808232
+ },
+ {
+  "source": "misskey_maniakey_notes",
+  "loss": 0.553125290615906,
+  "n": 1,
+  "xover": 4.51715631908028,
+  "leverage": 0.033876596713970614
+ },
+ {
+  "source": "nola_public_records_requests",
+  "loss": 0.5529820438761632,
+  "n": 1,
+  "xover": 4.515986479395503,
+  "leverage": 0.03386364618592721
+ },
+ {
+  "source": "misskey_click_notes",
+  "loss": 0.5510810483603313,
+  "n": 1,
+  "xover": 4.500461798003116,
+  "leverage": 0.03369146423293899
+ },
+ {
+  "source": "ioda_global_outage_alerts",
+  "loss": 0.5510277191111707,
+  "n": 1,
+  "xover": 4.500026279036753,
+  "leverage": 0.03368662539572289
+ },
+ {
+  "source": "misskey_social_notes_transf",
+  "loss": 0.5501330007189514,
+  "n": 1,
+  "xover": 4.492719466443335,
+  "leverage": 0.033605373079598405
+ },
+ {
+  "source": "blockchain_btc_difficulty",
+  "loss": 0.549460487351795,
+  "n": 1,
+  "xover": 4.487227314741622,
+  "leverage": 0.03354421289101006
+ },
+ {
+  "source": "misskey_chat_notes",
+  "loss": 0.5484671846211898,
+  "n": 1,
+  "xover": 4.479115402698481,
+  "leverage": 0.0334537421772312
+ },
+ {
+  "source": "misskey_world_notes",
+  "loss": 0.546133549847299,
+  "n": 1,
+  "xover": 4.460057526943842,
+  "leverage": 0.03324054678679904
+ },
+ {
+  "source": "misskey_04_notes",
+  "loss": 0.5453240923072723,
+  "n": 1,
+  "xover": 4.453447006137811,
+  "leverage": 0.03316638379071306
+ },
+ {
+  "source": "misskey_takusuki_notes",
+  "loss": 0.545076768038254,
+  "n": 1,
+  "xover": 4.4514272062776135,
+  "leverage": 0.03314370183197163
+ },
+ {
+  "source": "cincinnati_reported_crime_stars_category_offenses_o",
+  "loss": 0.5446496567296585,
+  "n": 1,
+  "xover": 4.447939156500636,
+  "leverage": 0.03310450746898669
+ },
+ {
+  "source": "energy_charts_lu_solar",
+  "loss": 0.5445728242421899,
+  "n": 1,
+  "xover": 4.447311695847205,
+  "leverage": 0.033097453585235824
+ },
+ {
+  "source": "winnipeg_naloxone_administrations",
+  "loss": 0.5406757831403969,
+  "n": 1,
+  "xover": 4.415486096589072,
+  "leverage": 0.03273836002586021
+ },
+ {
+  "source": "au_planning_permit_application_register",
+  "loss": 0.5404564248704607,
+  "n": 1,
+  "xover": 4.413694684024875,
+  "leverage": 0.032718070345160576
+ },
+ {
+  "source": "misskey_catwithaclari_notes",
+  "loss": 0.5397293269714528,
+  "n": 1,
+  "xover": 4.407756761957641,
+  "leverage": 0.03265075803266406
+ },
+ {
+  "source": "aeso_alberta_pool_price_ail_hourly",
+  "loss": 0.5396768696149625,
+  "n": 1,
+  "xover": 4.4073283633951945,
+  "leverage": 0.03264589819799779
+ },
+ {
+  "source": "misskey_noyaskey_notes_open_n",
+  "loss": 0.538438178655475,
+  "n": 1,
+  "xover": 4.397212462368854,
+  "leverage": 0.03253100401239799
+ },
+ {
+  "source": "elexon_gb_system_prices_30min",
+  "loss": 0.5381258772714577,
+  "n": 1,
+  "xover": 4.394662020011209,
+  "leverage": 0.032501994926402746
+ },
+ {
+  "source": "energy_charts_ie_wind_onshore",
+  "loss": 0.5369693449932796,
+  "n": 1,
+  "xover": 4.385217076564897,
+  "leverage": 0.03239442001579448
+ },
+ {
+  "source": "misskey_cc_notes_vsme_c",
+  "loss": 0.5366239696254039,
+  "n": 1,
+  "xover": 4.382396532012112,
+  "leverage": 0.032362249977560514
+ },
+ {
+  "source": "misskey_invillage_active_users",
+  "loss": 0.5355075748434871,
+  "n": 1,
+  "xover": 4.373279375683735,
+  "leverage": 0.03225812141319082
+ },
+ {
+  "source": "energy_charts_price_sk",
+  "loss": 0.5350962753945508,
+  "n": 1,
+  "xover": 4.36992045513478,
+  "leverage": 0.032219703891240056
+ },
+ {
+  "source": "misskey_club_notes_capiva",
+  "loss": 0.5350391712641742,
+  "n": 1,
+  "xover": 4.3694541082008165,
+  "leverage": 0.032214367732101595
+ },
+ {
+  "source": "misskey_cyou_notes",
+  "loss": 0.5347037138156895,
+  "n": 1,
+  "xover": 4.366714559388073,
+  "leverage": 0.032183009032346784
+ },
+ {
+  "source": "usgs_earthquakes_realtime",
+  "loss": 0.5337736274449429,
+  "n": 1,
+  "xover": 4.359118910448879,
+  "leverage": 0.03209596117744626
+ },
+ {
+  "source": "misskey_kph_notes",
+  "loss": 0.5335543083087012,
+  "n": 1,
+  "xover": 4.357327817474145,
+  "leverage": 0.03207541274692347
+ },
+ {
+  "source": "misskey_tarohouse_notes",
+  "loss": 0.5329744565142265,
+  "n": 1,
+  "xover": 4.3525923963281965,
+  "leverage": 0.03202104460696021
+ },
+ {
+  "source": "misskey_systems_notes",
+  "loss": 0.5320604750329224,
+  "n": 1,
+  "xover": 4.3451282696758105,
+  "leverage": 0.03193522754325643
+ },
+ {
+  "source": "misskey_art_notes",
+  "loss": 0.5313435639105307,
+  "n": 1,
+  "xover": 4.339273538999647,
+  "leverage": 0.03186781090717555
+ },
+ {
+  "source": "misskey_45sukey_notes",
+  "loss": 0.5308995780027349,
+  "n": 1,
+  "xover": 4.335647681019533,
+  "leverage": 0.03182601389139527
+ },
+ {
+  "source": "energy_charts_dk_public_power",
+  "loss": 0.530122538977572,
+  "n": 1,
+  "xover": 4.329301909451615,
+  "leverage": 0.03175277892751984
+ },
+ {
+  "source": "ea_flood_4370th_level_stage_i_15_min_masd",
+  "loss": 0.5299683179066328,
+  "n": 1,
+  "xover": 4.328042446727803,
+  "leverage": 0.031738231016741655
+ },
+ {
+  "source": "de_wetterstation_paradeplatz",
+  "loss": 0.5279597837836038,
+  "n": 1,
+  "xover": 4.311639539900263,
+  "leverage": 0.031548375341948154
+ },
+ {
+  "source": "misskey_pro_notes",
+  "loss": 0.5277377449938239,
+  "n": 1,
+  "xover": 4.309826236586617,
+  "leverage": 0.03152734291675047
+ },
+ {
+  "source": "openfda_animal_vet_events_daily",
+  "loss": 0.5277127268527572,
+  "n": 1,
+  "xover": 4.309621923285583,
+  "leverage": 0.03152497254109204
+ },
+ {
+  "source": "seattle_terry_stops",
+  "loss": 0.5274184846680855,
+  "n": 1,
+  "xover": 4.307218963293734,
+  "leverage": 0.03149708575420844
+ },
+ {
+  "source": "energy_charts_es_public_power",
+  "loss": 0.5247700834879239,
+  "n": 1,
+  "xover": 4.285590514315917,
+  "leverage": 0.031245381178307222
+ },
+ {
+  "source": "delaware_state_rebates_for_alternative_fuel_vehic",
+  "loss": 0.5238279746825176,
+  "n": 1,
+  "xover": 4.277896682889653,
+  "leverage": 0.031155536547034315
+ },
+ {
+  "source": "misskey_xsns_notes_meto_n",
+  "loss": 0.5215007473221902,
+  "n": 1,
+  "xover": 4.258891133957088,
+  "leverage": 0.03093290502871016
+ },
+ {
+  "source": "misskey_invillage_notes",
+  "loss": 0.5213842590528991,
+  "n": 1,
+  "xover": 4.257939820157748,
+  "leverage": 0.030921735219089398
+ },
+ {
+  "source": "misskey_bluearchitough_active_users",
+  "loss": 0.5173213308072088,
+  "n": 1,
+  "xover": 4.224759485954346,
+  "leverage": 0.030530580207835997
+ },
+ {
+  "source": "misskey_warpday_notes",
+  "loss": 0.5161755482370656,
+  "n": 1,
+  "xover": 4.215402331138208,
+  "leverage": 0.030419715524758386
+ },
+ {
+  "source": "misskey_takusuki_active_users",
+  "loss": 0.5161740994715973,
+  "n": 1,
+  "xover": 4.215390499641437,
+  "leverage": 0.03041957518805449
+ },
+ {
+  "source": "misskey_me_notes_misske",
+  "loss": 0.5140204189708761,
+  "n": 1,
+  "xover": 4.197802239534437,
+  "leverage": 0.030210519170023233
+ },
+ {
+  "source": "energy_charts_es_solar",
+  "loss": 0.5138566927680799,
+  "n": 1,
+  "xover": 4.196465152143736,
+  "leverage": 0.030194590592344923
+ },
+ {
+  "source": "edmonton_edmonton_area_air_quality_health_index",
+  "loss": 0.5118724373466303,
+  "n": 1,
+  "xover": 4.180260519906274,
+  "leverage": 0.030001142065012063
+ },
+ {
+  "source": "ea_flood_46132_wind_direction_i_15_min_deg",
+  "loss": 0.5098335299414187,
+  "n": 1,
+  "xover": 4.163609566450113,
+  "leverage": 0.029801582683245807
+ },
+ {
+  "source": "socrata_snb_teleservices_wait_times_temps_d_atte",
+  "loss": 0.5081219895506229,
+  "n": 1,
+  "xover": 4.1496320904192565,
+  "leverage": 0.02963344743854864
+ },
+ {
+  "source": "misskey_one_notes",
+  "loss": 0.5080241613484012,
+  "n": 1,
+  "xover": 4.148833166035672,
+  "leverage": 0.029623820063348984
+ },
+ {
+  "source": "misskey_la_notes",
+  "loss": 0.5068106816283064,
+  "n": 1,
+  "xover": 4.138923155268314,
+  "leverage": 0.029504245897479877
+ },
+ {
+  "source": "misskey_work_active_users",
+  "loss": 0.5062354637126928,
+  "n": 1,
+  "xover": 4.134225577185291,
+  "leverage": 0.029447464873231632
+ },
+ {
+  "source": "misskey_tenpest_notes",
+  "loss": 0.5059987031960156,
+  "n": 1,
+  "xover": 4.132292047328383,
+  "leverage": 0.029424074977026298
+ },
+ {
+  "source": "misskey_download_notes",
+  "loss": 0.5038193411277508,
+  "n": 1,
+  "xover": 4.1144940559777,
+  "leverage": 0.02920825733897385
+ },
+ {
+  "source": "energy_charts_se_public_power",
+  "loss": 0.5030858114850082,
+  "n": 1,
+  "xover": 4.108503608393468,
+  "leverage": 0.029135407401658174
+ },
+ {
+  "source": "energinet_fcrdk1",
+  "loss": 0.5024855271754872,
+  "n": 1,
+  "xover": 4.103601322947474,
+  "leverage": 0.02907571154938514
+ },
+ {
+  "source": "open_meteo_air_quality",
+  "loss": 0.5008036932379151,
+  "n": 1,
+  "xover": 4.08986644781586,
+  "leverage": 0.028908079377255636
+ },
+ {
+  "source": "misskey_dev_notes_honi_s",
+  "loss": 0.5003339816246176,
+  "n": 1,
+  "xover": 4.0860304981347495,
+  "leverage": 0.028861161589666878
+ },
+ {
+  "source": "fra_rail_equipment_accidents",
+  "loss": 0.4973673795758517,
+  "n": 1,
+  "xover": 4.06180342803304,
+  "leverage": 0.028563817022737317
+ },
+ {
+  "source": "misskey_eostagram_notes",
+  "loss": 0.495924244970373,
+  "n": 1,
+  "xover": 4.050017916299953,
+  "leverage": 0.02841852881278595
+ },
+ {
+  "source": "novascotia_awarded_public_tenders",
+  "loss": 0.49566830070151946,
+  "n": 1,
+  "xover": 4.047927720297349,
+  "leverage": 0.028392717376863545
+ },
+ {
+  "source": "misskey_noellabo_active_users",
+  "loss": 0.4949961697041621,
+  "n": 1,
+  "xover": 4.042438691259133,
+  "leverage": 0.028324870883871554
+ },
+ {
+  "source": "misskey_science_notes",
+  "loss": 0.493343205353348,
+  "n": 1,
+  "xover": 4.028939582668058,
+  "leverage": 0.028157624092564327
+ },
+ {
+  "source": "misskey_work_notes_n_kaiw",
+  "loss": 0.4927692388395177,
+  "n": 1,
+  "xover": 4.024252224290352,
+  "leverage": 0.02809941910975259
+ },
+ {
+  "source": "se_air_quality_measurements_vastra_esplanad",
+  "loss": 0.4921725072232309,
+  "n": 1,
+  "xover": 4.019378952290254,
+  "leverage": 0.028038833629272723
+ },
+ {
+  "source": "misskey_gingarenpo_notes",
+  "loss": 0.49195452071570317,
+  "n": 1,
+  "xover": 4.017598742369176,
+  "leverage": 0.028016683388002617
+ },
+ {
+  "source": "misskey_ranranhome_notes_sharke",
+  "loss": 0.4918773243639767,
+  "n": 1,
+  "xover": 4.016968310179712,
+  "leverage": 0.02800883688940929
+ },
+ {
+  "source": "aurorawatch_uk_geomagnetic_activity",
+  "loss": 0.4893996757057353,
+  "n": 1,
+  "xover": 3.9967343297725355,
+  "leverage": 0.02775634407409994
+ },
+ {
+  "source": "energy_charts_be_co2_intensity",
+  "loss": 0.48801330924704284,
+  "n": 1,
+  "xover": 3.985412421127805,
+  "leverage": 0.0276145035819266
+ },
+ {
+  "source": "openfda_food_enforcement_daily",
+  "loss": 0.4874151268705435,
+  "n": 1,
+  "xover": 3.980527301340645,
+  "leverage": 0.027553178483196886
+ },
+ {
+  "source": "dallasopendata_311_service_requests_october_1_2000_to_p",
+  "loss": 0.48647725489851973,
+  "n": 1,
+  "xover": 3.9728680704633184,
+  "leverage": 0.027456877056108345
+ },
+ {
+  "source": "edmonton_fire_rescue_dispatch_volume",
+  "loss": 0.48472043147743443,
+  "n": 1,
+  "xover": 3.958520785765439,
+  "leverage": 0.027275984395225328
+ },
+ {
+  "source": "blockchain_btc_transactions_daily",
+  "loss": 0.4842904201915191,
+  "n": 1,
+  "xover": 3.955009053016272,
+  "leverage": 0.027231608079583303
+ },
+ {
+  "source": "misskey_hongk_notes",
+  "loss": 0.4819418493540985,
+  "n": 1,
+  "xover": 3.935829200315541,
+  "leverage": 0.026988542769448256
+ },
+ {
+  "source": "opendatasoft_tide_data_realtime",
+  "loss": 0.481495199217217,
+  "n": 1,
+  "xover": 3.932181584626181,
+  "leverage": 0.026942182691273697
+ },
+ {
+  "source": "cambridgema_computer_aided_dispatch_entries",
+  "loss": 0.48137557959290483,
+  "n": 1,
+  "xover": 3.9312046982841267,
+  "leverage": 0.02692975946402867
+ },
+ {
+  "source": "winnipeg_substance_use",
+  "loss": 0.4812379859708645,
+  "n": 1,
+  "xover": 3.9300810253843164,
+  "leverage": 0.0269154657092033
+ },
+ {
+  "source": "seattle_crisis_data",
+  "loss": 0.48079207054705553,
+  "n": 1,
+  "xover": 3.926439409807146,
+  "leverage": 0.02686911419942227
+ },
+ {
+  "source": "kcmo_911_calls_for_service",
+  "loss": 0.48021719889727355,
+  "n": 1,
+  "xover": 3.9217446595407432,
+  "leverage": 0.026809294618422314
+ },
+ {
+  "source": "misskey_zone_notes_theria",
+  "loss": 0.4801079062932635,
+  "n": 1,
+  "xover": 3.920852109904687,
+  "leverage": 0.0267979138262415
+ },
+ {
+  "source": "richmondgov_inbound_911_calls_2021_and_forward",
+  "loss": 0.4798500728284477,
+  "n": 1,
+  "xover": 3.9187464855829965,
+  "leverage": 0.026771054997352786
+ },
+ {
+  "source": "misskey_warpday_active_users",
+  "loss": 0.47981921647959047,
+  "n": 1,
+  "xover": 3.9184944939391704,
+  "leverage": 0.026767839686702377
+ },
+ {
+  "source": "agis_yorkmaps_active_development_application_boundarie",
+  "loss": 0.47963805232324647,
+  "n": 1,
+  "xover": 3.9170149976523363,
+  "leverage": 0.026748957745381212
+ },
+ {
+  "source": "energy_charts_it_co2_intensity",
+  "loss": 0.4772811616946756,
+  "n": 1,
+  "xover": 3.897767200495249,
+  "leverage": 0.02650265739316975
+ },
+ {
+  "source": "energy_charts_at_day_ahead_price",
+  "loss": 0.47521671962554507,
+  "n": 1,
+  "xover": 3.880907715499428,
+  "leverage": 0.026285917246836918
+ },
+ {
+  "source": "misskey_oekakiskey_notes",
+  "loss": 0.4742786314832679,
+  "n": 1,
+  "xover": 3.873246719244812,
+  "leverage": 0.026187118611708308
+ },
+ {
+  "source": "energy_charts_price_se4",
+  "loss": 0.4737871261763047,
+  "n": 1,
+  "xover": 3.869232789054171,
+  "leverage": 0.02613527565176317
+ },
+ {
+  "source": "energinet_dk_elspot_hourly",
+  "loss": 0.31177534714501687,
+  "n": 5,
+  "xover": 2.5461464217652643,
+  "leverage": 0.026057570090877835
+ },
+ {
+  "source": "agis_mapleridge_emergency_incidents",
+  "loss": 0.47220814548230633,
+  "n": 1,
+  "xover": 3.856337875839014,
+  "leverage": 0.025968363384055858
+ },
+ {
+  "source": "misskey_charisskey_notes",
+  "loss": 0.4700177937968506,
+  "n": 1,
+  "xover": 3.838450136614602,
+  "leverage": 0.025735897311988453
+ },
+ {
+  "source": "brla_baton_rouge_police_crime_incidents",
+  "loss": 0.46749298027347025,
+  "n": 1,
+  "xover": 3.8178309793366236,
+  "leverage": 0.025466586313412982
+ },
+ {
+  "source": "misskey_plasmatrap_notes",
+  "loss": 0.46733598067737575,
+  "n": 1,
+  "xover": 3.8165488254925974,
+  "leverage": 0.025449791840399343
+ },
+ {
+  "source": "misskey_cubnuuy_notes",
+  "loss": 0.4665910614389493,
+  "n": 1,
+  "xover": 3.8104653635678756,
+  "leverage": 0.02537002978589125
+ },
+ {
+  "source": "austin_traffic_incidents_30min",
+  "loss": 0.46453393311221547,
+  "n": 1,
+  "xover": 3.79366560702462,
+  "leverage": 0.025149100084109637
+ },
+ {
+  "source": "agis_olatheks_building_permits",
+  "loss": 0.4643969266439002,
+  "n": 1,
+  "xover": 3.792546729177946,
+  "leverage": 0.02513435125023575
+ },
+ {
+  "source": "misskey_me_active_users_mi_ikk",
+  "loss": 0.46404298030804714,
+  "n": 1,
+  "xover": 3.7896561889066205,
+  "leverage": 0.025096228551033616
+ },
+ {
+  "source": "openfda_device_pma_decisions_daily",
+  "loss": 0.46392615652905755,
+  "n": 1,
+  "xover": 3.7887021351317625,
+  "leverage": 0.025083639362991766
+ },
+ {
+  "source": "ch_luftqualitat_station_basel_binningen",
+  "loss": 0.4638417419582364,
+  "n": 1,
+  "xover": 3.788012754590904,
+  "leverage": 0.02507454068958523
+ },
+ {
+  "source": "misskey_uma_notes",
+  "loss": 0.46376667190027976,
+  "n": 1,
+  "xover": 3.7873996870049056,
+  "leverage": 0.025066447828740183
+ },
+ {
+  "source": "townofcary_wake_county_restaurants",
+  "loss": 0.4630902701271984,
+  "n": 1,
+  "xover": 3.7818757802240217,
+  "leverage": 0.024993469803492728
+ },
+ {
+  "source": "nashville_fire_active_incidents",
+  "loss": 0.46260342171996455,
+  "n": 1,
+  "xover": 3.7778998810986684,
+  "leverage": 0.024940876979709967
+ },
+ {
+  "source": "misskey_gg_active_users",
+  "loss": 0.46150410109296747,
+  "n": 1,
+  "xover": 3.7689221626663656,
+  "leverage": 0.02482191667277289
+ },
+ {
+  "source": "energy_charts_price_cz",
+  "loss": 0.4607324213105124,
+  "n": 1,
+  "xover": 3.762620157922121,
+  "leverage": 0.024738241829735805
+ },
+ {
+  "source": "misskey_misskirara_notes",
+  "loss": 0.45907997495987346,
+  "n": 1,
+  "xover": 3.7491252796343852,
+  "leverage": 0.024558591268919443
+ },
+ {
+  "source": "energy_charts_at_wind_onshore",
+  "loss": 0.4586694720738175,
+  "n": 1,
+  "xover": 3.7457728643006303,
+  "leverage": 0.02451386196782758
+ },
+ {
+  "source": "misskey_cat_notes",
+  "loss": 0.4578397535905188,
+  "n": 1,
+  "xover": 3.7389968803536355,
+  "leverage": 0.02442333165053928
+ },
+ {
+  "source": "misskey_flowers_notes",
+  "loss": 0.4578165403690841,
+  "n": 1,
+  "xover": 3.738807307120104,
+  "leverage": 0.024420796504809075
+ },
+ {
+  "source": "ramseycountymn_emergency_communications_center_incident",
+  "loss": 0.45777642887203285,
+  "n": 1,
+  "xover": 3.7384797323274723,
+  "leverage": 0.024416415573715843
+ },
+ {
+  "source": "energy_charts_price_se3",
+  "loss": 0.4574949062221211,
+  "n": 1,
+  "xover": 3.736180647764557,
+  "leverage": 0.02438565719114715
+ },
+ {
+  "source": "smhi_7_123060",
+  "loss": 0.45744557322141033,
+  "n": 1,
+  "xover": 3.7357777645847774,
+  "leverage": 0.024380265255620523
+ },
+ {
+  "source": "misskey_tk_active_users",
+  "loss": 0.4566560710569768,
+  "n": 1,
+  "xover": 3.729330211468869,
+  "leverage": 0.024293896046497166
+ },
+ {
+  "source": "energy_charts_price_se2",
+  "loss": 0.45346781070834924,
+  "n": 1,
+  "xover": 3.703292945364765,
+  "leverage": 0.023943584022557612
+ },
+ {
+  "source": "misskey_pmth_notes",
+  "loss": 0.45295268596461014,
+  "n": 1,
+  "xover": 3.6990861245399485,
+  "leverage": 0.023886753357200096
+ },
+ {
+  "source": "energy_charts_pl_day_ahead_price",
+  "loss": 0.4528827974757094,
+  "n": 1,
+  "xover": 3.6985153727869102,
+  "leverage": 0.023879037994938734
+ },
+ {
+  "source": "misskey_network_notes",
+  "loss": 0.4525913529293251,
+  "n": 1,
+  "xover": 3.696135260004695,
+  "leverage": 0.02384685104003577
+ },
+ {
+  "source": "misskey_pet_notes",
+  "loss": 0.45130269194453637,
+  "n": 1,
+  "xover": 3.6856112734697297,
+  "leverage": 0.02370428323961829
+ },
+ {
+  "source": "energy_charts_ie_hydro_run_of_river",
+  "loss": 0.4492873139516111,
+  "n": 1,
+  "xover": 3.6691524754532066,
+  "leverage": 0.023480498682379652
+ },
+ {
+  "source": "datacite_doi_registration_rate",
+  "loss": 0.4486756238787065,
+  "n": 1,
+  "xover": 3.664157043631489,
+  "leverage": 0.02341237892578961
+ },
+ {
+  "source": "misskey_ski_notes",
+  "loss": 0.4483155778970076,
+  "n": 1,
+  "xover": 3.6612166899557788,
+  "leverage": 0.023372239624498522
+ },
+ {
+  "source": "elering_nps_price_ee",
+  "loss": 0.4474267885239649,
+  "n": 1,
+  "xover": 3.653958297325963,
+  "leverage": 0.023273015818854968
+ },
+ {
+  "source": "smhi_4_86340",
+  "loss": 0.44505302175564376,
+  "n": 1,
+  "xover": 3.6345726793846738,
+  "leverage": 0.02300704090955963
+ },
+ {
+  "source": "misskey_site_notes",
+  "loss": 0.4442415739807719,
+  "n": 1,
+  "xover": 3.627945905114807,
+  "leverage": 0.02291579465618502
+ },
+ {
+  "source": "misskey_design_notes",
+  "loss": 0.44313415478631973,
+  "n": 1,
+  "xover": 3.618902048872905,
+  "leverage": 0.022790997489273407
+ },
+ {
+  "source": "ch_luftqualitat_station_sissach_butzenen_ha",
+  "loss": 0.4430444735152838,
+  "n": 1,
+  "xover": 3.6181696572664537,
+  "leverage": 0.02278087748993264
+ },
+ {
+  "source": "openfda_nsde_marketing_starts",
+  "loss": 0.4429113955735881,
+  "n": 1,
+  "xover": 3.617082862148856,
+  "leverage": 0.022765856657931897
+ },
+ {
+  "source": "open_meteo_berlin_direct_radiation",
+  "loss": 0.44085107647528665,
+  "n": 1,
+  "xover": 3.6002570478313602,
+  "leverage": 0.022532725822885912
+ },
+ {
+  "source": "energy_charts_cz_co2_intensity",
+  "loss": 0.4371116878147694,
+  "n": 1,
+  "xover": 3.5697189339466306,
+  "leverage": 0.02210680670372658
+ },
+ {
+  "source": "misskey_social_notes_buicha",
+  "loss": 0.4368171712978777,
+  "n": 1,
+  "xover": 3.5673137335916274,
+  "leverage": 0.022073106417373728
+ },
+ {
+  "source": "ea_flood_l1389_level_stage_i_15_min_m",
+  "loss": 0.4367640220579541,
+  "n": 1,
+  "xover": 3.566879684689781,
+  "leverage": 0.022067022353248554
+ },
+ {
+  "source": "misskey_mivatter_notes",
+  "loss": 0.43645958504483695,
+  "n": 1,
+  "xover": 3.5643934675507443,
+  "leverage": 0.022032158771575393
+ },
+ {
+  "source": "misskey_xyz_notes",
+  "loss": 0.43608342537348704,
+  "n": 1,
+  "xover": 3.5613215197203902,
+  "leverage": 0.021989048037759182
+ },
+ {
+  "source": "energy_charts_price_pl",
+  "loss": 0.43581081757579143,
+  "n": 1,
+  "xover": 3.559095239243104,
+  "leverage": 0.02195778188262818
+ },
+ {
+  "source": "seeclickfix_citizen_reports",
+  "loss": 0.4352605159208296,
+  "n": 1,
+  "xover": 3.5546011424439086,
+  "leverage": 0.021894606605585898
+ },
+ {
+  "source": "misskey_party_notes",
+  "loss": 0.4350924675634942,
+  "n": 1,
+  "xover": 3.55322875772,
+  "leverage": 0.021875298536031065
+ },
+ {
+  "source": "energy_charts_price_ee",
+  "loss": 0.43459633804024417,
+  "n": 1,
+  "xover": 3.5491770633768693,
+  "leverage": 0.02181825174252604
+ },
+ {
+  "source": "smhi_1_86420",
+  "loss": 0.4341067237002357,
+  "n": 1,
+  "xover": 3.545178575968313,
+  "leverage": 0.0217618902061834
+ },
+ {
+  "source": "misskey_uma_active_users",
+  "loss": 0.43289143913669886,
+  "n": 1,
+  "xover": 3.535253825755665,
+  "leverage": 0.02162171858742312
+ },
+ {
+  "source": "elia_system_imbalance_1min",
+  "loss": 0.4317496921143523,
+  "n": 1,
+  "xover": 3.525929627668391,
+  "leverage": 0.0214896698512832
+ },
+ {
+  "source": "act_air_quality_hourly",
+  "loss": 0.32375739523185876,
+  "n": 3,
+  "xover": 2.6439990876065487,
+  "leverage": 0.021291277241690998
+ },
+ {
+  "source": "nyiso_zonal_load_forecast",
+  "loss": 0.4292823208366942,
+  "n": 1,
+  "xover": 3.5057795785791876,
+  "leverage": 0.021203109305994724
+ },
+ {
+  "source": "misskey_live_notes",
+  "loss": 0.42904752508484145,
+  "n": 1,
+  "xover": 3.5038620941824896,
+  "leverage": 0.021175754349293058
+ },
+ {
+  "source": "emsc_seismic_events",
+  "loss": 0.4288280496356706,
+  "n": 1,
+  "xover": 3.5020697246616512,
+  "leverage": 0.02115017074947665
+ },
+ {
+  "source": "cdc_nssp_ed_respiratory_daily",
+  "loss": 0.3470284393338979,
+  "n": 2,
+  "xover": 2.8340445360800253,
+  "leverage": 0.021135412743315228
+ },
+ {
+  "source": "misskey_games_active_users",
+  "loss": 0.42867959693784324,
+  "n": 1,
+  "xover": 3.500857369968325,
+  "leverage": 0.02113285863571257
+ },
+ {
+  "source": "misskey_quest_active_users",
+  "loss": 0.4282747318115655,
+  "n": 1,
+  "xover": 3.497550995997422,
+  "leverage": 0.021085613976012756
+ },
+ {
+  "source": "misskey_network_active_users",
+  "loss": 0.42560899642834404,
+  "n": 1,
+  "xover": 3.475780985412828,
+  "leverage": 0.02077342345692934
+ },
+ {
+  "source": "misskey_works_active_users",
+  "loss": 0.4255933867515238,
+  "n": 1,
+  "xover": 3.475653507332394,
+  "leverage": 0.020771589618452095
+ },
+ {
+  "source": "smhi_1_149560",
+  "loss": 0.4247754194608218,
+  "n": 1,
+  "xover": 3.4689734907454084,
+  "leverage": 0.02067539987854158
+ },
+ {
+  "source": "energy_charts_price_rs",
+  "loss": 0.4233846524925022,
+  "n": 1,
+  "xover": 3.4576156448723374,
+  "leverage": 0.020511425145375795
+ },
+ {
+  "source": "misskey_one_notes_butter",
+  "loss": 0.42212887266347,
+  "n": 1,
+  "xover": 3.447360185781378,
+  "leverage": 0.02036290229919462
+ },
+ {
+  "source": "mesa_az_police_dispatch_halfhour",
+  "loss": 0.42147312452051494,
+  "n": 1,
+  "xover": 3.4420049490602795,
+  "leverage": 0.020285170350098098
+ },
+ {
+  "source": "opendata_fr_ch_mesures_de_vents_massif_du_gibloux",
+  "loss": 0.42125768284333137,
+  "n": 1,
+  "xover": 3.440245521765969,
+  "leverage": 0.02025960564070401
+ },
+ {
+  "source": "misskey_eostagram_active_users",
+  "loss": 0.4196246856550855,
+  "n": 1,
+  "xover": 3.426909477124598,
+  "leverage": 0.020065404965043353
+ },
+ {
+  "source": "ecb_yc_b_u2_eur_4f_g_n_a_sv_c_ym_beta2",
+  "loss": 0.41791874409324264,
+  "n": 1,
+  "xover": 3.4129777245238815,
+  "leverage": 0.019861720730839926
+ },
+ {
+  "source": "smhi_1_63590",
+  "loss": 0.41677070225450114,
+  "n": 1,
+  "xover": 3.403602119151245,
+  "leverage": 0.019724179449144705
+ },
+ {
+  "source": "ixp_bf_bfix_bobo_dioulasso_burkina_faso_interne",
+  "loss": 0.4163869736547154,
+  "n": 1,
+  "xover": 3.400468358864486,
+  "leverage": 0.01967812230557942
+ },
+ {
+  "source": "ea_flood_50197_level_stage_i_15_min_m",
+  "loss": 0.41565935182340313,
+  "n": 1,
+  "xover": 3.3945261580485497,
+  "leverage": 0.0195906726054229
+ },
+ {
+  "source": "agis_vermont_anratlas_dwgwp_private_wells",
+  "loss": 0.41500944406412327,
+  "n": 1,
+  "xover": 3.389218617439836,
+  "leverage": 0.019512433493142765
+ },
+ {
+  "source": "energy_charts_price_no3",
+  "loss": 0.41320257722990145,
+  "n": 1,
+  "xover": 3.3744626479037962,
+  "leverage": 0.019294268379087397
+ },
+ {
+  "source": "neracoos_a01_met_meteorology",
+  "loss": 0.41069255242854813,
+  "n": 1,
+  "xover": 3.353964264291909,
+  "leverage": 0.018989614002998537
+ },
+ {
+  "source": "smhi_3_103420",
+  "loss": 0.41065562351368,
+  "n": 1,
+  "xover": 3.353662680394041,
+  "leverage": 0.01898511786896249
+ },
+ {
+  "source": "misskey_mattyaski_notes",
+  "loss": 0.410619751914446,
+  "n": 1,
+  "xover": 3.3533697311763784,
+  "leverage": 0.01898075007707075
+ },
+ {
+  "source": "de_wetterstation_gerbrunn",
+  "loss": 0.4105679944808635,
+  "n": 1,
+  "xover": 3.352947048608553,
+  "leverage": 0.018974447324274182
+ },
+ {
+  "source": "opendatasoft_fire_incidents_queensland",
+  "loss": 0.4088200274882612,
+  "n": 1,
+  "xover": 3.3386720908726932,
+  "leverage": 0.01876112108599758
+ },
+ {
+  "source": "misskey_day_active_users",
+  "loss": 0.40733887555395104,
+  "n": 1,
+  "xover": 3.3265761065937296,
+  "leverage": 0.018579642509360013
+ },
+ {
+  "source": "openfda_drug_label_updates_daily",
+  "loss": 0.4065559814425727,
+  "n": 1,
+  "xover": 3.320182518843574,
+  "leverage": 0.018483451417094007
+ },
+ {
+  "source": "misskey_moe_active_users_hoto_m",
+  "loss": 0.4060525592512566,
+  "n": 1,
+  "xover": 3.316071268153632,
+  "leverage": 0.018421500030847148
+ },
+ {
+  "source": "energy_charts_price_fi",
+  "loss": 0.40597503310498034,
+  "n": 1,
+  "xover": 3.315438142662017,
+  "leverage": 0.018411952800279918
+ },
+ {
+  "source": "ixp_dreamserver_dsix",
+  "loss": 0.4058172177514338,
+  "n": 1,
+  "xover": 3.314149326848286,
+  "leverage": 0.018392512437875853
+ },
+ {
+  "source": "misskey_productions_notes",
+  "loss": 0.4052697709211751,
+  "n": 1,
+  "xover": 3.30967854427765,
+  "leverage": 0.018325016975485685
+ },
+ {
+  "source": "elering_nordpool_estonia_price",
+  "loss": 0.40517603507478356,
+  "n": 1,
+  "xover": 3.308913040551757,
+  "leverage": 0.018313451014367
+ },
+ {
+  "source": "openfoodfacts_product_additions",
+  "loss": 0.40496148890779243,
+  "n": 1,
+  "xover": 3.3071609265363606,
+  "leverage": 0.018286968328939467
+ },
+ {
+  "source": "clinicaltrials_new_registrations",
+  "loss": 0.40354126482721014,
+  "n": 1,
+  "xover": 3.2955625160334368,
+  "leverage": 0.018111307141045026
+ },
+ {
+  "source": "misskey_cc_active_users",
+  "loss": 0.4032003622544851,
+  "n": 1,
+  "xover": 3.2927784990363818,
+  "leverage": 0.01806905041577239
+ },
+ {
+  "source": "seattle_fremont_bridge_bike_counts",
+  "loss": 0.40214887348955025,
+  "n": 1,
+  "xover": 3.2841914045759597,
+  "leverage": 0.017938487261832704
+ },
+ {
+  "source": "kapsarc_usa_daily_spot_prices_for_heating_oil",
+  "loss": 0.40036415258168045,
+  "n": 1,
+  "xover": 3.2696162920950207,
+  "leverage": 0.017716095376319522
+ },
+ {
+  "source": "openfda_food_events_daily",
+  "loss": 0.39928934111743963,
+  "n": 1,
+  "xover": 3.2608387303384263,
+  "leverage": 0.01758168564510965
+ },
+ {
+  "source": "au_air_quality_monitoring_data",
+  "loss": 0.3991280661604935,
+  "n": 1,
+  "xover": 3.2595216613068017,
+  "leverage": 0.017561486316078317
+ },
+ {
+  "source": "misskey_bluearchitough_notes",
+  "loss": 0.3980281234209243,
+  "n": 1,
+  "xover": 3.250538862326233,
+  "leverage": 0.017423502887984676
+ },
+ {
+  "source": "energy_charts_pt_co2_intensity",
+  "loss": 0.39735606904590803,
+  "n": 1,
+  "xover": 3.245050459032487,
+  "leverage": 0.017339008559166674
+ },
+ {
+  "source": "smhi_swedish_weather_observations",
+  "loss": 0.3967433049192654,
+  "n": 1,
+  "xover": 3.240046255837064,
+  "leverage": 0.017261843878227046
+ },
+ {
+  "source": "ecb_stp_b_a1_1000_a_xxxx_o_aa_r1_2_a_z01_e",
+  "loss": 0.3963230125541517,
+  "n": 1,
+  "xover": 3.236613893684864,
+  "leverage": 0.017208848006986428
+ },
+ {
+  "source": "smhi_4_25080",
+  "loss": 0.39553495589779986,
+  "n": 1,
+  "xover": 3.230178145463934,
+  "leverage": 0.01710932802386847
+ },
+ {
+  "source": "misskey_online_active_users",
+  "loss": 0.395499143123348,
+  "n": 1,
+  "xover": 3.22988567664509,
+  "leverage": 0.017104800687496924
+ },
+ {
+  "source": "kixp_ixp_traffic",
+  "loss": 0.39398154591894013,
+  "n": 1,
+  "xover": 3.2174920582045443,
+  "leverage": 0.016912573177094624
+ },
+ {
+  "source": "misskey_nukumori_notes",
+  "loss": 0.3930318361418736,
+  "n": 1,
+  "xover": 3.209736152637486,
+  "leverage": 0.016791900484647442
+ },
+ {
+  "source": "energy_charts_es_day_ahead_price",
+  "loss": 0.3919682663054238,
+  "n": 1,
+  "xover": 3.2010503968259,
+  "leverage": 0.016656413816057276
+ },
+ {
+  "source": "smhi_12_77210",
+  "loss": 0.39170112042172456,
+  "n": 1,
+  "xover": 3.198868721648248,
+  "leverage": 0.0166223247092768
+ },
+ {
+  "source": "mesaaz_falcon_field_airport_operations",
+  "loss": 0.3910879095755921,
+  "n": 1,
+  "xover": 3.193860870270757,
+  "leverage": 0.016543988024925255
+ },
+ {
+  "source": "fda_drug_recalls_daily_count",
+  "loss": 0.39086353556276227,
+  "n": 1,
+  "xover": 3.1920284961105323,
+  "leverage": 0.01651529391349637
+ },
+ {
+  "source": "usgs_63680_09060799",
+  "loss": 0.3891427610858742,
+  "n": 1,
+  "xover": 3.177975608936757,
+  "leverage": 0.016294683224083038
+ },
+ {
+  "source": "usgs_00060_06727410",
+  "loss": 0.38898742058309127,
+  "n": 1,
+  "xover": 3.1767070042541294,
+  "leverage": 0.01627471991864829
+ },
+ {
+  "source": "energy_charts_price_se1",
+  "loss": 0.388315424779483,
+  "n": 1,
+  "xover": 3.171219079289996,
+  "leverage": 0.016188267646534034
+ },
+ {
+  "source": "hydroquebec_sources_of_electricity_generated_in_qu_b",
+  "loss": 0.38727071170919686,
+  "n": 1,
+  "xover": 3.16268731925817,
+  "leverage": 0.016053567752740104
+ },
+ {
+  "source": "usgs_florida_dissolved_oxygen_15min",
+  "loss": 0.3864659465009382,
+  "n": 1,
+  "xover": 3.1561151188769263,
+  "leverage": 0.01594955749422111
+ },
+ {
+  "source": "misskey_space_notes_prismi",
+  "loss": 0.384757058739778,
+  "n": 1,
+  "xover": 3.1421593058271773,
+  "leverage": 0.01572797559814915
+ },
+ {
+  "source": "fr_comptage_des_passages_des_velos_rue_etie",
+  "loss": 0.38324922951975293,
+  "n": 1,
+  "xover": 3.129845458666535,
+  "leverage": 0.015531645023723022
+ },
+ {
+  "source": "energy_charts_bg_public_power",
+  "loss": 0.381222159603692,
+  "n": 1,
+  "xover": 3.1132911773203387,
+  "leverage": 0.01526648471874963
+ },
+ {
+  "source": "misskey_moe_active_users_feels",
+  "loss": 0.381120743836791,
+  "n": 1,
+  "xover": 3.1124629547095064,
+  "leverage": 0.015253181549396111
+ },
+ {
+  "source": "energy_charts_gr_co2_intensity",
+  "loss": 0.37978489467108845,
+  "n": 1,
+  "xover": 3.101553600892992,
+  "leverage": 0.01507762094496266
+ },
+ {
+  "source": "ree_spain_pvpc_price_hourly",
+  "loss": 0.37928401853879784,
+  "n": 1,
+  "xover": 3.0974631428639734,
+  "leverage": 0.015011635341248764
+ },
+ {
+  "source": "misskey_online_active_users_submar",
+  "loss": 0.3792315645774576,
+  "n": 1,
+  "xover": 3.09703477202838,
+  "leverage": 0.015004719997307065
+ },
+ {
+  "source": "misskey_club_notes_happyt",
+  "loss": 0.37783501305323924,
+  "n": 1,
+  "xover": 3.0856296859663783,
+  "leverage": 0.014820251002164235
+ },
+ {
+  "source": "defillama_chain_tvl_daily",
+  "loss": 0.37745798233268124,
+  "n": 1,
+  "xover": 3.0825506246203322,
+  "leverage": 0.014770332526264402
+ },
+ {
+  "source": "emodnet_moanaproject_mangopare_sensor_deployment",
+  "loss": 0.37697413165309457,
+  "n": 1,
+  "xover": 3.07859920675558,
+  "leverage": 0.01470619809495421
+ },
+ {
+  "source": "transnetbw_load_curve_15min",
+  "loss": 0.376828515568337,
+  "n": 1,
+  "xover": 3.0774100175635795,
+  "leverage": 0.01468688056043697
+ },
+ {
+  "source": "misskey_moe_notes_stelpo",
+  "loss": 0.3764690001149022,
+  "n": 1,
+  "xover": 3.074473996503176,
+  "leverage": 0.01463915499739636
+ },
+ {
+  "source": "misskey_misskey_notes",
+  "loss": 0.37397523691357126,
+  "n": 1,
+  "xover": 3.05410841497166,
+  "leverage": 0.014306848843574287
+ },
+ {
+  "source": "ch_luftqualitat_station_a2_hard_halbstundli",
+  "loss": 0.3730910359060729,
+  "n": 1,
+  "xover": 3.046887493715445,
+  "leverage": 0.014188492353321867
+ },
+ {
+  "source": "misskey_moe_notes",
+  "loss": 0.3730474772369373,
+  "n": 1,
+  "xover": 3.046531767226574,
+  "leverage": 0.014182654473569279
+ },
+ {
+  "source": "smhi_1_96040",
+  "loss": 0.37262488728258836,
+  "n": 1,
+  "xover": 3.0430806415683316,
+  "leverage": 0.014125982130634441
+ },
+ {
+  "source": "ch_tagliche_klimadaten_der_nbcn_station_bas",
+  "loss": 0.36611531709448947,
+  "n": 1,
+  "xover": 2.9899195465894253,
+  "leverage": 0.013244787545734826
+ },
+ {
+  "source": "misskey_ski_active_users_noc_sk",
+  "loss": 0.3652915972257984,
+  "n": 1,
+  "xover": 2.983192550964498,
+  "leverage": 0.013132166212682027
+ },
+ {
+  "source": "misskey_dev_notes_jiskey",
+  "loss": 0.361991723943641,
+  "n": 1,
+  "xover": 2.956243786007351,
+  "leverage": 0.012678437132017929
+ },
+ {
+  "source": "energy_charts_si_public_power",
+  "loss": 0.3607170196223683,
+  "n": 1,
+  "xover": 2.9458337780444457,
+  "leverage": 0.012502058244330703
+ },
+ {
+  "source": "energy_charts_ee_wind_onshore",
+  "loss": 0.35953218425526456,
+  "n": 1,
+  "xover": 2.9361576944221928,
+  "leverage": 0.012337554565672839
+ },
+ {
+  "source": "mbta_service_alerts",
+  "loss": 0.3576801291541758,
+  "n": 1,
+  "xover": 2.9210326901146653,
+  "leverage": 0.012079324306217188
+ },
+ {
+  "source": "misskey_click_active_users",
+  "loss": 0.3576507632033393,
+  "n": 1,
+  "xover": 2.920792869964263,
+  "leverage": 0.012075219080067057
+ },
+ {
+  "source": "misskey_art_active_users",
+  "loss": 0.35713291329169095,
+  "n": 1,
+  "xover": 2.916563793766838,
+  "leverage": 0.012002770587008238
+ },
+ {
+  "source": "energy_charts_ee_solar",
+  "loss": 0.3548475817518942,
+  "n": 1,
+  "xover": 2.8979003914937445,
+  "leverage": 0.011681787160591595
+ },
+ {
+  "source": "misskey_site_active_users",
+  "loss": 0.3543070758139232,
+  "n": 1,
+  "xover": 2.8934862924557354,
+  "leverage": 0.01160556880161041
+ },
+ {
+  "source": "misskey_day_notes",
+  "loss": 0.3529282354293269,
+  "n": 1,
+  "xover": 2.8822258462929016,
+  "leverage": 0.011410606515412314
+ },
+ {
+  "source": "ixp_th_bangkok_neutral_internet_exchange_chiang",
+  "loss": 0.35250224104939065,
+  "n": 1,
+  "xover": 2.8787469180322196,
+  "leverage": 0.011350218646455322
+ },
+ {
+  "source": "ixp_inex_inex_cork_internet_neutral_exchange_asso",
+  "loss": 0.3516484877868825,
+  "n": 1,
+  "xover": 2.8717746515130376,
+  "leverage": 0.011228972775947721
+ },
+ {
+  "source": "nvd_cve_disclosures",
+  "loss": 0.350981122704368,
+  "n": 1,
+  "xover": 2.8663245438235894,
+  "leverage": 0.011133991683031119
+ },
+ {
+  "source": "paris_multimodal_bike_counts_hourly",
+  "loss": 0.3508524921689589,
+  "n": 1,
+  "xover": 2.865274068920873,
+  "leverage": 0.0111156639007586
+ },
+ {
+  "source": "misskey_one_active_users",
+  "loss": 0.3503511181489627,
+  "n": 1,
+  "xover": 2.861179544839129,
+  "leverage": 0.011044161972066048
+ },
+ {
+  "source": "misskey_maniakey_active_users",
+  "loss": 0.34978407396772637,
+  "n": 1,
+  "xover": 2.8565487184243445,
+  "leverage": 0.010963171284609519
+ },
+ {
+  "source": "gdelt_news_volume_weather",
+  "loss": 0.3487681848141182,
+  "n": 1,
+  "xover": 2.848252351963508,
+  "leverage": 0.010817743386121749
+ },
+ {
+  "source": "misskey_day_notes_it_21s",
+  "loss": 0.3486356738121208,
+  "n": 1,
+  "xover": 2.8471701868190546,
+  "leverage": 0.010798742773786008
+ },
+ {
+  "source": "ecb_stp_b_a1_1000_a_xxxx_o_aa_ra_2_a_z01_e",
+  "loss": 0.3484513077611689,
+  "n": 1,
+  "xover": 2.8456645419204927,
+  "leverage": 0.010772294703441243
+ },
+ {
+  "source": "energy_charts_price_no5",
+  "loss": 0.3482129262038947,
+  "n": 1,
+  "xover": 2.843717773663713,
+  "leverage": 0.010738077134208357
+ },
+ {
+  "source": "misskey_absturztau_notes",
+  "loss": 0.346779672899039,
+  "n": 1,
+  "xover": 2.8320129586196154,
+  "leverage": 0.010531851148702854
+ },
+ {
+  "source": "misskey_design_active_users",
+  "loss": 0.34657153706050875,
+  "n": 1,
+  "xover": 2.8303131952311125,
+  "leverage": 0.010501832329698514
+ },
+ {
+  "source": "misskey_me_notes",
+  "loss": 0.34625718992186755,
+  "n": 1,
+  "xover": 2.8277460460014745,
+  "leverage": 0.010456460775666598
+ },
+ {
+  "source": "agis_leoncountyfl_active_permits_office_building",
+  "loss": 0.3461539035115644,
+  "n": 1,
+  "xover": 2.8269025465830038,
+  "leverage": 0.01044154385535021
+ },
+ {
+  "source": "misskey_fun_notes_misske",
+  "loss": 0.3439885055457782,
+  "n": 1,
+  "xover": 2.809218594555457,
+  "leverage": 0.01012778179070467
+ },
+ {
+  "source": "ixp_id_area31_datacenter_alien_internet_exchang",
+  "loss": 0.34143503750563653,
+  "n": 1,
+  "xover": 2.7883654271288654,
+  "leverage": 0.009755241355100598
+ },
+ {
+  "source": "energy_charts_price_es",
+  "loss": 0.34133956053794856,
+  "n": 1,
+  "xover": 2.7875857043513403,
+  "leverage": 0.009741257681925896
+ },
+ {
+  "source": "blockchain_btc_transaction_fees_daily",
+  "loss": 0.3411177811633483,
+  "n": 1,
+  "xover": 2.785774519579258,
+  "leverage": 0.009708760503149193
+ },
+ {
+  "source": "misskey_lagrstudio_notes",
+  "loss": 0.34035688638126077,
+  "n": 1,
+  "xover": 2.779560591683763,
+  "leverage": 0.009597106301677117
+ },
+ {
+  "source": "smartatlantic_halifax_ocean_terminals_fairview",
+  "loss": 0.33949847538499056,
+  "n": 1,
+  "xover": 2.7725502872880767,
+  "leverage": 0.009470842466643804
+ },
+ {
+  "source": "energy_charts_cz_wind_onshore",
+  "loss": 0.3374594645207483,
+  "n": 1,
+  "xover": 2.755898488922775,
+  "leverage": 0.009169639554287333
+ },
+ {
+  "source": "misskey_cafe_notes",
+  "loss": 0.33693697991990285,
+  "n": 1,
+  "xover": 2.751631563044728,
+  "leverage": 0.009092165138505748
+ },
+ {
+  "source": "kcmo_311_call_center_reported_issues",
+  "loss": 0.336052648364162,
+  "n": 1,
+  "xover": 2.744409575652452,
+  "leverage": 0.008960761617921932
+ },
+ {
+  "source": "bologna_temperature_bologna",
+  "loss": 0.33572310602369426,
+  "n": 1,
+  "xover": 2.741718333196352,
+  "leverage": 0.008911706205494595
+ },
+ {
+  "source": "smhi_21_71380",
+  "loss": 0.3357046890294728,
+  "n": 1,
+  "xover": 2.741567928860775,
+  "leverage": 0.008908963245736047
+ },
+ {
+  "source": "crossref_doi_registration_events",
+  "loss": 0.33408807533049084,
+  "n": 1,
+  "xover": 2.728365681721186,
+  "leverage": 0.00866760249593449
+ },
+ {
+  "source": "smhi_4_94190",
+  "loss": 0.3328006993046428,
+  "n": 1,
+  "xover": 2.7178521889396197,
+  "leverage": 0.00847456016654422
+ },
+ {
+  "source": "blockchain_btc_miners_revenue",
+  "loss": 0.3324845642588289,
+  "n": 1,
+  "xover": 2.7152704385765314,
+  "leverage": 0.008427041442333305
+ },
+ {
+  "source": "misskey_systems_active_users",
+  "loss": 0.3320480261031913,
+  "n": 1,
+  "xover": 2.711705403453906,
+  "leverage": 0.00836135042510373
+ },
+ {
+  "source": "misskey_la_active_users",
+  "loss": 0.3309818686966945,
+  "n": 1,
+  "xover": 2.702998515977239,
+  "leverage": 0.00820054948177108
+ },
+ {
+  "source": "energy_charts_dk_wind_onshore",
+  "loss": 0.3303287213981208,
+  "n": 1,
+  "xover": 2.69766451932748,
+  "leverage": 0.008101783860785928
+ },
+ {
+  "source": "cityofchicago_health_alert_network_alerts",
+  "loss": 0.3286434584940366,
+  "n": 1,
+  "xover": 2.6839016411773615,
+  "leverage": 0.007846042172503176
+ },
+ {
+  "source": "misskey_okaprog_notes",
+  "loss": 0.3281320957660652,
+  "n": 1,
+  "xover": 2.6797255432530993,
+  "leverage": 0.007768182570697679
+ },
+ {
+  "source": "smhi_6_127130",
+  "loss": 0.32742762905396045,
+  "n": 1,
+  "xover": 2.6739724411726966,
+  "leverage": 0.007660722188889657
+ },
+ {
+  "source": "misskey_site_active_users_otomad",
+  "loss": 0.32685635946924296,
+  "n": 1,
+  "xover": 2.6693071075524757,
+  "leverage": 0.007573409991142854
+ },
+ {
+  "source": "energinet_dayaheadprices_dk1",
+  "loss": 0.32671832864039596,
+  "n": 1,
+  "xover": 2.6681798641569334,
+  "leverage": 0.007552290625076452
+ },
+ {
+  "source": "smhi_21_96190",
+  "loss": 0.3256039254100913,
+  "n": 1,
+  "xover": 2.6590789720459096,
+  "leverage": 0.007381454154679034
+ },
+ {
+  "source": "misskey_oekakiskey_active_users",
+  "loss": 0.3251479764452684,
+  "n": 1,
+  "xover": 2.6553554164924567,
+  "leverage": 0.007311389197798712
+ },
+ {
+  "source": "fmi_helsinki_temperature_10min",
+  "loss": 0.32065361391537095,
+  "n": 1,
+  "xover": 2.6186517284734947,
+  "leverage": 0.006615442461678601
+ },
+ {
+  "source": "elering_system_balance",
+  "loss": 0.31755207204395713,
+  "n": 1,
+  "xover": 2.5933226580060267,
+  "leverage": 0.00612946022164449
+ },
+ {
+  "source": "ixp_cxix_cxix_great_lakes",
+  "loss": 0.3166232197698513,
+  "n": 1,
+  "xover": 2.5857370874478676,
+  "leverage": 0.005982993944843973
+ },
+ {
+  "source": "energy_charts_hu_wind_onshore",
+  "loss": 0.3158040889156778,
+  "n": 1,
+  "xover": 2.57904756849645,
+  "leverage": 0.005853472132458737
+ },
+ {
+  "source": "ixp_jktix_jkt_ix",
+  "loss": 0.31561112110657213,
+  "n": 1,
+  "xover": 2.5774716764281087,
+  "leverage": 0.005822910972060569
+ },
+ {
+  "source": "smhi_4_87440",
+  "loss": 0.3149220267276674,
+  "n": 1,
+  "xover": 2.571844114136306,
+  "leverage": 0.005713623354808717
+ },
+ {
+  "source": "misskey_mivatter_active_users",
+  "loss": 0.31449877793761644,
+  "n": 1,
+  "xover": 2.5683876080264647,
+  "leverage": 0.005646379175603255
+ },
+ {
+  "source": "misskey_f5_notes",
+  "loss": 0.3138108275238341,
+  "n": 1,
+  "xover": 2.5627693880470988,
+  "leverage": 0.0055368868675563345
+ },
+ {
+  "source": "misskey_ski_active_users",
+  "loss": 0.3112083449187302,
+  "n": 1,
+  "xover": 2.5415159379800234,
+  "leverage": 0.0051205000173165545
+ },
+ {
+  "source": "misskey_live_active_users",
+  "loss": 0.3098845181922896,
+  "n": 1,
+  "xover": 2.5307047666881637,
+  "leverage": 0.004907354961268117
+ },
+ {
+  "source": "potsdam_wetterstation_steubenplatz",
+  "loss": 0.3097334461049518,
+  "n": 1,
+  "xover": 2.529471020472736,
+  "leverage": 0.004882973471537955
+ },
+ {
+  "source": "ea_flood_3901_temperature_dry_bulb_i_15_min_deg_c",
+  "loss": 0.3095987523263627,
+  "n": 1,
+  "xover": 2.5283710294518644,
+  "leverage": 0.004861225243195577
+ },
+ {
+  "source": "calgary_calgary_business_licenses",
+  "loss": 0.3072996140397439,
+  "n": 1,
+  "xover": 2.5095948729172837,
+  "leverage": 0.004488530313676098
+ },
+ {
+  "source": "misskey_icalo_notes",
+  "loss": 0.3062652309311985,
+  "n": 1,
+  "xover": 2.501147473613027,
+  "leverage": 0.004319944369261075
+ },
+ {
+  "source": "energy_charts_fr_wind_onshore",
+  "loss": 0.30607412681274276,
+  "n": 1,
+  "xover": 2.499586801571936,
+  "leverage": 0.0042887355106039585
+ },
+ {
+  "source": "ea_flood_e22564_flow_stage_i_15_min_m3_s",
+  "loss": 0.30526029370559715,
+  "n": 1,
+  "xover": 2.492940547233202,
+  "leverage": 0.004155611387278013
+ },
+ {
+  "source": "energy_charts_de_co2_intensity",
+  "loss": 0.3047994981943944,
+  "n": 1,
+  "xover": 2.4891774118449868,
+  "leverage": 0.004080078528867714
+ },
+ {
+  "source": "ukhsa_covid_admissions_daily",
+  "loss": 0.30444984964185756,
+  "n": 1,
+  "xover": 2.486321969876694,
+  "leverage": 0.004022688464821588
+ },
+ {
+  "source": "smhi_3_154730",
+  "loss": 0.30326474419391525,
+  "n": 1,
+  "xover": 2.476643680610643,
+  "leverage": 0.0038276780171139116
+ },
+ {
+  "source": "misskey_cafe_active_users",
+  "loss": 0.30234153551726844,
+  "n": 1,
+  "xover": 2.4691041990893745,
+  "leverage": 0.0036752341897086094
+ },
+ {
+  "source": "energy_charts_price_fr",
+  "loss": 0.3012011029458394,
+  "n": 1,
+  "xover": 2.4597907356048547,
+  "leverage": 0.003486277543393945
+ },
+ {
+  "source": "agis_fayettevillenc_incidents_crimes_against_persons",
+  "loss": 0.30017274760051227,
+  "n": 1,
+  "xover": 2.451392562667884,
+  "leverage": 0.003315276368875897
+ },
+ {
+  "source": "energy_charts_price_be",
+  "loss": 0.2991913883674851,
+  "n": 1,
+  "xover": 2.443378188463768,
+  "leverage": 0.003151542830097065
+ },
+ {
+  "source": "energy_charts_lu_wind_onshore",
+  "loss": 0.29902769181604605,
+  "n": 1,
+  "xover": 2.442041343224019,
+  "leverage": 0.0031241788490828483
+ },
+ {
+  "source": "energy_charts_ee_load",
+  "loss": 0.29813567209377523,
+  "n": 1,
+  "xover": 2.4347565696048035,
+  "leverage": 0.0029748025745751526
+ },
+ {
+  "source": "ea_flood_l3231_level_stage_i_15_min_masd",
+  "loss": 0.2975209581072213,
+  "n": 1,
+  "xover": 2.4297364426717225,
+  "leverage": 0.0028716031516840767
+ },
+ {
+  "source": "discord_status_api_response_time_30m",
+  "loss": 0.2955498852335729,
+  "n": 1,
+  "xover": 2.4136394671082755,
+  "leverage": 0.0025392516032806236
+ },
+ {
+  "source": "ecb_yc_b_u2_eur_4f_g_n_a_sv_c_ym_beta1",
+  "loss": 0.2955323698691697,
+  "n": 1,
+  "xover": 2.4134964260281855,
+  "leverage": 0.0025362883330661834
+ },
+ {
+  "source": "nola_911_calls_for_service_volume",
+  "loss": 0.2935277623657052,
+  "n": 1,
+  "xover": 2.3971255863555547,
+  "leverage": 0.002195980929431851
+ },
+ {
+  "source": "ixp_zw_harare_ix_harare_internet_exchange",
+  "loss": 0.2905013178482702,
+  "n": 1,
+  "xover": 2.3724098063899435,
+  "leverage": 0.0016777752937301325
+ },
+ {
+  "source": "energy_charts_price_it_sicily",
+  "loss": 0.2890987584767663,
+  "n": 1,
+  "xover": 2.360955656606231,
+  "leverage": 0.0014357873840484924
+ },
+ {
+  "source": "misskey_me_active_users",
+  "loss": 0.2871982316713101,
+  "n": 1,
+  "xover": 2.345434802986812,
+  "leverage": 0.0011060036565930576
+ },
+ {
+  "source": "energy_charts_ro_wind_onshore",
+  "loss": 0.28677958577173146,
+  "n": 1,
+  "xover": 2.3420158868699357,
+  "leverage": 0.0010330659992316416
+ },
+ {
+  "source": "openfda_food_adverse_events_daily",
+  "loss": 0.2864189798354581,
+  "n": 1,
+  "xover": 2.339070960265836,
+  "leverage": 0.0009701548187988963
+ },
+ {
+  "source": "toulouse_37_station_meteo_toulouse_universite_pau",
+  "loss": 0.2854461297483065,
+  "n": 1,
+  "xover": 2.3311260769035127,
+  "leverage": 0.0008000358502976313
+ },
+ {
+  "source": "npra_norway_traffic_volume_hourly",
+  "loss": 0.2854430728615027,
+  "n": 1,
+  "xover": 2.3311011125133887,
+  "leverage": 0.0007995003896881459
+ },
+ {
+  "source": "opendata_fr_ch_mesures_de_vents_schwyberg",
+  "loss": 0.285204445856473,
+  "n": 1,
+  "xover": 2.3291523397814946,
+  "leverage": 0.0007576835042883756
+ },
+ {
+  "source": "smhi_7_114140",
+  "loss": 0.28463830875306206,
+  "n": 1,
+  "xover": 2.324528921113925,
+  "leverage": 0.0006583337652423916
+ },
+ {
+  "source": "energy_charts_lt_wind_onshore",
+  "loss": 0.2845232272185456,
+  "n": 1,
+  "xover": 2.323589095563241,
+  "leverage": 0.0006381142794178118
+ },
+ {
+  "source": "energy_charts_at_co2_intensity",
+  "loss": 0.2832677810133255,
+  "n": 1,
+  "xover": 2.3133363610465083,
+  "leverage": 0.00041700330143834563
+ },
+ {
+  "source": "energy_charts_price_it_north",
+  "loss": 0.28316707940227226,
+  "n": 1,
+  "xover": 2.31251397066511,
+  "leverage": 0.0003992251562090265
+ },
+ {
+  "source": "misskey_io_active_users",
+  "loss": 0.2824303261673973,
+  "n": 1,
+  "xover": 2.3064971972740174,
+  "leverage": 0.0002689640120936976
+ }
+]

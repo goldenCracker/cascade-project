@@ -1,0 +1,23 @@
+# Eval pool snapshots — fetch via deploy_gpu.sh / README (not source)
+pool/
+pool.tar
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.venv/
+venv/
+
+# A/B run artifacts
+ab_*.json
+ab_*.log
+*.log
+nohup.out
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/

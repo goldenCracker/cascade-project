@@ -1,0 +1,107 @@
+[
+ {
+  "feed": "npm_downloads_per_pkg",
+  "nearest": "weekly_demand",
+  "dist": 0.3126795715701905,
+  "weight": 0.06,
+  "runner_up": "epi_decay"
+ },
+ {
+  "feed": "nys_covid_testing_county_daily",
+  "nearest": "epi_decay",
+  "dist": 0.47681604928421173,
+  "weight": 0.010963333333333325,
+  "runner_up": "bounded_counts"
+ },
+ {
+  "feed": "tfl_crowding_live",
+  "nearest": "epi_decay",
+  "dist": 0.3531129885816872,
+  "weight": 0.010963333333333325,
+  "runner_up": "coastal_residual"
+ },
+ {
+  "feed": "citybikes_bicing_station_status",
+  "nearest": "epi_decay",
+  "dist": 0.2904677883972929,
+  "weight": 0.010963333333333325,
+  "runner_up": "bounded_counts"
+ },
+ {
+  "feed": "melbourne_pedestrian_hourly",
+  "nearest": "weekly_demand",
+  "dist": 0.2505637906646528,
+  "weight": 0.06,
+  "runner_up": "epi_decay"
+ },
+ {
+  "feed": "nz_emi_dispatch_energy_prices",
+  "nearest": "flow_recession",
+  "dist": 0.3505368772696629,
+  "weight": 0.007308888888888887,
+  "runner_up": "pulse_outlier"
+ },
+ {
+  "feed": "tfl_victoria_line_arrival_predictions",
+  "nearest": "dispersion_counts",
+  "dist": 0.37992079762600467,
+  "weight": 0.03,
+  "runner_up": "rate_counts"
+ },
+ {
+  "feed": "gbfs_velib_paris_station_status",
+  "nearest": "weekly_demand",
+  "dist": 0.28160279141341055,
+  "weight": 0.06,
+  "runner_up": "bounded_counts"
+ },
+ {
+  "feed": "wikimedia_per_article_pageviews",
+  "nearest": "seasonal_counts",
+  "dist": 0.39465773811149046,
+  "weight": 0.011960000000000007,
+  "runner_up": "flow_recession"
+ },
+ {
+  "feed": "gbfs_gob_mibicitubici_rosario",
+  "nearest": "sticky_station",
+  "dist": 0.20692614438375842,
+  "weight": 0.007865999999999998,
+  "runner_up": "epi_decay"
+ },
+ {
+  "feed": "sensor_community_pm25_global_panel",
+  "nearest": "physical_sensors",
+  "dist": 0.3386013684445323,
+  "weight": 0.013953333333333342,
+  "runner_up": "seasonal_counts"
+ },
+ {
+  "feed": "gbfs_baywheels_sf_station_status",
+  "nearest": "sticky_station",
+  "dist": 0.21015895859276534,
+  "weight": 0.007865999999999998,
+  "runner_up": "cs_countwalk"
+ },
+ {
+  "feed": "citybikes_velo_antwerpen_station_status",
+  "nearest": "sticky_station",
+  "dist": 0.34501263187992787,
+  "weight": 0.007865999999999998,
+  "runner_up": "epi_decay"
+ },
+ {
+  "feed": "cabi_station_status",
+  "nearest": "sticky_station",
+  "dist": 0.11629144491449084,
+  "weight": 0.007865999999999998,
+  "runner_up": "conditional_stability"
+ },
+ {
+  "feed": "tfl_arrivals",
+  "nearest": "rate_counts",
+  "dist": 0.32160743983002094,
+  "weight": 0.04393299999999999,
+  "runner_up": "dispersion_counts"
+ }
+]

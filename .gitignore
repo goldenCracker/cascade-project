@@ -1,0 +1,32 @@
+# Nested repos / local tooling
+**/.venv/
+**/.git/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+**/.idea/
+**/.vscode/
+**/.DS_Store
+
+# Regenerable eval pool snapshots (fetch via challenger/deploy_gpu.sh)
+challenger/pool/
+challenger/pool.tar
+
+# A/B / runtime artifacts
+challenger/ab_*.json
+challenger/ab_*.log
+**/nohup.out
+**/*.log
+
+# Secrets / local env (never commit)
+.env
+.env.*
+!.env.example
+**/wallets/
+**/*hotkey*
+**/*coldkey*
+
+# Nested git metadata backups (never commit)
+**/.git.bak*/

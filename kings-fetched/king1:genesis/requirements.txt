@@ -1,0 +1,4 @@
+# Genesis baseline runtime deps. numpy only — trend/seasonal/noise is pure
+# NumPy. Hash-locked to the cp311 linux x86_64 wheel the trainer runs (same pin
+# as base_generator), so the corpus is byte-reproducible.
+numpy==2.4.6 --hash=sha256:89cd468399cfd2504718f0ba50e410dca55a170b61a02ad92bb18c8a65186e93
